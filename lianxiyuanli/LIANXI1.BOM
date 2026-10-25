@@ -1,0 +1,16 @@
+  Revised: Thursday, December 11, 2025
+          Revision: V1.0
+
+
+
+
+
+
+
+Bill Of Materials       December 12,2025      21:46:59	Page1
+
+Item	Quantity	Reference	Part	PCB Footprint
+______________________________________________
+
+1	4	R1,R2,R3,R4	R	
+2	1	U1	STM32F103T8U6	VFQFPN36

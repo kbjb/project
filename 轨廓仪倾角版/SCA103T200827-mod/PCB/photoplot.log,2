@@ -1,0 +1,510 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    ARTWORK LOG                                                      )
+(                                                                     )
+(    Drawing          : SCA100T-mod.brd                               )
+(    Software Version : 17.4S039                                      )
+(    Date/Time        : Tue Dec 23 09:27:17 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+ ---- Photoplot outline rectangle not found; using drawing extents.
+
+
+
+Results from parameter file ...
+    DEVICE-TYPE           GERBER_RS274X
+    OUTPUT-UNITS          MM
+    FILM-SIZE             2400000 1600000
+    FORMAT                5.5
+    ABORT-ON-ERROR        NO
+    SCALE                 1
+    SUPPRESS-LEAD-ZEROES  YES
+    SUPPRESS-TRAIL-ZEROES NO
+    SUPPRESS-EQUAL        YES
+    UNDEF-APT-CONT        NO
+
+ WARNING: Generating metric output data from an english database
+ may cause slight roundoff error of coordinates in output file.
+
+
+
+
+================================================================
+     PROCESSING FILM < TOP >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.15240                                  DARK 
+  CIRCLE     0.25400                                  DARK 
+  CIRCLE     0.30480                                  DARK 
+  CIRCLE     0.38100                                  DARK 
+  CIRCLE     0.50800                                  DARK 
+  CIRCLE     0.55880                                  DARK 
+  CIRCLE     1.30000                                  DARK 
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009       0.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.00000     x 3.99999      90.000 NO     DARK 
+  RECTANGLE  1.16840     x 0.35560       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880      90.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011       0.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011      90.000 NO     DARK 
+  RECTANGLE  2.23009     x 1.42009       0.000 NO     DARK 
+
+     TOP created with warnings
+
+
+================================================================
+     PROCESSING FILM < BOTTOM >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.15240                                  DARK 
+  CIRCLE     0.30480                                  DARK 
+  CIRCLE     0.38100                                  DARK 
+  CIRCLE     0.50800                                  DARK 
+  CIRCLE     0.55880                                  DARK 
+  CIRCLE     1.30000                                  DARK 
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.00000     x 3.99999      90.000 NO     DARK 
+  RECTANGLE  1.30000     x 3.89989       0.000 NO     DARK 
+  RECTANGLE  1.38989     x 1.81000       0.000 NO     DARK 
+  RECTANGLE  2.30000     x 2.15011      90.000 NO     DARK 
+
+     BOTTOM created with warnings
+
+
+================================================================
+     PROCESSING FILM < GND >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/GND.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.55880                                  DARK 
+  CIRCLE     1.30000                                  DARK 
+
+     GND created with warnings
+
+
+================================================================
+     PROCESSING FILM < POWER >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/POWER.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.55880                                  DARK 
+  CIRCLE     1.30000                                  DARK 
+
+     POWER created with warnings
+
+
+================================================================
+     PROCESSING FILM < PASTEMASK_BOTTOM >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/PASTEMASK_BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.30000     x 3.89989       0.000 NO     DARK 
+  RECTANGLE  1.38989     x 1.81000       0.000 NO     DARK 
+  RECTANGLE  2.30000     x 2.15011      90.000 NO     DARK 
+
+     PASTEMASK_BOTTOM created with warnings
+
+
+================================================================
+     PROCESSING FILM < PASTEMASK_TOP >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/PASTEMASK_TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009       0.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.16840     x 0.35560       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880      90.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011       0.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011      90.000 NO     DARK 
+  RECTANGLE  2.23009     x 1.42009       0.000 NO     DARK 
+
+     PASTEMASK_TOP created with warnings
+
+
+================================================================
+     PROCESSING FILM < SILKSCREEN_BOTTOM >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/SILKSCREEN_BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: text composed 0 width line found at (662.240 26.811) in MIL
+           ... using undefined line width of 5.000 MIL
+
+    WARNING: text having Multiple 0 width lines; all will be treated the same as the first.
+           ... using undefined line width of 5.000 MIL
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.05001                                  DARK 
+  CIRCLE     0.10010                                  DARK 
+  CIRCLE     0.12700                                  DARK 
+  CIRCLE     0.15240                                  DARK 
+  CIRCLE     0.19990                                  DARK 
+
+     SILKSCREEN_BOTTOM created with warnings
+
+
+================================================================
+     PROCESSING FILM < SILKSCREEN_TOP >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/SILKSCREEN_TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.02540                                  DARK 
+  CIRCLE     0.05001                                  DARK 
+  CIRCLE     0.10010                                  DARK 
+  CIRCLE     0.15240                                  DARK 
+  CIRCLE     0.19990                                  DARK 
+  CIRCLE     0.24991                                  DARK 
+
+     SILKSCREEN_TOP created with warnings
+
+
+================================================================
+     PROCESSING FILM < SOLDERMASK_BOTTOM >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/SOLDERMASK_BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     1.30000                                  DARK 
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.00000     x 3.99999      90.000 NO     DARK 
+  RECTANGLE  1.38989     x 1.81000       0.000 NO     DARK 
+  RECTANGLE  1.40000     x 3.99999       0.000 NO     DARK 
+  RECTANGLE  2.30000     x 2.15011      90.000 NO     DARK 
+
+     SOLDERMASK_BOTTOM created with warnings
+
+
+================================================================
+     PROCESSING FILM < SOLDERMASK_TOP >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/SOLDERMASK_TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                5.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     1.30000                                  DARK 
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009       0.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.00000     x 3.99999      90.000 NO     DARK 
+  RECTANGLE  1.16840     x 0.35560       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880       0.000 NO     DARK 
+  RECTANGLE  1.47320     x 0.55880      90.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011       0.000 NO     DARK 
+  RECTANGLE  1.65001     x 1.15011      90.000 NO     DARK 
+  RECTANGLE  2.23009     x 1.42009       0.000 NO     DARK 
+
+     SOLDERMASK_TOP created with warnings
+
+
+================================================================
+     PROCESSING FILM < drill-1-4 >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/drill-1-4.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                6.000 MIL
+  Suppress shape fill on neg film     NO
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: 0 width line found at (-930.000 -2015.000) in MIL
+           ... using undefined line width of 6.000 MIL
+
+    WARNING: Multiple 0 width lines; all will be treated the same as the first.
+           ... using undefined line width of 6.000 MIL
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.15240                                  DARK 
+
+     drill-1-4 created with warnings
+
+
+================================================================
+     PROCESSING FILM < outline >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/outline.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                6.000 MIL
+  Suppress shape fill on neg film     NO
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:  NONE
+     outline created with warnings
+
+
+================================================================
+     PROCESSING FILM < adb >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/adb.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                6.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = MM):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.05001                                  DARK 
+  CIRCLE     0.10010                                  DARK 
+  CIRCLE     0.12700                                  DARK 
+  CIRCLE     0.15240                                  DARK 
+  CIRCLE     0.19990                                  DARK 
+  CIRCLE     1.30000                                  DARK 
+  RECTANGLE  0.95001     x 0.89990      90.000 NO     DARK 
+  RECTANGLE  0.99009     x 0.72009      90.000 NO     DARK 
+  RECTANGLE  1.00000     x 3.99999      90.000 NO     DARK 
+  RECTANGLE  1.30000     x 3.89989       0.000 NO     DARK 
+  RECTANGLE  1.38989     x 1.81000       0.000 NO     DARK 
+  RECTANGLE  2.30000     x 2.15011      90.000 NO     DARK 
+
+     adb created with warnings
+
+
+================================================================
+     PROCESSING FILM < drill >
+     TO FILE < D:/¹¤×÷ÎÄ¼þ1/Í¶°å´æµµ/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/gerber/drill.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                6.000 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.000
+  Offset y:                           0.000
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED:  NONE
+     drill created with warnings
+
+
+------------------------------------------------------
+ SUMMARY:
+        TOP created with warnings
+        BOTTOM created with warnings
+        GND created with warnings
+        POWER created with warnings
+        PASTEMASK_BOTTOM created with warnings
+        PASTEMASK_TOP created with warnings
+        SILKSCREEN_BOTTOM created with warnings
+        SILKSCREEN_TOP created with warnings
+        SOLDERMASK_BOTTOM created with warnings
+        SOLDERMASK_TOP created with warnings
+        drill-1-4 created with warnings
+        outline created with warnings
+        adb created with warnings
+        drill created with warnings
+
+ ARTWORK had warnings

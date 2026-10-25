@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=B8_IOR25B_JTAG_TMS Pin=R38-1
+Removed Pin From Net: NetName=C6_IOR25A_JTAG_TDO Pin=R38-2
+Removed Pin From Net: NetName=A7_IOR26A_JTAG_TCK Pin=R38-3
+Removed Pin From Net: NetName=A6_IOR26B_JTAG_TDI Pin=R38-4
+Removed Pin From Net: NetName=JTAG_TDI Pin=R38-5
+Removed Pin From Net: NetName=JTAG_TCK Pin=R38-6
+Removed Pin From Net: NetName=JTAG_TDO Pin=R38-7
+Removed Pin From Net: NetName=JTAG_TMS Pin=R38-8
+Added Pin To Net: NetName=A6_IOR26B_JTAG_TDI Pin=R38-1
+Added Pin To Net: NetName=A7_IOR26A_JTAG_TCK Pin=R38-2
+Added Pin To Net: NetName=C6_IOR25A_JTAG_TDO Pin=R38-3
+Added Pin To Net: NetName=B8_IOR25B_JTAG_TMS Pin=R38-4
+Added Pin To Net: NetName=JTAG_TMS Pin=R38-5
+Added Pin To Net: NetName=JTAG_TDO Pin=R38-6
+Added Pin To Net: NetName=JTAG_TCK Pin=R38-7
+Added Pin To Net: NetName=JTAG_TDI Pin=R38-8

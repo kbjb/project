@@ -1,0 +1,20 @@
+DRC Error Report
+D:/task/LKY/SCA103T200827/PCB/SCA100T.brd
+Tue Sep 01 13:34:21 2020
+
+DRC Error Count Summary
+DRC Error Type,DRC Error Count
+Package to Package,8
+Total DRC Errors,8
+
+Detailed DRC Errors
+Constraint Name,DRC Marker Location,Required Value,Actual Value,Constraint Source,Constraint Source Type,Element 1,Element 2
+Package to Package Spacing,(522.091 355.469),0 MIL,21.65 MIL,NONE,DESIGN,Shape "C13  Package Geometry/Place_Bound_Top",Shape "C14  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(517.091 585.469),0 MIL,21.65 MIL,NONE,DESIGN,Shape "C7  Package Geometry/Place_Bound_Top",Shape "C8  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(1006.689 117.480),0 MIL,66.142 MIL,NONE,DESIGN,Shape "C1  Package Geometry/Place_Bound_Top",Shape "C5  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(591.500 355.469),0 MIL,43 MIL,NONE,DESIGN,Shape "U7  Package Geometry/Place_Bound_Top",Shape "C14  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(522.091 372.500),0 MIL,43 MIL,NONE,DESIGN,Shape "U7  Package Geometry/Place_Bound_Top",Shape "C13  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(891.500 355.469),0 MIL,43 MIL,NONE,DESIGN,Shape "U5  Package Geometry/Place_Bound_Top",Shape "C10  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(832.091 372.500),0 MIL,43 MIL,NONE,DESIGN,Shape "U5  Package Geometry/Place_Bound_Top",Shape "C9  Package Geometry/Place_Bound_Top"
+Package to Package Spacing,(817.909 644.531),0 MIL,21.65 MIL,NONE,DESIGN,Shape "C12  Package Geometry/Place_Bound_Top",Shape "C11  Package Geometry/Place_Bound_Top"
+

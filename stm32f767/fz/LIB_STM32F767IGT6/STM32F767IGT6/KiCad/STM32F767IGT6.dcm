@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP STM32F767IGT6
+D Arm Cortex-M7 32b MCU+FPU, 462 DMIPS, up to 2 MB flash, 512+16+4 KB RAM, USB OTG HS/FS, 28 com. int., LCD, DSI
+K
+F https://www.st.com/resource/en/datasheet/stm32f765bi.pdf
+$ENDCMP
+#
+#End Doc Library

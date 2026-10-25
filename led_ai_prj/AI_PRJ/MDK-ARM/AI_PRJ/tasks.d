@@ -1,0 +1,16 @@
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+ai_prj\tasks.o: E:\FPGA_tool\Keil_V5\ARM\ARMCC\Bin\..\include\stdlib.h
+ai_prj\tasks.o: E:\FPGA_tool\Keil_V5\ARM\ARMCC\Bin\..\include\string.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+ai_prj\tasks.o: E:\FPGA_tool\Keil_V5\ARM\ARMCC\Bin\..\include\stddef.h
+ai_prj\tasks.o: E:\FPGA_tool\Keil_V5\ARM\ARMCC\Bin\..\include\stdint.h
+ai_prj\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+ai_prj\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

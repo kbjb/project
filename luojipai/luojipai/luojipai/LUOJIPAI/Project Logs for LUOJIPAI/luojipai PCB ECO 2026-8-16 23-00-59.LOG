@@ -1,0 +1,85 @@
+Removed Pin From Net: NetName=PA8 Pin=C114-2
+Removed Pin From Net: NetName=PA8 Pin=D10-2
+Removed Pin From Net: NetName=PA8 Pin=R89-1
+Removed Pin From Net: NetName=PA8 Pin=SW5-1
+Removed Pin From Net: NetName=PA8 Pin=SW5-2
+Removed Pin From Net: NetName=PA8 Pin=SW5-3
+Removed Pin From Net: NetName=PA8 Pin=SW5-4
+Removed Pin From Net: NetName=PA8 Pin=U17-29
+Removed Member From Class: ClassName=stm32f303cbt6 Member=SW5
+Change component parameters: Designator = "U2" ("U2"); Footprint = "FBGA-256_L17.0-W17.0-R16-C16-P1.00-TL-1"; UniqueID = "\MBRQABQA" ("\MBRQABQA")
+Change component parameters (AddParameter): Name = "3D Model"; Value = "bbf062ced02f47bfa8dc8fcde9deb000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "3D Model Transform"; Value = "669.29,669.29,0,0,0,0,0,0,0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "gw2a-lv18pg256"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "FootprintName"; Value = "FBGA-256_L17.0-W17.0-R16-C16-P1.00-TL-1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ModelName"; Value = "FBGA-256_L17.0-W17.0-R16-C16-P1.00-TL-1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Multi-Part Group"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Relevance"; Value = "[]"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "gw2a-lv18pg256"; VariantName = "[No Variations]"
+Added Component: Designator=SW?(SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1)
+Add component (AddParameter): Name = "Actuator Style"; Value = "椭圆形按钮"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "AddInBom"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Circuit"; Value = "单刀单掷-常开"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Current"; Value = "50mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ConvertToPcb"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20190916/C411883_4F77F16E1D8E48DC707D8949CEE7CF80.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "PTS815SJK250SMTRLFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "SW-SMD_4P-L4.2-W3.3-P2.15-LS5.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "IP Rating"; Value = "IP40"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "轻触开关"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "C&K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "PTS815SJK250SMTRLFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelId"; Value = "101da67941e24d4e9615179a94fc6132"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelName"; Value = "SW-SMD_4P-L4.2-W3.3-H2.5-P2.15-LS5.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelTransform"; Value = "204.724,127.9525,0,0,0,0,0,0,0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Style"; Value = "立贴"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Force"; Value = "250gf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-20℃~+70℃"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Style"; Value = "J型引脚"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SupplierPart"; Value = "C918859"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SymbolName"; Value = "PTS815SJK250SMTRLFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating (DC)"; Value = "12V"; VariantName = "[No Variations]"
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Add component: Footprint Not Found 测试点0.8mm
+Added Pin To Net: NetName=PA8 Pin=SW?-3
+Added Pin To Net: NetName=PA8 Pin=SW?-4
+Add Pin To Net: Unknown Pin: Pin U1-1
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U4-1
+Add Pin To Net: Unknown Pin: Pin U5-1
+Add Pin To Net: Unknown Pin: Pin U6-1
+Add Pin To Net: Unknown Pin: Pin U7-1
+Add Pin To Net: Unknown Pin: Pin U8-1
+Change Net Name : Old Net Name=PA8 New Net Name=GND
+Added Pin To Net: NetName=PA8 Pin=C114-2
+Added Pin To Net: NetName=PA8 Pin=D10-2
+Added Pin To Net: NetName=PA8 Pin=R89-1
+Added Pin To Net: NetName=PA8 Pin=SW?-1
+Added Pin To Net: NetName=PA8 Pin=SW?-2
+Added Pin To Net: NetName=PA8 Pin=U17-29
+Added Net: Name=PA8
+Added Member To Class: ClassName=stm32f303cbt6 Member=Component SW? PTS815SJK250SMTRLFS
+Add Class Member: Failed to add class member : Component U1 测试点
+Add Class Member: Failed to add class member : Component U3 测试点
+Add Class Member: Failed to add class member : Component U4 测试点
+Add Class Member: Failed to add class member : Component U5 测试点
+Add Class Member: Failed to add class member : Component U6 测试点
+Add Class Member: Failed to add class member : Component U7 测试点
+Add Class Member: Failed to add class member : Component U8 测试点
+Added Rule: Name=Schematic Supply Nets_10

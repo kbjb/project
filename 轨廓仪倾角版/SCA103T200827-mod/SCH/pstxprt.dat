@@ -1,0 +1,350 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 16.6.0 d001Aug-31-2020 at 10:12:31 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='SCA103T';
+ POST_TIME='Aug  3 2015 18:16:55';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'C_C1206_330PF/0R':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187905@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187905@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187905@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C10 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184141@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184141@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184141@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C11 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184329@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184329@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184329@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C12 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184297@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184297@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184297@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C13 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184491@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184491@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184491@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C14 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184459@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184459@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184459@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'CAPACITOR POL_CASE-C-EIA6032-28':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS188075@DISCRETE.CAPACITOR POL.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins188075@discrete.\capacitor pol.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins188075@discrete.\capacitor pol.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'C_C1206_10UF/3MR':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187761@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187761@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187761@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C4 'C_C1206_47NF/1MR':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187995@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187995@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187995@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C5 'C_C1206_10U/3MR':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187925@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187925@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187925@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C6 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS196419@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins196419@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins196419@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C7 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184003@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184003@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184003@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C8 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS183971@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins183971@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins183971@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C9 'C_C0603_0.1U':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184173@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184173@analog.\c.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184173@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D1 'DIODE_0_SMBF-SS34BF_1A 340MV':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187809@PZC.DIODE_0.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187809@pzc.\diode_0.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187809@pzc.\diode_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ FB1 'L_R0603_470R/1.5A':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS196443@ANALOG.L.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins196443@analog.\l.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins196443@analog.\l.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'CON7_EBC7_CON7':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184621@CONNECTOR.CON7.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184621@connector.\con7.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184621@connector.\con7.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ L1 'L_SMD4_4_33UH/1.44MR':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187793@ANALOG.L.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187793@analog.\l.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187793@analog.\l.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R1 'R_R0603_75K':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187695@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187695@analog.\r.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187695@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R2 'R_R0603_51K':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187777@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187777@analog.\r.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187777@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'R_R0603_13.3K':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187711@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187711@analog.\r.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187711@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R4 'AAC-0603_R0603_510R':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184027@AAC.AAC-0603.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184027@aac.\aac-0603.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184027@aac.\aac-0603.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R5 'AAC-0603_R0603_2K':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184597@AAC.AAC-0603.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184597@aac.\aac-0603.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184597@aac.\aac-0603.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R6 'AAC-0603_R0603_510R':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184345@AAC.AAC-0603.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184345@aac.\aac-0603.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184345@aac.\aac-0603.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R7 'AAC-0603_R0603_510R':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184523@AAC.AAC-0603.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184523@aac.\aac-0603.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184523@aac.\aac-0603.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ TP1 'TEST POINT_TPC130H80T_TEST POIN':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS183855@CONNECTOR.TEST POINT.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins183855@connector.\test point.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins183855@connector.\test point.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ TP2 'TEST POINT_TPC130H80T_TEST POIN':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS183873@CONNECTOR.TEST POINT.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins183873@connector.\test point.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins183873@connector.\test point.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U1 'LM27313_DBV5_LM27313':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187735@MYLIBRARY.LM27313.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187735@mylibrary.\lm27313.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187735@mylibrary.\lm27313.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U2 'TPS76350_DBV5_TPS76350':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS187953@MYLIBRARY.TPS76350.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins187953@mylibrary.\tps76350.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins187953@mylibrary.\tps76350.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U3 'SCA100T_0_SCA100T-D01_SCA103T-D':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS183779@SCA100T.SCA100T_0.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins183779@sca100t.\sca100t_0.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins183779@sca100t.\sca100t_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U4 'SN74LVC1T45_DCK6_SN74LVC1T45DCK':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS183905@SCHLIB_QZJ.SN74LVC1T45.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins183905@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins183905@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U5 'SN74LVC1T45_DCK6_SN74LVC1T45DCK':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184117@SCHLIB_QZJ.SN74LVC1T45.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184117@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184117@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U6 'SN74LVC1T45_DCK6_SN74LVC1T45DCK':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184257@SCHLIB_QZJ.SN74LVC1T45.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184257@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184257@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ U7 'SN74LVC1T45_DCK6_SN74LVC1T45DCK':;
+
+SECTION_NUMBER 1
+ '@SCA103T.SCHEMATIC1(SCH_1):INS184435@SCHLIB_QZJ.SN74LVC1T45.NORMAL(CHIPS)':
+ C_PATH='@sca103t.schematic1(sch_1):ins184435@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ P_PATH='@sca103t.schematic1(sch_1):page1_ins184435@schlib_qzj.\sn74lvc1t45.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+END.

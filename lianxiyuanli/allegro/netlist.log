@@ -1,0 +1,7 @@
+{ Using PSTWRITER 17.4.0 d001Dec-12-2025 at 21:54:24 }
+
+#1 ERROR(ORCAP-36002): Property "PCB Footprint" missing from instance R4: SCHEMATIC1, PAGE1 (4.80, 2.40).
+#2 ERROR(ORCAP-36002): Property "PCB Footprint" missing from instance R3: SCHEMATIC1, PAGE1 (4.50, 2.40).
+#3 ERROR(ORCAP-36002): Property "PCB Footprint" missing from instance R2: SCHEMATIC1, PAGE1 (4.20, 2.40).
+#4 ERROR(ORCAP-36002): Property "PCB Footprint" missing from instance R1: SCHEMATIC1, PAGE1 (3.90, 2.40).
+#5 ERROR(ORCAP-36018): Netlisting cannot complete because of the errors listed above in the session log. Correct the errors and netlist design.

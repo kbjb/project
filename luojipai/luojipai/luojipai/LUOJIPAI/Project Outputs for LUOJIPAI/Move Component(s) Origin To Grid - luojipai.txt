@@ -1,0 +1,5 @@
+Move Component Origin to Grid
+Filename     : E:\ziyanxiangmu\luojipai\luojipai\luojipai\luojipai.PcbDoc
+Date         : 2026/8/16
+Time         : 22:30:08
+Time Elapsed : 00:00:00

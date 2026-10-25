@@ -1,0 +1,19 @@
+\t (00:00:00) allegro 16.6-2015 S055 (v16-6-112EH) Windows 32
+\t (00:00:00)     Journal start - Sun Aug 30 17:52:23 2020
+\t (00:00:00)         Host=LAPTOP-6IPIF9GN User=技术研发中心一部 Pid=19496 CPUs=8
+\t (00:00:00) CmdLine= C:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:00) 
+\t (00:00:00) Starting new design...
+\i (00:00:01) trapsize 1244
+\i (00:00:01) trapsize 1201
+\i (00:00:01) trapsize 1252
+\i (00:00:01) trapsize 1273
+\i (00:00:02) trapsize 1009
+\i (00:00:02) trapsize 1690
+\i (00:00:02) generaledit 
+\i (00:00:08) open 
+\i (00:00:24) fillin "E:\study\Cadence\1073375-FV-577-01-PLC-20200225_1732.brd"
+\i (00:00:24) cd "E:\study\Cadence"
+\t (00:00:24) Opening existing design...
+\i (00:00:24) trapsize 6946
+\t (00:00:24)     Journal end - Sun Aug 30 17:52:47 2020

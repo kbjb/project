@@ -1,0 +1,50 @@
+BGA Escape Route
+Filename     : E:\ziyanxiangmu\luojipai\luojipai\luojipai\luojipai.PcbDoc
+Date         : 2026/10/11
+Time         : 21:02:26
+Time Elapsed : 00:00:01
+
+U2
+    Pad U2-B15(1395mil,1641.8mil) on Top Layer on Net GND
+    Pad U2-R15(1395mil,1130mil) on Top Layer on Net GND
+    Pad U2-B2(883.2mil,1641.8mil) on Top Layer on Net GND
+    Pad U2-C14(1355.6mil,1602.4mil) on Top Layer on Net GND
+    Pad U2-C3(922.5mil,1602.4mil) on Top Layer on Net GND
+    Pad U2-P14(1355.6mil,1169.4mil) on Top Layer on Net GND
+    Pad U2-D13(1316.2mil,1563.1mil) on Top Layer on Net GND
+    Pad U2-D4(961.9mil,1563.1mil) on Top Layer on Net GND
+    Pad U2-N13(1316.2mil,1208.7mil) on Top Layer on Net GND
+    Pad U2-N4(961.9mil,1208.7mil) on Top Layer on Net GND
+    Pad U2-D12(1276.9mil,1563.1mil) on Top Layer on Net +3.3V
+    Pad U2-N12(1276.9mil,1208.7mil) on Top Layer on Net +3.3V
+    Pad U2-D5(1001.3mil,1563.1mil) on Top Layer on Net +1.5V
+    Pad U2-N5(1001.3mil,1208.7mil) on Top Layer on Net +3.3V
+    Pad U2-E13(1316.2mil,1523.7mil) on Top Layer on Net +3.3V
+    Pad U2-E4(961.9mil,1523.7mil) on Top Layer on Net +1.5V
+    Pad U2-M13(1316.2mil,1248.1mil) on Top Layer on Net +3.3V
+    Pad U2-M4(961.9mil,1248.1mil) on Top Layer on Net +1.5V
+    Pad U2-E12(1276.9mil,1523.7mil) on Top Layer on Net GND
+    Pad U2-M12(1276.9mil,1248.1mil) on Top Layer on Net GND
+    Pad U2-E5(1001.3mil,1523.7mil) on Top Layer on Net GND
+    Pad U2-M5(1001.3mil,1248.1mil) on Top Layer on Net GND
+    Pad U2-F11(1237.5mil,1484.3mil) on Top Layer on Net GND
+    Pad U2-F6(1040.6mil,1484.3mil) on Top Layer on Net GND
+    Pad U2-L11(1237.5mil,1287.5mil) on Top Layer on Net GND
+    Pad U2-L6(1040.6mil,1287.5mil) on Top Layer on Net GND
+    Pad U2-G10(1198.1mil,1445mil) on Top Layer on Net VCCPLLL
+    Pad U2-G7(1080mil,1445mil) on Top Layer on Net +1.0V
+    Pad U2-K10(1198.1mil,1326.9mil) on Top Layer on Net +1.0V
+    Pad U2-K7(1080mil,1326.9mil) on Top Layer on Net VCCPLLR
+    Pad U2-G9(1158.8mil,1445mil) on Top Layer on Net +3.3V
+    Pad U2-G8(1119.4mil,1445mil) on Top Layer on Net +3.3V
+    Pad U2-H10(1198.1mil,1405.6mil) on Top Layer on Net +3.3V
+    Pad U2-H7(1080mil,1405.6mil) on Top Layer on Net +1.5V
+    Pad U2-J10(1198.1mil,1366.2mil) on Top Layer on Net +3.3V
+    Pad U2-J7(1080mil,1366.2mil) on Top Layer on Net +1.5V
+    Pad U2-K9(1158.8mil,1326.9mil) on Top Layer on Net +3.3V
+    Pad U2-K8(1119.4mil,1326.9mil) on Top Layer on Net +3.3V
+    Pad U2-H9(1158.8mil,1405.6mil) on Top Layer on Net GND
+    Pad U2-J9(1158.8mil,1366.2mil) on Top Layer on Net GND
+    Pad U2-H8(1119.4mil,1405.6mil) on Top Layer on Net GND
+    Pad U2-J8(1119.4mil,1366.2mil) on Top Layer on Net GND
+count : 42

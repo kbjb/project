@@ -1,0 +1,28 @@
+Added Component: Designator=TP15(Test-Point-0.5mm)
+Add component (AddParameter): Name = "AddInBom"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ConvertToPcb"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "Test-Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "Test-Point-0.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelId"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelTransform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SymbolName"; Value = "Test-Point"; VariantName = "[No Variations]"
+Added Component: Designator=TP16(Test-Point-0.5mm)
+Add component (AddParameter): Name = "AddInBom"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ConvertToPcb"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "Test-Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "Test-Point-0.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelId"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelTransform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SymbolName"; Value = "Test-Point"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PA13/SWDIO Pin=TP15-1
+Added Pin To Net: NetName=PA14/SWCLK Pin=TP16-1
+Added Member To Class: ClassName=stm32f303cbt6 Member=Component TP15 Test-Point
+Added Member To Class: ClassName=stm32f303cbt6 Member=Component TP16 Test-Point

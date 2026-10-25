@@ -1,0 +1,1872 @@
+\t (00:00:02) allegro 17.4 S039 Windows SPB 64-bit Edition
+\t (00:00:02)     Journal start - Mon Mar  9 23:52:47 2026
+\t (00:00:02)         Host=DESKTOP-5RATE0K User=dream Pid=2604 CPUs=20
+\t (00:00:02) CmdLine= e:\cadence\spb_17.4\tools\bin\allegro.exe E:\ziyanxiangmu\¹ìÀªÒÇÇã½Ç°æ\SCA103T200827-mod\PCB\SCA100T-mod.brd
+\t (00:00:02) 
+   (00:00:02) Loading axlcore.cxt 
+\t (00:00:05) Opening existing design...
+\i (00:00:05) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "SCA100T-mod"
+\d (00:00:05) Design opened: E:/ziyanxiangmu/¹ìÀªÒÇÇã½Ç°æ/SCA103T200827-mod/PCB/SCA100T-mod.brd
+   (00:00:05) Loading cmds.cxt 
+\i (00:00:05) trapsize 2994
+\i (00:00:05) trapsize 3050
+\i (00:00:05) trapsize 3067
+\i (00:00:05) trapsize 2994
+\i (00:00:05) trapsize 3061
+\t (00:00:05) Loaded GPU Plugin from: plugins/gpu
+\i (00:00:05) trapsize 3119
+\i (00:00:05) trapsize 3136
+\i (00:00:05) trapsize 3061
+\i (00:00:05) generaledit 
+\i (00:00:07) zoom out 1 
+\i (00:00:07) setwindow pcb
+\i (00:00:07) zoom out 549.027 203.754
+\i (00:00:07) trapsize 6122
+\i (00:00:07) zoom in 1 
+\i (00:00:07) setwindow pcb
+\i (00:00:07) zoom in 473.109 142.530
+\i (00:00:07) trapsize 3061
+\i (00:00:10) setwindow form.mini
+\i (00:00:10) FORM mini subclass GND02 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) updateport CVPane
+\i (00:00:11) setwindow form.mini
+\i (00:00:11) FORM mini subclass POWER03 
+\i (00:00:11) setwindow pcb
+\i (00:00:11) updateport CVPane
+\i (00:00:12) setwindow form.mini
+\i (00:00:12) FORM mini subclass BOTTOM 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) updateport CVPane
+\i (00:00:13) zoom in 1 
+\i (00:00:13) setwindow pcb
+\i (00:00:13) zoom in 365.354 91.102
+\i (00:00:13) trapsize 1531
+\i (00:00:14) zoom out 1 
+\i (00:00:14) setwindow pcb
+\i (00:00:14) zoom out 369.640 94.163
+\i (00:00:14) trapsize 3061
+\i (00:00:28) color192 
+\i (00:00:28) generaledit 
+\i (00:00:53) QtSignal CVDLayerContainer CVDVisibilityOff clicked
+\i (00:00:59) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox Bottom Pin 1
+\i (00:00:59) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 3 0
+\i (00:00:59) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:01:00) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox Bottom Via 1
+\i (00:01:00) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 3 1
+\i (00:01:00) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:01:01) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox Bottom Etch 1
+\i (00:01:01) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 3 2
+\i (00:01:01) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:01:23) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:01:25) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry "Board geometry"
+\i (00:01:32) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Design_Outline" BrdGeo 1
+\i (00:01:32) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 5 0
+\i (00:01:32) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:01:38) QtSignal ColorVisibilityDialog CVDOkButton clicked
+\i (00:01:39) zoom out 1 
+\i (00:01:39) setwindow pcb
+\i (00:01:39) zoom out 563.109 70.286
+\i (00:01:39) trapsize 6122
+\i (00:01:39) zoom in 1 
+\i (00:01:39) setwindow pcb
+\i (00:01:39) zoom in 784.742 114.367
+\i (00:01:39) trapsize 3061
+\i (00:01:40) roam start
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -32
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam x -16
+\i (00:01:40) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x 16
+\i (00:01:41) roam y -16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:41) roam x -16
+\i (00:01:41) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam x -16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam y 16
+\i (00:01:42) roam y 16
+\i (00:01:43) roam y 16
+\i (00:01:43) zoom out 1 
+\i (00:01:43) setwindow pcb
+\i (00:01:43) zoom out 753.509 133.523
+\i (00:01:43) trapsize 6122
+\i (00:01:43) roam end
+\i (00:01:59) artwork 
+\w (00:01:59) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:02:01) fillin confirm
+\i (00:02:02) setwindow form.film_control
+\i (00:02:02) FORM film_control film_control  
+\i (00:02:06) FORM film_control filmtree 'MULTISEL YES' BOTTOM 
+\i (00:02:08) FORM film_control filmtree  TOP 
+\i (00:02:10) FORM film_control filmtree 'MULTISEL YES' TOP 
+\i (00:02:44) FORM film_control filmtree  SILKSCREEN_TOP 
+\i (00:02:49) FORM film_control filmtree  drill-1-4 
+\i (00:02:49) FORM film_control filmtree 'MULTISEL YES' drill-1-4 
+\i (00:02:50) FORM film_control filmtree  drill 
+\i (00:02:50) FORM film_control filmtree 'MULTISEL YES' drill 
+\i (00:02:51) FORM film_control filmtree 'MULTISEL NO' drill 
+\i (00:02:52) FORM film_control filmtree  drill-1-4 
+\i (00:02:52) FORM film_control filmtree 'MULTISEL NO' drill-1-4 
+\i (00:03:59) FORM film_control cancel  
+\i (00:03:59) setwindow pcb
+\i (00:03:59) generaledit 
+\i (00:04:00) color192 
+\i (00:04:00) generaledit 
+\i (00:04:03) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Components
+\i (00:04:04) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:04:05) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Areas
+\i (00:04:09) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Manufacturing
+\i (00:04:10) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Drawing format"
+\i (00:04:11) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Rigid flex"
+\i (00:04:23) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Stack-Up"
+\i (00:04:32) QtSignal CVDLayerContainer CVDVisibilityOff clicked
+\i (00:04:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:39) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:39) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:39) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:55) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:04:56) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Pastemask_Top" Pin 1
+\i (00:04:56) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 6 0
+\i (00:04:56) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:05:02) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry "Package geometry"
+\i (00:05:13) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:05:14) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Pastemask_Top" PkgGeo 1
+\i (00:05:14) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 12 0
+\i (00:05:14) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:05:19) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry "Board geometry"
+\i (00:05:27) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Design_Outline" BrdGeo 1
+\i (00:05:27) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 5 0
+\i (00:05:27) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:05:29) QtSignal ColorVisibilityDialog CVDOkButton clicked
+\i (00:06:17) artwork 
+\w (00:06:17) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:06:19) fillin confirm
+\i (00:06:19) setwindow form.film_control
+\i (00:06:19) FORM film_control film_control  
+\i (00:06:23) FORM film_control filmtree  TOP 
+\i (00:06:23) FORM film_control filmtree 'MULTISEL YES' TOP 
+\i (00:06:25) FORM film_control filmtree  BOTTOM 
+\i (00:06:25) FORM film_control filmtree 'MULTISEL YES' BOTTOM 
+\i (00:06:36) FORM film_control filmtree  PASTEMASK_TOP 
+\i (00:06:37) FORM film_control filmtree 'MULTISEL YES' PASTEMASK_TOP 
+\i (00:06:44) FORM film_control filmtree  PASTEMASK_BOTTOM 
+\i (00:06:45) FORM film_control filmtree 'MULTISEL YES' PASTEMASK_BOTTOM 
+\i (00:07:50) FORM film_control filmtree  SILKSCREEN_BOTTOM 
+\i (00:07:50) FORM film_control filmtree 'MULTISEL YES' SILKSCREEN_BOTTOM 
+\i (00:07:51) FORM film_control filmtree  SILKSCREEN_TOP 
+\i (00:07:51) FORM film_control filmtree 'MULTISEL YES' SILKSCREEN_TOP 
+\i (00:08:04) FORM film_control filmtree  GND 
+\i (00:08:04) FORM film_control filmtree 'MULTISEL YES' GND 
+\i (00:08:06) FORM film_control filmtree  POWER 
+\i (00:08:06) FORM film_control filmtree 'MULTISEL YES' POWER 
+\i (00:18:16) FORM film_control general_parameters  
+\i (00:18:20) FORM film_control film_control  
+\i (00:21:24) FORM film_control general_parameters  
+\i (00:22:29) FORM film_control cancel  
+\i (00:22:29) setwindow pcb
+\i (00:22:29) generaledit 
+\i (00:22:30) zoom out 1 
+\i (00:22:30) setwindow pcb
+\i (00:22:30) zoom out 879.631 671.074
+\t (00:22:30) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+\i (00:22:30) trapsize 12245
+\i (00:22:30) zoom out 1 
+\i (00:22:30) setwindow pcb
+\i (00:22:30) zoom out 847.794 602.503
+\t (00:22:30) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:22:30) trapsize 24490
+\i (00:22:30) zoom in 1 
+\i (00:22:30) setwindow pcb
+\i (00:22:30) zoom in 833.101 504.544
+\t (00:22:30) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+\i (00:22:30) trapsize 12245
+\i (00:22:31) zoom in 1 
+\i (00:22:31) setwindow pcb
+\i (00:22:31) zoom in 997.183 423.728
+\i (00:22:31) trapsize 6122
+\i (00:22:33) QtSignal CVPLayerGrid CVPConductorsPlan clicked true
+\i (00:22:34) QtSignal CVPLayerGrid CVPConductorsEtch clicked true
+\i (00:22:36) QtSignal CVPLayerGrid CVPConductorsVia clicked true
+\i (00:22:37) QtSignal CVPLayerGrid CVPConductorsPin clicked true
+\i (00:22:37) QtSignal CVPLayerGrid CVPConductorsDrc clicked true
+\i (00:22:41) zoom in 1 
+\i (00:22:41) setwindow pcb
+\i (00:22:41) zoom in 753.509 384.545
+\i (00:22:41) trapsize 3061
+\i (00:22:42) roam start
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 32
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:42) roam x -16
+\i (00:22:42) roam y 16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 32
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x 16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam y -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:43) roam x -16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam y 16
+\i (00:22:44) roam x -16
+\i (00:22:44) zoom out 1 
+\i (00:22:44) setwindow pcb
+\i (00:22:44) zoom out 896.775 424.340
+\i (00:22:44) trapsize 6122
+\i (00:22:44) roam x -16
+\i (00:22:44) roam y 16
+\i (00:22:44) roam x -16
+\i (00:22:44) roam end
+\i (00:22:46) zoom in 1 
+\i (00:22:46) setwindow pcb
+\i (00:22:46) zoom in 853.305 305.564
+\i (00:22:46) trapsize 3061
+\i (00:22:47) roam start
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -32
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -32
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -32
+\i (00:22:47) roam y 16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -32
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam y 16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam y -16
+\i (00:22:47) roam x 16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam x -16
+\i (00:22:47) roam y 16
+\i (00:22:47) roam y 16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam y 16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam x -16
+\i (00:22:48) roam y 16
+\i (00:22:48) zoom out 1 
+\i (00:22:48) setwindow pcb
+\i (00:22:48) zoom out 832.489 452.503
+\i (00:22:48) trapsize 6122
+\i (00:22:48) roam x -16
+\i (00:22:48) roam x -16
+\i (00:22:49) roam end
+\i (00:22:51) QtSignal CVPLayerGrid CVPConductorsPlan clicked false
+\i (00:22:51) QtSignal CVPLayerGrid CVPConductorsEtch clicked false
+\i (00:22:52) QtSignal CVPLayerGrid CVPConductorsVia clicked false
+\i (00:22:52) QtSignal CVPLayerGrid CVPConductorsPin clicked false
+\i (00:22:54) QtSignal CVPLayerGrid CVPConductorsDrc clicked false
+\i (00:22:55) QtSignal CVPLayerGrid CVPAll_LayersPlan clicked true
+\i (00:22:55) QtSignal CVPLayerGrid CVPAll_LayersEtch clicked true
+\i (00:22:56) QtSignal CVPLayerGrid CVPAll_LayersVia clicked true
+\i (00:22:57) QtSignal CVPLayerGrid CVPAll_LayersPin clicked true
+\i (00:22:58) QtSignal CVPLayerGrid CVPAll_LayersDrc clicked true
+\i (00:23:01) zoom in 1 
+\i (00:23:01) setwindow pcb
+\i (00:23:01) zoom in 586.366 416.994
+\i (00:23:01) trapsize 3061
+\i (00:23:01) roam start
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 32
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 32
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 32
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 32
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 32
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x -16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam y 16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam y -16
+\i (00:23:01) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x 16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam y -16
+\i (00:23:02) roam x -16
+\i (00:23:02) roam x -16
+\i (00:23:02) roam x -16
+\i (00:23:02) roam x -16
+\i (00:23:02) roam y 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x 16
+\i (00:23:03) roam y 16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam y -16
+\i (00:23:03) roam x -16
+\i (00:23:03) roam y -16
+\i (00:23:03) roam y -16
+\i (00:23:04) roam end
+\i (00:23:07) zoom out 1 
+\i (00:23:07) setwindow pcb
+\i (00:23:07) zoom out 654.937 218.013
+\i (00:23:07) trapsize 6122
+\i (00:23:07) zoom in 1 
+\i (00:23:07) setwindow pcb
+\i (00:23:07) zoom in 654.937 219.238
+\i (00:23:07) trapsize 3061
+\i (00:23:08) zoom out 1 
+\i (00:23:08) setwindow pcb
+\i (00:23:08) zoom out 576.570 215.565
+\i (00:23:08) trapsize 6122
+\i (00:23:08) zoom out 1 
+\i (00:23:08) setwindow pcb
+\i (00:23:08) zoom out 579.018 215.565
+\i (00:23:08) trapsize 12245
+\i (00:23:08) zoom out 1 
+\i (00:23:08) setwindow pcb
+\i (00:23:08) zoom out 588.814 215.564
+\t (00:23:08) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:23:08) trapsize 24490
+\i (00:23:09) zoom out 1 
+\i (00:23:09) setwindow pcb
+\i (00:23:09) zoom out 324.710 215.564
+\t (00:23:09) Grids are drawn 40.000, 40.000 apart for enhanced viewing.
+\i (00:23:09) trapsize 36017
+\i (00:23:09) zoom out 1 
+\i (00:23:09) setwindow pcb
+\i (00:23:09) zoom out 260.226 -502.872
+\i (00:23:09) trapsize 36017
+\i (00:23:09) zoom in 1 
+\i (00:23:09) setwindow pcb
+\i (00:23:09) zoom in 166.582 -510.076
+\t (00:23:09) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:23:09) trapsize 18008
+\i (00:23:10) zoom in 1 
+\i (00:23:10) setwindow pcb
+\i (00:23:10) zoom in 166.582 -506.474
+\t (00:23:10) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+\i (00:23:10) trapsize 9004
+\i (00:23:10) roam start
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -32
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -32
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -32
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x 16
+\i (00:23:10) roam y -32
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:10) roam y 16
+\i (00:23:10) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam y 16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam x -16
+\i (00:23:11) roam end
+\i (00:23:12) zoom in 1 
+\i (00:23:12) setwindow pcb
+\i (00:23:12) zoom in 939.146 258.886
+\i (00:23:12) trapsize 4502
+\i (00:23:13) roam start
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam x -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -32
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -32
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam y -16
+\i (00:23:13) roam x 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam x 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam x 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam y 16
+\i (00:23:13) roam end
+\i (00:23:20) ncdrill legend 
+   (00:23:20) Loading mfg.cxt 
+\i (00:23:24) setwindow form.nc_drilllegend
+\i (00:23:24) FORM nc_drilllegend done  
+\i (00:23:26) setwindow pcb
+\i (00:23:26) pick grid 1286.709 802.741
+\t (00:23:26) last pick:  1285.000 805.000
+\w (00:23:26) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:28) pick grid 1391.158 837.858
+\t (00:23:28) last pick:  1390.000 840.000
+\w (00:23:28) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:30) roam start
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 32
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 32
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y -16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam x 16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:30) roam y 16
+\i (00:23:30) roam x -16
+\i (00:23:31) roam end
+\i (00:23:32) prepopup 1335.332 824.352
+\i (00:23:34) pick grid 1337.133 824.352
+\t (00:23:34) last pick:  1335.000 825.000
+\w (00:23:34) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:35) pick grid 1317.323 823.451
+\t (00:23:35) last pick:  1315.000 825.000
+\w (00:23:35) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:36) pick grid 1314.622 825.252
+\t (00:23:36) last pick:  1315.000 825.000
+\w (00:23:36) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:37) pick grid 1311.921 816.248
+\t (00:23:37) last pick:  1310.000 815.000
+\w (00:23:37) WARNING(SPMHSK-25): Design extents not sufficient, select origin again.
+\i (00:23:38) zoom out 1 
+\i (00:23:38) setwindow pcb
+\i (00:23:38) zoom out 1308.319 817.148
+\i (00:23:38) trapsize 9004
+\i (00:23:38) zoom out 1 
+\i (00:23:38) setwindow pcb
+\i (00:23:38) zoom out 1308.319 817.148
+\t (00:23:38) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:23:39) trapsize 18008
+\i (00:23:40) pick grid -1713.502 -411.029
+\t (00:23:40) last pick:  -1715.000 -410.000
+\t (00:23:40) NC Drill Legend generation successful
+\i (00:23:40) generaledit 
+\i (00:23:42) zoom in 1 
+\i (00:23:42) setwindow pcb
+\i (00:23:42) zoom in 526.752 -807.216
+\t (00:23:42) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+\i (00:23:42) trapsize 9004
+\i (00:23:42) zoom out 1 
+\i (00:23:42) setwindow pcb
+\i (00:23:42) zoom out 526.752 -807.216
+\t (00:23:42) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:23:42) trapsize 18008
+\i (00:23:43) zoom out 1 
+\i (00:23:43) setwindow pcb
+\i (00:23:43) zoom out 1074.210 -915.267
+\t (00:23:43) Grids are drawn 40.000, 40.000 apart for enhanced viewing.
+\i (00:23:43) trapsize 36017
+\i (00:23:43) zoom in 1 
+\i (00:23:43) setwindow pcb
+\i (00:23:43) zoom in 1823.362 -13.042
+\t (00:23:43) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:23:43) trapsize 18008
+\i (00:23:45) roam start
+\i (00:23:45) roam x 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x -16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x -16
+\i (00:23:45) roam y 16
+\i (00:23:45) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam x -16
+\i (00:23:46) roam y -16
+\i (00:23:46) roam end
+\i (00:24:45) nctape_full 
+\i (00:24:53) setwindow form.nc_drill
+\i (00:24:53) FORM nc_drill parameters  
+\i (00:25:01) setwindow form.nc_parameters
+\i (00:25:01) FORM nc_parameters integer_places 5 
+\i (00:25:01) FORM nc_parameters suppress_lead_zeroes YES 
+\i (00:25:01) FORM nc_parameters enhanced_format YES 
+\i (00:25:08) FORM nc_parameters done  
+\i (00:25:15) setwindow form.nc_drill
+\i (00:25:15) FORM nc_drill optimize YES 
+\i (00:25:15) FORM nc_drill auto_tool_select YES 
+\i (00:25:18) FORM nc_drill execute  
+\t (00:25:18) Starting Generating NC Drill...
+\i (00:26:08) FORM nc_drill cancel  
+\i (00:26:08) setwindow pcb
+\i (00:26:08) generaledit 
+\i (00:26:19) roam x 96 
+\i (00:26:19) roam x 96
+\i (00:27:00) artwork 
+\w (00:27:00) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:27:01) fillin confirm
+\i (00:27:02) setwindow form.film_control
+\i (00:27:02) FORM film_control film_control  
+\i (00:27:05) FORM film_control select_all  
+\i (00:27:08) FORM film_control filmtree  drill-1-4 
+\i (00:27:10) FORM film_control filmtree  TOP 
+\i (00:27:23) FORM film_control cancel  
+\i (00:27:23) setwindow pcb
+\i (00:27:23) generaledit 
+\i (00:27:34) dbdoctor 
+\i (00:27:52) setwindow form.dbdoctor_allegro
+\i (00:27:52) FORM dbdoctor_allegro drc YES 
+\i (00:27:53) FORM dbdoctor_allegro shapes YES 
+\i (00:27:53) FORM dbdoctor_allegro xnets YES 
+\i (00:27:54) FORM dbdoctor_allegro execute  
+\t (00:27:54) Dbdoctor in progress - wait...
+\t (00:27:54) Checking db records
+\t (00:27:54)     checking for orphans...
+\t (00:27:54)     Checked 100 percent
+\t (00:27:54) Regenerating DRC
+\t (00:27:54)   Original DRC errors: 0
+\t (00:27:54) Performing DRC...
+\t (00:27:54) The number of threads for DRC checking is reduced from 20 to the maximum supported (16).
+\t (00:27:54) Multithreaded DRC update (16 threads).
+\t (00:27:55) No DRC errors detected.
+\t (00:27:55)   Updated DRC errors:  0
+\t (00:27:55) Done dbdoctor.
+\t (00:27:55) Dbdoctor completed.
+\i (00:28:04) FORM dbdoctor_allegro close  
+\i (00:28:04) setwindow pcb
+\i (00:28:04) generaledit 
+\i (00:28:16) status 
+\i (00:28:16) generaledit 
+\i (00:28:22) setwindow form.status
+\i (00:28:22) FORM status done  
+\i (00:28:38) setwindow pcb
+\i (00:28:38) artwork 
+\w (00:28:38) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:28:40) fillin confirm
+\i (00:28:41) setwindow form.film_control
+\i (00:28:41) FORM film_control film_control  
+\i (00:28:42) FORM film_control select_all  
+\i (00:28:47) FORM film_control create  
+\i (00:28:50) fillin yes 
+\t (00:28:50) Checking db records
+\t (00:28:50)     checking for orphans...
+\t (00:28:50)     Checked 100 percent
+\t (00:28:50) Done dbdoctor.
+\t (00:28:50) Starting Create artwork films...
+\w (00:28:50) WARNING(SPMHGE-269): artwork had warnings, use Viewlog to review the log file.
+\w (00:28:51) Artwork generated with warnings.
+\i (00:29:17) setwindow text
+\i (00:29:17) close
+\i (00:29:20) setwindow form.film_control
+\i (00:29:20) FORM film_control ok  
+\i (00:29:20) setwindow pcb
+\i (00:29:20) generaledit 
+\i (00:31:48) color192 
+\i (00:31:48) generaledit 
+\i (00:31:50) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:32:01) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Manufacturing
+\i (00:32:07) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Ncdrill_Legend" Mfg 1
+\i (00:32:07) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 3 0
+\i (00:32:07) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:32:59) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Ncdrill_Figure" Mfg 1
+\i (00:32:59) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 2 0
+\i (00:32:59) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:33:00) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:33:00) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Nclegend-1-2" Mfg 1
+\i (00:33:00) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 4 0
+\i (00:33:00) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:33:11) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry "Board geometry"
+\i (00:33:19) QtSignal ColorVisibilityDialog CVDOkButton clicked
+\i (00:33:21) zoom in 1 
+\i (00:33:21) setwindow pcb
+\i (00:33:21) zoom in 642.005 -117.492
+\t (00:33:21) Grids are drawn 10.000, 10.000 apart for enhanced viewing.
+   (00:33:21) Loading signal.cxt 
+\i (00:33:21) trapsize 9004
+\i (00:33:22) roam start
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:22) roam x -16
+\i (00:33:22) roam y -16
+\i (00:33:23) roam x -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam x -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam x -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam x -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam x -16
+\i (00:33:23) roam y -16
+\i (00:33:23) roam end
+\i (00:33:29) artwork 
+\w (00:33:29) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:33:30) fillin confirm
+\i (00:33:31) setwindow form.film_control
+\i (00:33:31) FORM film_control film_control  
+\i (00:33:33) FORM film_control filmtree  drill 
+\i (00:33:37) FORM film_control filmtree  drill-1-4 
+\i (00:33:39) FORM film_control filmtree  outline 
+\i (00:34:04) FORM film_control filmtree  MANUFACTURING/NCLEGEND-1-4 drill-1-4 
+\i (00:34:04) FORM film_control filmtree  'BOARD GEOMETRY/DIMENSION' drill 
+\i (00:34:05) FORM film_control filmtree  SOLDERMASK_TOP 
+\i (00:34:10) FORM film_control load  
+\i (00:34:26) fillin "menu_cancel"
+\i (00:34:29) FORM film_control filmtree popup Add SOLDERMASK_TOP 
+\i (00:34:42) fillin "NCDRILL"
+\i (00:34:44) FORM film_control filmtree  NCDRILL 
+\i (00:35:04) FORM film_control filmtree  POWER 
+\i (00:35:05) FORM film_control filmtree  NCDRILL 
+\i (00:35:10) FORM film_control filmtree popup Cut NCDRILL 
+\i (00:35:13) FORM film_control cancel  
+\i (00:35:13) setwindow pcb
+\i (00:35:13) generaledit 
+\i (00:35:14) zoom in 1 
+\i (00:35:14) setwindow pcb
+\i (00:35:14) zoom in 1450.586 586.640
+\i (00:35:14) trapsize 4502
+\i (00:35:23) color192 
+\i (00:35:23) generaledit 
+\i (00:35:26) QtSignal CVDLayerContainer CVDVisibilityOff clicked
+\i (00:35:31) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Manufacturing
+\i (00:35:35) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Ncdrill_Figure" Mfg 1
+\i (00:35:35) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 2 0
+\i (00:35:35) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:35:36) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Ncdrill_Legend" Mfg 1
+\i (00:35:36) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 3 0
+\i (00:35:36) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:35:37) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Nclegend-1-2" Mfg 1
+\i (00:35:37) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 4 0
+\i (00:35:37) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:35:38) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Nclegend-1-4" Mfg 1
+\i (00:35:38) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 5 0
+\i (00:35:38) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:35:42) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry "Board geometry"
+\i (00:35:53) QtSignal CVDLayerTable CVDLayerTableDelegate clickedBox "Design_Outline" BrdGeo 1
+\i (00:35:53) QtSignal CVDLayerSplitter CVDLayerTable dataChanged 5 0
+\i (00:35:53) QtSignal CVDLayerSplitter CVDLayerTable selectionChanged
+\i (00:35:56) QtSignal ColorVisibilityDialog CVDOkButton clicked
+\i (00:35:57) zoom out 1 
+\i (00:35:57) setwindow pcb
+\i (00:35:57) zoom out 647.409 332.721
+\i (00:35:57) trapsize 9004
+\i (00:35:58) roam start
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 32
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:58) roam y 16
+\i (00:35:58) roam x -16
+\i (00:35:59) roam y 16
+\i (00:35:59) roam x -16
+\i (00:35:59) roam x -16
+\i (00:35:59) roam x -16
+\i (00:35:59) roam y 16
+\i (00:35:59) roam x -16
+\i (00:35:59) roam x -16
+\i (00:35:59) roam y 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam x 16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:35:59) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam y -16
+\i (00:36:00) roam x 16
+\i (00:36:00) roam end
+\i (00:36:12) artwork 
+\w (00:36:12) Artwork will be rounded down because the database is in MILS with precision 3 requiring artwork precision of 7 decimal places, which is greater than the maximum of 6. Rounding down might result in inaccurate arc coordinates in the output files and possible shape/void plotting failures. For raster artwork formats, artwork accuracy must be at least one place greater than the database accuracy, up to the maximum accuracy allowed by the selected output format. Use GDSII or IPC2581 manufacturing format that support the level of database accuracy set.
+\i (00:36:14) fillin confirm
+\i (00:36:14) setwindow form.film_control
+\i (00:36:14) FORM film_control film_control  
+\i (00:36:16) FORM film_control filmtree  drill-1-4 
+\i (00:36:17) FORM film_control filmtree popup Add drill-1-4 
+\i (00:36:24) fillin "NCDRILL"
+\i (00:36:26) FORM film_control filmtree  NCDRILL 
+\i (00:36:36) FORM film_control filmtree  drill-1-4 
+\i (00:36:47) FORM film_control select_all  
+\i (00:36:48) FORM film_control create  
+\i (00:36:52) fillin yes 
+\t (00:36:52) Checking db records
+\t (00:36:52)     checking for orphans...
+\t (00:36:52)     Checked 100 percent
+\t (00:36:52) Done dbdoctor.
+\t (00:36:52) Starting Create artwork films...
+\w (00:36:53) WARNING(SPMHGE-269): artwork had warnings, use Viewlog to review the log file.
+\w (00:36:54) Artwork generated with warnings.
+\i (00:36:55) setwindow text
+\i (00:36:55) close
+\i (00:36:56) setwindow form.film_control
+\i (00:36:56) FORM film_control cancel  
+\i (00:36:56) setwindow pcb
+\i (00:36:56) generaledit 
+\i (00:36:56) exit 
+\e (00:36:56) Do you want to save the changes you made to SCA100T-mod.brd?
+\i (00:36:59) fillin yes 
+\t (00:36:59)     Journal end - Tue Mar 10 00:29:44 2026

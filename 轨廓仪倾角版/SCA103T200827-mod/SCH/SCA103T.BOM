@@ -1,0 +1,35 @@
+  Revised: Monday, August 31, 2020
+          Revision: 
+
+
+
+
+
+
+
+Bill Of Materials       December 22,2025      15:26:02	Page1
+
+Item	Quantity	Reference	Part	PCB Footprint
+______________________________________________
+
+1	1	C1	330pF/0R	C1206
+2	1	C2	4.7uF/5R	Case-C-EIA6032-28
+3	1	C3	10uF/3mR	C1206
+4	1	C4	47nF/1mR	C1206
+5	1	C5	10u/3mR	C1206
+6	9	C6,C7,C8,C9,C10,C11,C12,	0.1u	C0603
+		C13,C14
+7	1	D1	1A 340mV	SMBF-ss34BF
+8	1	FB1	470R/1.5A	R0603
+9	1	J1	CON7	EBC7
+10	1	L1	33uH/1.44mR	SMD4_4
+11	1	R1	75k	R0603
+12	1	R2	51k	R0603
+13	1	R3	13.3k	R0603
+14	3	R4,R6,R7	510R	R0603
+15	1	R5	2k	R0603
+16	2	TP1,TP2	TEST POINT	TPC130H80T
+17	1	U1	LM27313	dbv5
+18	1	U2	TPS76350	dbv5
+19	1	U3	SCA103T-D04	SCA100T-D01
+20	4	U4,U5,U6,U7	SN74LVC1T45DCK	DCK6

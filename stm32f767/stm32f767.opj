@@ -1,0 +1,76 @@
+(ExpressProject "stm32f767"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 S039 (4153571)  [11/4/2023]-[03/12/26]")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\library1.olb"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\stm32f767.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (Board_sim_option "VHDL_flow"))
+  (Folder "Layout")
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs")
+  (PartMRUSelector
+    (STM32F767IGT6
+      (FullPartName "STM32F767IGT6B.Normal")
+      (LibraryName "E:\ZIYANXIANGMU\STM32F767\LIBRARY1.OLB")
+      (DeviceIndex "1"))
+    (8051
+      (FullPartName "8051.Normal")
+      (LibraryName
+         "E:\CADENCE\SPB_17.4\TOOLS\CAPTURE\LIBRARY\MICROCONTROLLER.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory
+     "E:\u beifen\software_install\cadence\cadencefengzhuang\Library_17.4\SCH")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "e:\ziyanxiangmu\stm32f767\stm32f767.dsn")
+      (Path "Design Resources" "e:\ziyanxiangmu\stm32f767\stm32f767.dsn"
+         "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Select "Design Resources" "e:\ziyanxiangmu\stm32f767\stm32f767.dsn"
+         "SCHEMATIC1" "MCU"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 570"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 28 5 1461 28 592")
+        (Scroll "50 962")
+        (Zoom "256")
+        (Occurrence "/"))
+      (Path "E:\ZIYANXIANGMU\STM32F767\STM32F767.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "MCU"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1461 28 592")
+        (Scroll "0 0")
+        (Zoom "128")
+        (Occurrence "/"))
+      (Path "E:\ZIYANXIANGMU\STM32F767\STM32F767.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "POWER")))
+  (MPSSessionName "dream"))

@@ -1,0 +1,965 @@
+\t (00:00:08) allegro_free_viewer 17.4 S039 Windows SPB 64-bit Edition
+\t (00:00:08)     Journal start - Thu Dec 11 09:17:51 2025
+\t (00:00:08)         Host=DESKTOP-D8PK9D1 User=25583 Pid=23368 CPUs=16
+\t (00:00:08) CmdLine= C:\Software\cadence\Cadence\Cadence\SPB_17.4\tools\bin\allegro_free_viewer.exe
+\t (00:00:08) 
+\t (00:00:09) Starting new design...
+\i (00:00:09) QtSignal ADTableContainerWidget ADTableTab currentChanged Nets
+\i (00:00:09) QtSignal ADTableContainerWidget ADTableTab currentChanged Pins
+\i (00:00:09) QtSignal ADTableContainerWidget ADTableTab currentChanged "Traces/Lines/Wires"
+\i (00:00:09) QtSignal ADTableContainerWidget ADTableTab currentChanged Vias
+\i (00:00:09) QtSignal ADTableContainerWidget ADTableTab currentChanged
+\i (00:00:09) trapsize 1347
+\i (00:00:09) trapsize 828
+\i (00:00:10) updateport PropPane
+\i (00:00:10) updateport CVPane
+\i (00:00:10) ucpedit 
+\i (00:00:14) open 
+\i (00:00:23) fillin "SCA100T-mod.brd"
+\t (00:00:24) Opening existing design...
+\w (00:00:24)  Design outline not created.
+\i (00:00:24) QtSignal ADTableContainerWidget ADTableTab currentChanged "Components (34)"
+\i (00:00:24) trapsize 3485
+\d (00:00:24) Design opened: C:/Users/25583/Desktop/Project Materials/GuiKuoYi/郑中智资料/钢轨廓形测量仪/LKY/SCA103T200827-mod/SCA103T200827-mod/PCB/SCA100T-mod.brd
+\i (00:00:24) updateport PropPane
+\i (00:00:24) ucpedit 
+\i (00:00:25) zoom out 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom out 437.586 561.340
+\i (00:00:25) trapsize 6970
+\i (00:00:25) zoom out 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom out 437.586 561.340
+\t (00:00:25) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:00:25) trapsize 13940
+\i (00:00:25) zoom out 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom out 437.586 561.340
+\t (00:00:25) Grids are drawn 40.000, 40.000 apart for enhanced viewing.
+\i (00:00:25) trapsize 27881
+\i (00:00:25) zoom in 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom in -1282.762 494.426
+\t (00:00:25) Grids are drawn 20.000, 20.000 apart for enhanced viewing.
+\i (00:00:25) trapsize 13940
+\i (00:00:26) zoom in 1 
+\i (00:00:26) setwindow pcb
+\i (00:00:26) zoom in -1279.973 491.638
+\i (00:00:26) trapsize 6970
+\i (00:00:26) zoom out 1 
+\i (00:00:26) setwindow pcb
+\i (00:00:26) zoom out -895.221 466.546
+\i (00:00:26) trapsize 13940
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in 1098.242 140.343
+\i (00:00:27) trapsize 6970
+\i (00:04:42) xrefdes D1 
+\i (00:04:42) xNet N187855 
+\i (00:04:42) xrefdes C6 
+\i (00:04:42) xNet +5V 
+\i (00:04:42) xrefdes R3 
+\i (00:04:42) xNet +5V_E 
+\i (00:04:42) xNet Csb 
+\i (00:04:42) xNet 0 
+\i (00:04:42) xrefdes U3 
+\i (00:04:42) xNet N183889 
+\i (00:04:42) xNet N187685 
+\i (00:04:42) xNet +3V3 
+\i (00:04:42) xrefdes C4 
+\i (00:04:42) xrefdes C2 
+\i (00:04:42) xNet N183871 
+\i (00:04:42) xrefdes R2 
+\i (00:04:42) xNet N187827 
+\i (00:04:42) xNet N196281 
+\i (00:04:42) xNet Mosi_Dut 
+\i (00:04:42) xNet +8V 
+\i (00:04:42) xrefdes C1 
+\i (00:04:42) xNet Sck_Dut 
+\i (00:04:42) xNet Mosi 
+\i (00:04:42) xrefdes L1 
+\i (00:04:42) xrefdes Fb1 
+\i (00:04:42) xrefdes R1 
+\i (00:04:42) xNet Miso_Dut 
+\i (00:04:42) xNet Miso 
+\i (00:04:42) xrefdes C3 
+\i (00:04:42) xNet Sck 
+\i (00:04:42) xrefdes U2 
+\i (00:04:42) xrefdes U1 
+\i (00:04:42) xrefdes C5 
+\i (00:04:42) xrefdes Tp2 
+\i (00:04:42) xrefdes J1 
+\i (00:04:42) xrefdes Tp1 
+\i (00:04:42) xNet Csb_Dut 
+\i (00:04:42) xname_flush 
+\i (00:04:42) trapsize 9236
+\i (00:04:43) xrefdes '!' D1 
+\i (00:04:43) xNet '!' N187855 
+\i (00:04:43) xrefdes '!' C6 
+\i (00:04:43) xNet '!' +5V 
+\i (00:04:43) xrefdes '!' R3 
+\i (00:04:43) xNet '!' +5V_E 
+\i (00:04:43) xNet '!' Csb 
+\i (00:04:43) xNet '!' 0 
+\i (00:04:43) xrefdes '!' U3 
+\i (00:04:43) xNet '!' N183889 
+\i (00:04:43) xNet '!' N187685 
+\i (00:04:43) xNet '!' +3V3 
+\i (00:04:43) xrefdes '!' C4 
+\i (00:04:43) xrefdes '!' C2 
+\i (00:04:43) xNet '!' N183871 
+\i (00:04:43) xrefdes '!' R2 
+\i (00:04:43) xNet '!' N187827 
+\i (00:04:43) xNet '!' N196281 
+\i (00:04:43) xNet '!' Mosi_Dut 
+\i (00:04:43) xNet '!' +8V 
+\i (00:04:43) xrefdes '!' C1 
+\i (00:04:43) xNet '!' Sck_Dut 
+\i (00:04:43) xNet '!' Mosi 
+\i (00:04:43) xrefdes '!' L1 
+\i (00:04:43) xrefdes '!' Fb1 
+\i (00:04:43) xrefdes '!' R1 
+\i (00:04:43) xNet '!' Miso_Dut 
+\i (00:04:43) xNet '!' Miso 
+\i (00:04:43) xrefdes '!' C3 
+\i (00:04:43) xNet '!' Sck 
+\i (00:04:43) xrefdes '!' U2 
+\i (00:04:43) xrefdes '!' U1 
+\i (00:04:43) xrefdes '!' C5 
+\i (00:04:43) xrefdes '!' Tp2 
+\i (00:04:43) xrefdes '!' J1 
+\i (00:04:43) xrefdes '!' Tp1 
+\i (00:04:43) xNet '!' Csb_Dut 
+\i (00:04:43) xname_flush '!' 
+\i (00:04:46) xrefdes D1 
+\i (00:04:46) xNet N187855 
+\i (00:04:46) xrefdes C6 
+\i (00:04:46) xNet +5V 
+\i (00:04:46) xrefdes R3 
+\i (00:04:46) xNet +5V_E 
+\i (00:04:46) xNet Csb 
+\i (00:04:46) xNet 0 
+\i (00:04:46) xrefdes U3 
+\i (00:04:46) xNet N183889 
+\i (00:04:46) xNet N187685 
+\i (00:04:46) xNet +3V3 
+\i (00:04:46) xrefdes C4 
+\i (00:04:46) xrefdes C2 
+\i (00:04:46) xNet N183871 
+\i (00:04:46) xrefdes R2 
+\i (00:04:46) xNet N187827 
+\i (00:04:46) xNet N196281 
+\i (00:04:46) xNet Mosi_Dut 
+\i (00:04:46) xNet +8V 
+\i (00:04:46) xrefdes C1 
+\i (00:04:46) xNet Sck_Dut 
+\i (00:04:46) xNet Mosi 
+\i (00:04:46) xrefdes L1 
+\i (00:04:46) xrefdes Fb1 
+\i (00:04:46) xrefdes R1 
+\i (00:04:46) xNet Miso_Dut 
+\i (00:04:46) xNet Miso 
+\i (00:04:46) xrefdes C3 
+\i (00:04:46) xNet Sck 
+\i (00:04:46) xrefdes U2 
+\i (00:04:46) xrefdes U1 
+\i (00:04:46) xrefdes C5 
+\i (00:04:46) xrefdes Tp2 
+\i (00:04:46) xrefdes J1 
+\i (00:04:46) xrefdes Tp1 
+\i (00:04:46) xNet Csb_Dut 
+\i (00:04:46) xname_flush 
+\i (00:04:46) trapsize 9236
+\i (00:04:47) xrefdes '!' D1 
+\i (00:04:47) xNet '!' N187855 
+\i (00:04:47) xrefdes '!' C6 
+\i (00:04:47) xNet '!' +5V 
+\i (00:04:47) xrefdes '!' R3 
+\i (00:04:47) xNet '!' +5V_E 
+\i (00:04:47) xNet '!' Csb 
+\i (00:04:47) xNet '!' 0 
+\i (00:04:47) xrefdes '!' U3 
+\i (00:04:47) xNet '!' N183889 
+\i (00:04:47) xNet '!' N187685 
+\i (00:04:47) xNet '!' +3V3 
+\i (00:04:47) xrefdes '!' C4 
+\i (00:04:47) xrefdes '!' C2 
+\i (00:04:47) xNet '!' N183871 
+\i (00:04:47) xrefdes '!' R2 
+\i (00:04:47) xNet '!' N187827 
+\i (00:04:47) xNet '!' N196281 
+\i (00:04:47) xNet '!' Mosi_Dut 
+\i (00:04:47) xNet '!' +8V 
+\i (00:04:47) xrefdes '!' C1 
+\i (00:04:47) xNet '!' Sck_Dut 
+\i (00:04:47) xNet '!' Mosi 
+\i (00:04:47) xrefdes '!' L1 
+\i (00:04:47) xrefdes '!' Fb1 
+\i (00:04:47) xrefdes '!' R1 
+\i (00:04:47) xNet '!' Miso_Dut 
+\i (00:04:47) xNet '!' Miso 
+\i (00:04:47) xrefdes '!' C3 
+\i (00:04:47) xNet '!' Sck 
+\i (00:04:47) xrefdes '!' U2 
+\i (00:04:47) xrefdes '!' U1 
+\i (00:04:47) xrefdes '!' C5 
+\i (00:04:47) xrefdes '!' Tp2 
+\i (00:04:47) xrefdes '!' J1 
+\i (00:04:47) xrefdes '!' Tp1 
+\i (00:04:47) xNet '!' Csb_Dut 
+\i (00:04:47) xname_flush '!' 
+\i (00:07:06) xNet Miso_Dut 
+\i (00:07:06) xname_flush 
+\i (00:07:06) trapsize 1527
+\i (00:07:06) updateport SearchPane
+\i (00:07:06) updateport PropPane
+\i (00:07:07) xNet '!' Miso_Dut 
+\i (00:07:07) xname_flush '!' 
+\i (00:08:23) xNet +5V_E 
+\i (00:08:23) xNet Csb 
+\i (00:08:23) xNet +3V3 
+\i (00:08:23) xNet 0 
+\i (00:08:23) xNet Mosi 
+\i (00:08:23) xNet Miso 
+\i (00:08:23) xNet Sck 
+\i (00:08:23) xrefdes J1 
+\i (00:08:23) xname_flush 
+\i (00:08:23) trapsize 8761
+\i (00:08:23) xNet '!' +5V_E 
+\i (00:08:23) xNet '!' Csb 
+\i (00:08:23) xNet '!' +3V3 
+\i (00:08:23) xNet '!' 0 
+\i (00:08:23) xNet '!' Mosi 
+\i (00:08:23) xNet '!' Miso 
+\i (00:08:23) xNet '!' Sck 
+\i (00:08:23) xrefdes '!' J1 
+\i (00:08:23) xname_flush '!' 
+\i (00:08:24) xNet +5V_E 
+\i (00:08:24) xname_flush 
+\i (00:08:24) trapsize 2570
+\i (00:08:25) updateport SearchPane
+\i (00:08:25) updateport PropPane
+\i (00:08:44) xNet '!' +5V_E 
+\i (00:08:44) xname_flush '!' 
+\i (00:08:45) xNet +5V_E 
+\i (00:08:45) xNet Csb 
+\i (00:08:45) xNet +3V3 
+\i (00:08:45) xNet 0 
+\i (00:08:45) xNet Mosi 
+\i (00:08:45) xNet Miso 
+\i (00:08:45) xNet Sck 
+\i (00:08:45) xrefdes J1 
+\i (00:08:45) xname_flush 
+\i (00:08:45) trapsize 8761
+\i (00:08:45) xNet '!' +5V_E 
+\i (00:08:45) xNet '!' Csb 
+\i (00:08:45) xNet '!' +3V3 
+\i (00:08:45) xNet '!' 0 
+\i (00:08:45) xNet '!' Mosi 
+\i (00:08:45) xNet '!' Miso 
+\i (00:08:45) xNet '!' Sck 
+\i (00:08:45) xrefdes '!' J1 
+\i (00:08:45) xname_flush '!' 
+\i (00:08:46) xNet +5V_E 
+\i (00:08:46) xNet Csb 
+\i (00:08:46) xNet +3V3 
+\i (00:08:46) xNet 0 
+\i (00:08:46) xNet Mosi 
+\i (00:08:46) xNet Miso 
+\i (00:08:46) xNet Sck 
+\i (00:08:46) xrefdes J1 
+\i (00:08:46) xname_flush 
+\i (00:08:46) trapsize 8761
+\i (00:08:46) xNet '!' +5V_E 
+\i (00:08:46) xNet '!' Csb 
+\i (00:08:46) xNet '!' +3V3 
+\i (00:08:46) xNet '!' 0 
+\i (00:08:46) xNet '!' Mosi 
+\i (00:08:46) xNet '!' Miso 
+\i (00:08:46) xNet '!' Sck 
+\i (00:08:46) xrefdes '!' J1 
+\i (00:08:46) xname_flush '!' 
+\i (00:08:47) xNet +5V_E 
+\i (00:08:47) xNet Csb 
+\i (00:08:47) xNet +3V3 
+\i (00:08:47) xNet 0 
+\i (00:08:47) xNet Mosi 
+\i (00:08:47) xNet Miso 
+\i (00:08:47) xNet Sck 
+\i (00:08:47) xrefdes J1 
+\i (00:08:47) xname_flush 
+\i (00:08:47) trapsize 8761
+\i (00:08:47) xNet '!' +5V_E 
+\i (00:08:47) xNet '!' Csb 
+\i (00:08:47) xNet '!' +3V3 
+\i (00:08:47) xNet '!' 0 
+\i (00:08:47) xNet '!' Mosi 
+\i (00:08:47) xNet '!' Miso 
+\i (00:08:47) xNet '!' Sck 
+\i (00:08:47) xrefdes '!' J1 
+\i (00:08:47) xname_flush '!' 
+\i (00:08:49) xNet +5V_E 
+\i (00:08:49) xNet Csb 
+\i (00:08:49) xNet +3V3 
+\i (00:08:49) xNet 0 
+\i (00:08:49) xNet Mosi 
+\i (00:08:49) xNet Miso 
+\i (00:08:49) xNet Sck 
+\i (00:08:49) xrefdes J1 
+\i (00:08:49) xname_flush 
+\i (00:08:49) trapsize 8761
+\i (00:08:49) xNet '!' +5V_E 
+\i (00:08:49) xNet '!' Csb 
+\i (00:08:49) xNet '!' +3V3 
+\i (00:08:49) xNet '!' 0 
+\i (00:08:49) xNet '!' Mosi 
+\i (00:08:49) xNet '!' Miso 
+\i (00:08:49) xNet '!' Sck 
+\i (00:08:49) xrefdes '!' J1 
+\i (00:08:49) xname_flush '!' 
+\i (00:08:50) xNet +5V_E 
+\i (00:08:50) xNet Csb 
+\i (00:08:50) xNet +3V3 
+\i (00:08:50) xNet 0 
+\i (00:08:50) xNet Mosi 
+\i (00:08:50) xNet Miso 
+\i (00:08:50) xNet Sck 
+\i (00:08:50) xrefdes J1 
+\i (00:08:50) xname_flush 
+\i (00:08:50) trapsize 8761
+\i (00:08:50) xNet '!' +5V_E 
+\i (00:08:50) xNet '!' Csb 
+\i (00:08:50) xNet '!' +3V3 
+\i (00:08:50) xNet '!' 0 
+\i (00:08:50) xNet '!' Mosi 
+\i (00:08:50) xNet '!' Miso 
+\i (00:08:50) xNet '!' Sck 
+\i (00:08:50) xrefdes '!' J1 
+\i (00:08:50) xname_flush '!' 
+\i (00:08:51) xNet +5V_E 
+\i (00:08:51) xNet Csb 
+\i (00:08:51) xNet +3V3 
+\i (00:08:51) xNet 0 
+\i (00:08:51) xNet Mosi 
+\i (00:08:51) xNet Miso 
+\i (00:08:51) xNet Sck 
+\i (00:08:51) xrefdes J1 
+\i (00:08:51) xname_flush 
+\i (00:08:51) trapsize 8761
+\i (00:08:51) xNet '!' +5V_E 
+\i (00:08:51) xNet '!' Csb 
+\i (00:08:51) xNet '!' +3V3 
+\i (00:08:51) xNet '!' 0 
+\i (00:08:51) xNet '!' Mosi 
+\i (00:08:51) xNet '!' Miso 
+\i (00:08:51) xNet '!' Sck 
+\i (00:08:51) xrefdes '!' J1 
+\i (00:08:51) xname_flush '!' 
+\i (00:08:54) xNet N184241 
+\i (00:08:54) xNet Miso 
+\i (00:08:54) xrefdes R5 
+\i (00:08:54) xrefdes C10 
+\i (00:08:54) xNet +5V 
+\i (00:08:54) xNet Miso_Dut 
+\i (00:08:54) xNet +3V3 
+\i (00:08:54) xNet 0 
+\i (00:08:54) xNet Csb 
+\i (00:08:54) xrefdes U5 
+\i (00:08:54) xrefdes C9 
+\i (00:08:54) xname_flush 
+\i (00:08:54) trapsize 8761
+\i (00:08:54) xNet '!' N184241 
+\i (00:08:54) xNet '!' Miso 
+\i (00:08:54) xrefdes '!' R5 
+\i (00:08:54) xrefdes '!' C10 
+\i (00:08:54) xNet '!' +5V 
+\i (00:08:54) xNet '!' Miso_Dut 
+\i (00:08:54) xNet '!' +3V3 
+\i (00:08:54) xNet '!' 0 
+\i (00:08:54) xNet '!' Csb 
+\i (00:08:54) xrefdes '!' U5 
+\i (00:08:54) xrefdes '!' C9 
+\i (00:08:54) xname_flush '!' 
+\i (00:08:56) xNet N184241 
+\i (00:08:56) xNet Miso 
+\i (00:08:56) xrefdes R5 
+\i (00:08:56) xrefdes C10 
+\i (00:08:56) xNet +5V 
+\i (00:08:56) xNet Miso_Dut 
+\i (00:08:56) xNet +3V3 
+\i (00:08:56) xNet 0 
+\i (00:08:56) xNet Csb 
+\i (00:08:56) xrefdes U5 
+\i (00:08:56) xrefdes C9 
+\i (00:08:56) xname_flush 
+\i (00:08:56) trapsize 8761
+\i (00:08:57) xNet '!' N184241 
+\i (00:08:57) xNet '!' Miso 
+\i (00:08:57) xrefdes '!' R5 
+\i (00:08:57) xrefdes '!' C10 
+\i (00:08:57) xNet '!' +5V 
+\i (00:08:57) xNet '!' Miso_Dut 
+\i (00:08:57) xNet '!' +3V3 
+\i (00:08:57) xNet '!' 0 
+\i (00:08:57) xNet '!' Csb 
+\i (00:08:57) xrefdes '!' U5 
+\i (00:08:57) xrefdes '!' C9 
+\i (00:08:57) xname_flush '!' 
+\i (00:08:58) xNet N184241 
+\i (00:08:58) xNet Miso 
+\i (00:08:58) xrefdes R5 
+\i (00:08:58) xrefdes C10 
+\i (00:08:58) xNet +5V 
+\i (00:08:58) xNet Miso_Dut 
+\i (00:08:58) xNet +3V3 
+\i (00:08:58) xNet 0 
+\i (00:08:58) xNet Csb 
+\i (00:08:58) xrefdes U5 
+\i (00:08:58) xrefdes C9 
+\i (00:08:58) xname_flush 
+\i (00:08:58) trapsize 8761
+\i (00:08:58) xNet '!' N184241 
+\i (00:08:58) xNet '!' Miso 
+\i (00:08:58) xrefdes '!' R5 
+\i (00:08:58) xrefdes '!' C10 
+\i (00:08:58) xNet '!' +5V 
+\i (00:08:58) xNet '!' Miso_Dut 
+\i (00:08:58) xNet '!' +3V3 
+\i (00:08:58) xNet '!' 0 
+\i (00:08:58) xNet '!' Csb 
+\i (00:08:58) xrefdes '!' U5 
+\i (00:08:58) xrefdes '!' C9 
+\i (00:08:58) xname_flush '!' 
+\i (00:09:01) xNet N184241 
+\i (00:09:01) xNet Miso 
+\i (00:09:01) xrefdes R5 
+\i (00:09:01) xrefdes C10 
+\i (00:09:01) xNet +5V 
+\i (00:09:01) xNet Miso_Dut 
+\i (00:09:01) xNet +3V3 
+\i (00:09:01) xNet 0 
+\i (00:09:01) xNet Csb 
+\i (00:09:01) xrefdes U5 
+\i (00:09:01) xrefdes C9 
+\i (00:09:01) xname_flush 
+\i (00:09:01) trapsize 8761
+\i (00:09:02) xNet '!' N184241 
+\i (00:09:02) xNet '!' Miso 
+\i (00:09:02) xrefdes '!' R5 
+\i (00:09:02) xrefdes '!' C10 
+\i (00:09:02) xNet '!' +5V 
+\i (00:09:02) xNet '!' Miso_Dut 
+\i (00:09:02) xNet '!' +3V3 
+\i (00:09:02) xNet '!' 0 
+\i (00:09:02) xNet '!' Csb 
+\i (00:09:02) xrefdes '!' U5 
+\i (00:09:02) xrefdes '!' C9 
+\i (00:09:02) xname_flush '!' 
+\i (00:09:05) xNet N184241 
+\i (00:09:05) xNet Miso 
+\i (00:09:05) xrefdes R5 
+\i (00:09:05) xrefdes C10 
+\i (00:09:05) xNet +5V 
+\i (00:09:05) xNet Miso_Dut 
+\i (00:09:05) xNet +3V3 
+\i (00:09:05) xNet 0 
+\i (00:09:05) xNet Csb 
+\i (00:09:05) xrefdes U5 
+\i (00:09:05) xrefdes C9 
+\i (00:09:05) xname_flush 
+\i (00:09:05) trapsize 8761
+\i (00:09:05) xNet '!' N184241 
+\i (00:09:05) xNet '!' Miso 
+\i (00:09:05) xrefdes '!' R5 
+\i (00:09:05) xrefdes '!' C10 
+\i (00:09:05) xNet '!' +5V 
+\i (00:09:05) xNet '!' Miso_Dut 
+\i (00:09:05) xNet '!' +3V3 
+\i (00:09:05) xNet '!' 0 
+\i (00:09:05) xNet '!' Csb 
+\i (00:09:05) xrefdes '!' U5 
+\i (00:09:05) xrefdes '!' C9 
+\i (00:09:05) xname_flush '!' 
+\i (00:11:52) xNet Csb 
+\i (00:11:52) xname_flush 
+\i (00:11:52) trapsize 4157
+\i (00:11:52) updateport SearchPane
+\i (00:11:52) updateport PropPane
+\i (00:11:53) xNet '!' Csb 
+\i (00:11:53) xname_flush '!' 
+\i (00:11:54) xNet Csb 
+\i (00:11:54) xname_flush 
+\i (00:11:54) trapsize 4157
+\i (00:11:54) updateport SearchPane
+\i (00:11:54) updateport PropPane
+\i (00:11:54) xNet '!' Csb 
+\i (00:11:54) xname_flush '!' 
+\i (00:11:55) xNet Miso 
+\i (00:11:55) xname_flush 
+\i (00:11:55) trapsize 3357
+\i (00:11:55) updateport SearchPane
+\i (00:11:55) updateport PropPane
+\i (00:11:55) xNet '!' Miso 
+\i (00:11:55) xname_flush '!' 
+\i (00:12:07) xNet Csb 
+\i (00:12:07) xname_flush 
+\i (00:12:07) trapsize 4157
+\i (00:12:07) updateport SearchPane
+\i (00:12:07) updateport PropPane
+\i (00:12:12) xNet '!' Csb 
+\i (00:12:12) xname_flush '!' 
+\i (00:12:13) xNet Csb 
+\i (00:12:13) xname_flush 
+\i (00:12:13) trapsize 4157
+\i (00:12:13) updateport SearchPane
+\i (00:12:13) updateport PropPane
+\i (00:12:14) xNet '!' Csb 
+\i (00:12:14) xname_flush '!' 
+\i (00:12:15) xNet Csb 
+\i (00:12:15) xname_flush 
+\i (00:12:15) trapsize 4157
+\i (00:12:15) updateport SearchPane
+\i (00:12:15) updateport PropPane
+\i (00:12:16) xNet '!' Csb 
+\i (00:12:16) xname_flush '!' 
+\i (00:12:44) xNet Mosi_Dut 
+\i (00:12:44) xname_flush 
+\i (00:12:44) trapsize 4157
+\i (00:12:44) updateport SearchPane
+\i (00:12:44) updateport PropPane
+\i (00:12:48) xNet '!' Mosi_Dut 
+\i (00:12:48) xname_flush '!' 
+\i (00:12:48) xNet Mosi 
+\i (00:12:48) xname_flush 
+\i (00:12:48) trapsize 3328
+\i (00:12:48) updateport SearchPane
+\i (00:12:48) updateport PropPane
+\i (00:12:48) xNet '!' Mosi 
+\i (00:12:48) xname_flush '!' 
+\i (00:12:49) xNet Mosi_Dut 
+\i (00:12:49) xname_flush 
+\i (00:12:49) trapsize 4272
+\i (00:12:49) updateport SearchPane
+\i (00:12:49) updateport PropPane
+\i (00:12:50) xNet '!' Mosi_Dut 
+\i (00:12:50) xname_flush '!' 
+\i (00:12:56) xrefdes R6 
+\i (00:12:56) xname_flush 
+\i (00:12:56) trapsize 1030
+\i (00:13:00) xrefdes '!' R6 
+\i (00:13:00) xname_flush '!' 
+\i (00:13:06) xNet Mosi_Dut 
+\i (00:13:06) xname_flush 
+\i (00:13:06) trapsize 4272
+\i (00:13:06) updateport SearchPane
+\i (00:13:06) updateport PropPane
+\i (00:13:08) xNet '!' Mosi_Dut 
+\i (00:13:08) xname_flush '!' 
+\i (00:14:45) xNet Mosi 
+\i (00:14:45) xname_flush 
+\i (00:14:45) trapsize 3328
+\i (00:14:45) updateport SearchPane
+\i (00:14:45) updateport PropPane
+\i (00:14:55) xname_flush 
+\i (00:14:55) xname_flush 
+\i (00:14:56) xname_flush 
+\i (00:15:22) xNet '!' Mosi 
+\i (00:15:22) xname_flush '!' 
+\i (00:16:15) xname_flush 
+\i (00:16:17) xname_flush '!' 
+\i (00:16:56) xname_flush 
+\i (00:17:04) xname_flush 
+\i (00:17:06) xname_flush 
+\i (00:17:06) xname_flush 
+\i (00:17:49) xname_flush '!' 
+\i (00:18:04) xname_flush 
+\i (00:18:31) xname_flush '!' 
+\i (00:18:35) xname_flush 
+\i (00:19:14) xname_flush '!' 
+\i (00:23:26) xNet Sck_Dut 
+\i (00:23:26) xname_flush 
+\i (00:23:26) trapsize 4159
+\i (00:23:26) updateport SearchPane
+\i (00:23:26) updateport PropPane
+\i (00:23:27) xNet '!' Sck_Dut 
+\i (00:23:27) xname_flush '!' 
+\i (00:23:27) xNet Sck 
+\i (00:23:27) xname_flush 
+\i (00:23:27) trapsize 1600
+\i (00:23:27) updateport SearchPane
+\i (00:23:27) updateport PropPane
+\i (00:23:27) xNet '!' Sck 
+\i (00:23:27) xname_flush '!' 
+\i (00:23:29) xNet Mosi_Dut 
+\i (00:23:29) xname_flush 
+\i (00:23:29) trapsize 4272
+\i (00:23:29) updateport SearchPane
+\i (00:23:29) updateport PropPane
+\i (00:23:32) xNet '!' Mosi_Dut 
+\i (00:23:32) xname_flush '!' 
+\i (00:23:55) xNet Csb 
+\i (00:23:55) xname_flush 
+\i (00:23:55) trapsize 4272
+\i (00:23:55) updateport SearchPane
+\i (00:23:55) updateport PropPane
+\i (00:23:57) xNet '!' Csb 
+\i (00:23:57) xname_flush '!' 
+\i (00:23:57) xNet Csb 
+\i (00:23:57) xname_flush 
+\i (00:23:57) trapsize 4272
+\i (00:23:58) updateport SearchPane
+\i (00:23:58) updateport PropPane
+\i (00:23:59) xNet '!' Csb 
+\i (00:23:59) xname_flush '!' 
+\i (00:23:59) xNet Csb 
+\i (00:23:59) xname_flush 
+\i (00:23:59) trapsize 4272
+\i (00:23:59) updateport SearchPane
+\i (00:23:59) updateport PropPane
+\i (00:24:04) xNet '!' Csb 
+\i (00:24:04) xname_flush '!' 
+\i (00:24:05) xNet Csb 
+\i (00:24:05) xname_flush 
+\i (00:24:05) trapsize 4272
+\i (00:24:05) updateport SearchPane
+\i (00:24:05) updateport PropPane
+\i (00:24:09) xNet '!' Csb 
+\i (00:24:09) xname_flush '!' 
+\i (00:24:12) xNet Csb 
+\i (00:24:12) xname_flush 
+\i (00:24:12) trapsize 4272
+\i (00:24:12) updateport SearchPane
+\i (00:24:12) updateport PropPane
+\i (00:24:13) xNet '!' Csb 
+\i (00:24:13) xname_flush '!' 
+\i (00:24:17) xNet Csb 
+\i (00:24:17) xname_flush 
+\i (00:24:17) trapsize 4272
+\i (00:24:17) updateport SearchPane
+\i (00:24:17) updateport PropPane
+\i (00:24:22) xNet '!' Csb 
+\i (00:24:22) xname_flush '!' 
+\i (00:25:02) xNet Csb 
+\i (00:25:02) xname_flush 
+\i (00:25:02) trapsize 4272
+\i (00:25:02) updateport SearchPane
+\i (00:25:02) updateport PropPane
+\i (00:25:03) xNet '!' Csb 
+\i (00:25:03) xname_flush '!' 
+\i (00:26:17) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:26:17) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:26:17) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:26:17) pick grid -13.237 308.496
+\t (00:26:17) last pick:  -13.237 308.496
+\i (00:26:19) zoom out 1 
+\i (00:26:19) setwindow pcb
+\i (00:26:19) zoom out 598.519 278.592
+\i (00:26:19) trapsize 8544
+\i (00:26:20) roam start
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y 16
+\i (00:26:20) roam x -32
+\i (00:26:20) roam x -32
+\i (00:26:20) roam x -16
+\i (00:26:20) roam x 80
+\i (00:26:20) roam x 112
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x 96
+\i (00:26:20) roam x 32
+\i (00:26:20) roam x 16
+\i (00:26:20) roam x 32
+\i (00:26:20) roam x 16
+\i (00:26:20) roam x 32
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x 32
+\i (00:26:20) roam x 96
+\i (00:26:20) roam y -32
+\i (00:26:20) roam x 16
+\i (00:26:20) roam x 32
+\i (00:26:20) roam x 16
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x -48
+\i (00:26:20) roam y -112
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -32
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -32
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y -16
+\i (00:26:20) roam x -16
+\i (00:26:20) roam y 16
+\i (00:26:21) roam x -16
+\i (00:26:21) roam y 16
+\i (00:26:21) roam y 32
+\i (00:26:21) roam y 32
+\i (00:26:21) roam y 16
+\i (00:26:21) roam y 48
+\i (00:26:21) roam y 48
+\i (00:26:21) roam y 64
+\i (00:26:21) roam y 48
+\i (00:26:21) roam y 32
+\i (00:26:21) roam y 16
+\i (00:26:21) roam end
+\i (00:26:21) zoom in 1 
+\i (00:26:21) setwindow pcb
+\i (00:26:21) zoom in 807.923 374.669
+\i (00:26:21) trapsize 4272
+\i (00:26:22) zoom in 1 
+\i (00:26:22) setwindow pcb
+\i (00:26:22) zoom in 421.730 367.834
+\i (00:26:22) trapsize 2136
+\i (00:26:22) zoom out 1 
+\i (00:26:22) setwindow pcb
+\i (00:26:22) zoom out 355.087 349.464
+\i (00:26:22) trapsize 4272
+\i (00:26:24) roam start
+\i (00:26:24) roam x -16
+\i (00:26:24) roam y -16
+\i (00:26:24) roam x -16
+\i (00:26:24) roam y -16
+\i (00:26:24) roam y -16
+\i (00:26:25) roam y -16
+\i (00:26:25) roam end
+\i (00:26:25) zoom in 1 
+\i (00:26:25) setwindow pcb
+\i (00:26:25) zoom in 282.463 576.311
+\i (00:26:25) trapsize 2136
+\i (00:26:37) zoom out 1 
+\i (00:26:37) setwindow pcb
+\i (00:26:37) zoom out 407.634 393.041
+\i (00:26:37) trapsize 4272
+\i (00:26:38) zoom out 1 
+\i (00:26:38) setwindow pcb
+\i (00:26:38) zoom out 405.925 393.041
+\i (00:26:38) trapsize 8544
+\i (00:26:38) zoom in 1 
+\i (00:26:38) setwindow pcb
+\i (00:26:38) zoom in 583.642 346.902
+\i (00:26:38) trapsize 4272
+\i (00:26:39) roam start
+\i (00:26:39) roam x 16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 32
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y -16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y -16
+\i (00:26:39) roam x -16
+\i (00:26:39) roam y 16
+\i (00:26:39) roam x -16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam x -16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam x 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam x 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y 16
+\i (00:26:40) roam y -16
+\i (00:26:40) roam x -16
+\i (00:26:40) roam x -16
+\i (00:26:40) roam y -16
+\i (00:26:40) roam y -16
+\i (00:26:40) roam x -16
+\i (00:26:40) roam y -16
+\i (00:26:40) roam x -16
+\i (00:26:40) roam y -16
+\i (00:26:41) roam x -16
+\i (00:26:41) roam x -16
+\i (00:26:41) roam y 16
+\i (00:26:41) roam x -16
+\i (00:26:41) roam y 16
+\i (00:26:41) roam end
+\i (00:26:42) zoom in 1 
+\i (00:26:42) setwindow pcb
+\i (00:26:42) zoom in 355.942 348.184
+\i (00:26:42) trapsize 2136
+\i (00:26:42) zoom out 1 
+\i (00:26:42) setwindow pcb
+\i (00:26:42) zoom out 347.826 345.193
+\i (00:26:42) trapsize 4272
+\i (00:26:43) roam start
+\i (00:26:43) roam x -16
+\i (00:26:43) roam y 16
+\i (00:26:44) roam x -16
+\i (00:26:44) roam x -16
+\i (00:26:44) roam x -16
+\i (00:26:44) roam x -16
+\i (00:26:44) roam y -16
+\i (00:26:45) roam end
+\i (00:26:45) pick grid 161.137 186.700
+\t (00:26:45) last pick:  161.137 186.700
+\i (00:27:04) pick grid 1280.413 47.431
+\t (00:27:05) last pick:  1280.413 47.431
+\i (00:27:08) pick grid 1167.631 161.068
+\t (00:27:08) last pick:  1167.631 161.068
+\i (00:27:10) pick grid 1241.111 124.328
+\t (00:27:10) last pick:  1241.111 124.328
+\i (00:27:12) drag_start grid 1297.502 -99.527
+\i (00:27:14) drag_stop 202.148 748.047
+\i (00:27:15) pick grid 186.769 746.338
+\t (00:27:15) last pick:  186.769 746.338
+\i (00:27:15) drag_start grid 189.332 742.921
+\i (00:27:17) drag_stop 1293.229 -97.818
+\i (00:27:17) pick grid 1291.521 -96.110
+\t (00:27:17) last pick:  1291.521 -96.110
+\i (00:27:21) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:27:21) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:27:21) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:27:21) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:27:29) xname_flush '!' 
+\i (00:28:05) pick grid 161.137 268.723
+\t (00:28:05) last pick:  161.137 268.723
+\i (00:28:08) pick grid 114.144 220.876
+\t (00:28:08) last pick:  114.144 220.876
+\i (00:28:09) pick grid 112.435 254.198
+\t (00:28:09) last pick:  112.435 254.198
+\i (00:28:11) pick grid 27.849 187.554
+\t (00:28:11) last pick:  27.849 187.554
+\i (00:28:13) pick grid 47.500 221.731
+\t (00:28:13) last pick:  47.500 221.731
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:29:09) QtSignal ADTableContainerWidget ComponentsTable selectionChanged
+\i (00:39:04) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:05) updateport SearchPane
+\i (00:39:05) updateport PropPane
+\i (00:39:05) updateport CVPane
+\i (00:39:06) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:06) updateport SearchPane
+\i (00:39:06) updateport PropPane
+\i (00:39:06) updateport CVPane
+\i (00:39:06) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:06) updateport SearchPane
+\i (00:39:06) updateport PropPane
+\i (00:39:06) updateport CVPane
+\i (00:39:07) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:07) updateport SearchPane
+\i (00:39:07) updateport PropPane
+\i (00:39:07) updateport CVPane
+\i (00:39:07) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:07) updateport SearchPane
+\i (00:39:07) updateport PropPane
+\i (00:39:07) updateport CVPane
+\i (00:39:08) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:08) updateport SearchPane
+\i (00:39:08) updateport PropPane
+\i (00:39:08) updateport CVPane
+\i (00:39:08) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:08) updateport SearchPane
+\i (00:39:08) updateport PropPane
+\i (00:39:08) updateport CVPane
+\i (00:39:09) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:09) updateport SearchPane
+\i (00:39:09) updateport PropPane
+\i (00:39:09) updateport CVPane
+\i (00:39:10) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:10) updateport SearchPane
+\i (00:39:10) updateport PropPane
+\i (00:39:10) updateport CVPane
+\i (00:39:11) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:11) updateport SearchPane
+\i (00:39:11) updateport PropPane
+\i (00:39:11) updateport CVPane
+\i (00:39:11) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:11) updateport SearchPane
+\i (00:39:11) updateport PropPane
+\i (00:39:11) updateport CVPane
+\i (00:39:13) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:13) updateport SearchPane
+\i (00:39:13) updateport PropPane
+\i (00:39:13) updateport CVPane
+\i (00:39:14) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:14) updateport SearchPane
+\i (00:39:14) updateport PropPane
+\i (00:39:14) updateport CVPane
+\i (00:39:14) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:14) updateport SearchPane
+\i (00:39:14) updateport PropPane
+\i (00:39:14) updateport CVPane
+\i (00:39:14) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:14) updateport SearchPane
+\i (00:39:14) updateport PropPane
+\i (00:39:14) updateport CVPane
+\i (00:39:15) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:15) updateport SearchPane
+\i (00:39:15) updateport PropPane
+\i (00:39:15) updateport CVPane
+\i (00:39:16) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:16) updateport SearchPane
+\i (00:39:16) updateport PropPane
+\i (00:39:16) updateport CVPane
+\i (00:39:16) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:16) updateport SearchPane
+\i (00:39:16) updateport PropPane
+\i (00:39:16) updateport CVPane
+\i (00:39:19) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:19) updateport SearchPane
+\i (00:39:19) updateport PropPane
+\i (00:39:20) updateport CVPane
+\i (00:39:20) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:20) updateport SearchPane
+\i (00:39:20) updateport PropPane
+\i (00:39:20) updateport CVPane
+\i (00:39:22) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:22) updateport SearchPane
+\i (00:39:22) updateport PropPane
+\i (00:39:22) updateport CVPane
+\i (00:39:23) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:23) updateport SearchPane
+\i (00:39:23) updateport PropPane
+\i (00:39:23) updateport CVPane
+\i (00:39:26) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 0
+\i (00:39:26) updateport SearchPane
+\i (00:39:26) updateport PropPane
+\i (00:39:26) updateport CVPane
+\i (00:39:26) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Bottom 1
+\i (00:39:26) updateport SearchPane
+\i (00:39:26) updateport PropPane
+\i (00:39:26) updateport CVPane
+\i (00:39:30) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 0
+\i (00:39:30) updateport SearchPane
+\i (00:39:30) updateport PropPane
+\i (00:39:30) updateport CVPane
+\i (00:39:31) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged Top 1
+\i (00:39:31) updateport SearchPane
+\i (00:39:31) updateport PropPane
+\i (00:39:31) updateport CVPane
+\i (08:12:55) exit 
+\e (08:12:55) Do you want to save the changes you made to SCA100T-mod.brd?
+\i (08:12:55) updateport SearchPane
+\i (08:12:55) updateport PropPane
+\i (08:12:56) fillin no 
+\i (08:12:56) QtSignal ADTableContainerWidget ADTableTab currentChanged "Nets (23)"
+\i (08:12:56) QtSignal ADTableContainerWidget ADTableTab currentChanged "Pins (103)"
+\i (08:12:56) QtSignal ADTableContainerWidget ADTableTab currentChanged "Traces/Lines/Wires (288)"
+\i (08:12:56) QtSignal ADTableContainerWidget ADTableTab currentChanged "Vias (55)"
+\i (08:12:56) QtSignal ADTableContainerWidget ADTableTab currentChanged
+\t (08:12:56)     Journal end - Thu Dec 11 17:30:39 2025

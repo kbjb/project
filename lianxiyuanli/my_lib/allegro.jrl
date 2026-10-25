@@ -1,0 +1,59 @@
+\t (00:03:43) allegro 17.4 S039 Windows SPB 64-bit Edition
+\t (00:03:43)     Journal start - Sun Dec 14 22:22:27 2025
+\t (00:03:43)         Host=DESKTOP-5RATE0K User=dream Pid=16520 CPUs=20
+\t (00:03:43) CmdLine= E:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:03:43) 
+\t (00:03:43) Starting new design...
+\i (00:03:43) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "VFQFPN36_6X6"
+\i (00:03:43) trapsize 555
+\i (00:03:43) trapsize 565
+\i (00:03:43) trapsize 555
+\i (00:03:43) trapsize 742
+\i (00:03:43) trapsize 742
+\i (00:03:43) trapsize 720
+\i (00:03:43) trapsize 742
+\i (00:03:43) trapsize 766
+\i (00:03:43) trapsize 742
+\i (00:03:43) trapsize 720
+\i (00:03:43) generaledit 
+\i (00:04:11) pick grid 8413.5 10027.1
+\t (00:04:11) last pick:  8400.0 10000.0
+\i (00:04:33) prmed 
+\i (00:04:35) setwindow form.prmedit
+\i (00:04:35) FORM prmedit design  
+\i (00:04:36) FORM prmedit units Millimeter 
+   (00:04:36) Accuracy or unit changes can cause design round-off issues. DRCs and physical changes should be checked.
+\i (00:04:41) fillin confirm
+\e (00:04:41) Change may cause round-off; run dbcheck.
+\i (00:04:57) FORM prmedit done  
+\w (00:04:57) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:04:57) setwindow pcb
+\i (00:04:57) trapsize 18297
+\t (00:04:57) Performing DRC...
+\t (00:04:57) No DRC errors detected.
+\i (00:04:57) trapsize 18856
+\i (00:04:57) trapsize 19450
+\i (00:04:57) trapsize 18856
+\i (00:04:57) trapsize 19450
+\i (00:04:57) trapsize 18856
+\i (00:04:57) trapsize 18297
+\i (00:04:57) generaledit 
+\i (00:05:14) prmed 
+\i (00:05:25) setwindow form.prmedit
+\i (00:05:25) FORM prmedit x -100.0000 
+\i (00:05:30) FORM prmedit y -100.0000 
+\i (00:05:30) FORM prmedit done  
+\i (00:05:30) setwindow pcb
+\i (00:05:30) trapsize 18297
+\i (00:05:30) trapsize 18856
+\i (00:05:30) trapsize 19450
+\i (00:05:30) trapsize 18856
+\i (00:05:30) trapsize 19450
+\i (00:05:30) trapsize 18856
+\i (00:05:30) trapsize 18297
+\i (00:05:31) generaledit 
+\i (00:22:40) exit 
+\e (00:22:40) Do you want to save the changes you made to VFQFPN36_6X6.dra?
+\i (00:22:44) fillin yes 
+\e (00:22:44) ERROR(SPMHGE-7): Error(s) occurred, check logfile.
+\t (00:22:45)     Journal end - Sun Dec 14 22:41:29 2025

@@ -1,0 +1,41 @@
+\t (00:13:35) allegro 16.6 P004 (v16-6-112G) Windows 32
+\t (00:13:35)     Journal start - Mon Jun 17 16:14:25 2024
+\t (00:13:35)         Host=LAPTOP-I3IQ7ELG User=HXGT-JISHU Pid=13620 CPUs=8
+\t (00:13:35) 
+\d (00:13:35) Database opened: D:/mzw work/Amzw work/LKY/SCA103T200827-mod/SCA103T200827-mod/…Ëº∆/PCB/SCA100T.brd
+\i (00:13:35) placementedit 
+\i (00:13:38) roam start
+\i (00:13:38) roam y 48
+\i (00:13:38) roam y 32
+\i (00:13:38) roam y 48
+\i (00:13:38) roam y 16
+\i (00:13:38) roam y 48
+\i (00:13:38) roam y 16
+\i (00:13:39) roam y 16
+\i (00:13:39) roam y 32
+\i (00:13:39) roam y 64
+\i (00:13:39) roam x -16
+\i (00:13:39) roam y 16
+\i (00:13:39) roam y 32
+\i (00:13:39) roam end
+\i (00:13:41) roam start
+\i (00:13:41) roam y -48
+\i (00:13:41) roam y -16
+\i (00:13:41) roam x 16
+\i (00:13:41) roam y -16
+\i (00:13:41) roam y -16
+\i (00:13:41) roam y -16
+\i (00:13:41) roam y -32
+\i (00:13:41) roam y -16
+\i (00:13:41) roam y -16
+\i (00:13:42) roam end
+\i (00:13:45) open 
+\i (00:14:00) fillin "D:\mzw work\Amzw work\SN190407\PCB\SN190420.brd"
+\i (00:14:00) cd "D:\mzw work\Amzw work\SN190407\PCB"
+\t (00:14:00) Opening existing design...
+\w (00:14:00) WARNING(SPMHDB-214): Allegro PCB Design GXL (legacy) opening an Allegro XL design.
+\w (00:14:00) WARNING(SPMHDB-213): DRC set to "out of date". This product supports a different DRC set than last product used on drawing.
+\w (00:14:00) WARNING(SPMHOD-34): Design was last saved by lower capability product (Allegro XL). DRC is set out-of-date, you may wish to update DRC to reflect current rules.
+\i (00:14:02) fillin confirm
+\i (00:14:02) trapsize 3943
+\t (00:14:02)     Journal end - Mon Jun 17 16:14:52 2024

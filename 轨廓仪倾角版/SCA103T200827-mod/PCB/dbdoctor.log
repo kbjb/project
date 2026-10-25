@@ -1,0 +1,74 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    DBDOCTOR                                                         )
+(                                                                     )
+(    Drawing          : SCA100T-mod.brd                               )
+(    Software Version : 17.4S039                                      )
+(    Date/Time        : Tue Mar 10 00:29:37 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 7
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 6
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 5
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 4
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 3
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 2
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: in SYMBOL PIN   refdes = J1
+  pin# 1
+  symbol origin = (310.000 90.000)
+  WARNING(SPMHA1-97): Illegal drill plating.
+Non-Plated hole has connected objects, consider changing to PLATED. Pad stack - DOUR100X400 is NON_PLATED.
+
+
+WARNING: The following vias/pins have connections using non-plated padstacks
+         This may cause issues with your manufacturing process.
+
+  Pin/Via         Padstack                                   Location
+  -------------------------------------------------------------------------
+  J1.4            DOUR100X400                              (310.000 326.220)
+  J1.5            DOUR100X400                              (310.000 404.961)
+  J1.3            DOUR100X400                              (310.000 247.480)
+  J1.6            DOUR100X400                              (310.000 483.701)
+  J1.2            DOUR100X400                              (310.000 168.740)
+
+
+12 warnings, 0 errors detected, 0 errors could be fixed.

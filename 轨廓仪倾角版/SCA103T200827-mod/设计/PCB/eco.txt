@@ -1,0 +1,323 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  0            pins MOVED FROM this net (to net name listed on right)
+                                 C3.2            -553.00  944.06
+                                                                          +5V_E
+                                 C6.2            -489.53  899.00
+                                                                            +5V
+                                 R6.1            -263.83  238.00
+                                                                        N184381
+                                 U6.6             478.41  957.50
+                                                                            +5V
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 C14.2                          
+                                 U6.2             504.00 1034.50
+                                 U7.2                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  +3V3         pins MOVED FROM this net (to net name listed on right)
+                                 C4.1            -400.94  610.00
+                                                                              0
+                                 C5.1            -400.94  754.00
+                                                                              0
+                                 C6.1            -430.47  899.00
+                                                                              0
+                                 R3.2            -147.83  906.00
+                                                                        N187685
+                                 R5.2            -337.83  348.00
+                                                                        N184241
+                                 U3.1            -315.00  571.00
+                                                                        SCK_DUT
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 R7.2                           
+                                 U7.1                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  +5V          pins MOVED FROM this net (to net name listed on right)
+                                 C3.1            -553.00  825.94
+                                                                              0
+                                 C9.1            -198.00  284.53
+                                                                           +3V3
+                                 C11.1           -198.53  765.00
+                                                                           +3V3
+                                 C13.1           -137.00  284.53
+                                                                           +3V3
+                                 R1.2            -316.00  291.17
+                                                                            +8V
+                                 U1.5            -402.00  307.40
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+                                                                          +5V_E
+                                 U3.6             185.00  571.00
+                                                                              0
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 C14.1                          
+                                 FB1.1                          
+                                 U7.6                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  +5V_E        pins MOVED FROM this net (to net name listed on right)
+                                 U1.1            -496.00  307.40
+                                                                        N187827
+                                 U1.3            -496.00  232.60
+                                                                        N187685
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 L1.1                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  +8V          pins ADDED TO this new net
+                                 C1.2            -583.00  217.94
+                                 C4.2            -519.06  610.00
+                                 D1.1                           
+                                 U2.1            -371.00  395.60
+                                 U2.3            -371.00  470.40
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  CSB          pins MOVED FROM this net (to net name listed on right)
+                                 U4.5            -276.50  717.00
+                                                                        N184063
+                - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+               pins ADDED TO this existing net (pins not previously on any net)
+                                 U7.3                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  CSB_DUT      pins ADDED TO this existing net (pins not previously on any net)
+                                 U3.7             185.00 1002.50
+                                 U7.4                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  MISO         pins MOVED FROM this net (to net name listed on right)
+                                 U4.3            -353.50  691.41
+                                                                            SCK
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  MISO_DUT     pins MOVED FROM this net (to net name listed on right)
+                                 R2.1            -150.83  706.00
+                                                                        N187855
+                                 U6.3             529.59 1034.50
+                                                                           MOSI
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  MOSI         pins MOVED FROM this net (to net name listed on right)
+                                 U3.3            -115.00  571.00
+                                                                       MISO_DUT
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N159181      pins MOVED FROM this net (to net name listed on right)
+                                 TP2.1           -660.00  215.00
+                                                                        N183889
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N159185      pins MOVED FROM this net (to net name listed on right)
+                                 TP1.1           -732.00  215.00
+                                                                        N183871
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N159613      pins MOVED FROM this net (to net name listed on right)
+                                 R3.1            -202.17  906.00
+                                                                              0
+                                 U5.5            -276.50  862.00
+                                                                            CSB
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N160138      pins MOVED FROM this net (to net name listed on right)
+                                 R2.2            -205.17  706.00
+                                                                          +5V_E
+                                 U4.4            -276.50  691.41
+                                                                        SCK_DUT
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N160484      pins MOVED FROM this net (to net name listed on right)
+                                 R4.1            -188.17  559.00
+                                                                        N184063
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N160874      pins MOVED FROM this net (to net name listed on right)
+                                 R5.1            -392.17  348.00
+                                                                       MISO_DUT
+                                 U2.5            -465.00  395.60
+                                                                            +5V
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N162586      pins MOVED FROM this net (to net name listed on right)
+                                 C8.2            -259.00  226.47
+                                                                              0
+                                 R1.1            -316.00  236.83
+                                                                        N187685
+                                 R6.2            -318.17  238.00
+                                                                           +3V3
+                                 U1.4            -402.00  232.60
+                                                                        N187855
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N183871      pins ADDED TO this new net
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+                                 U3.10           -115.00 1002.50
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N183889      pins ADDED TO this new net
+                                 U3.9             -15.00 1002.50
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N184381      pins ADDED TO this new net
+                                 U6.5             504.00  957.50
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N184551      pins ADDED TO this new net
+                                 R7.1                           
+                                 U7.5                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N187685      pins ADDED TO this new net
+                                 C1.1            -583.00  336.06
+                                 C5.2            -519.06  754.00
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N187827      pins ADDED TO this new net
+                                 D1.2                           
+                                 L1.2                           
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N192591      pins ADDED TO this new net
+                                 FB1.2                          
+                                 U3.12           -315.00 1002.50
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  SCK          pins MOVED FROM this net (to net name listed on right)
+                                 U5.3            -353.50  836.41
+                                                                           MISO
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  SCK_DUT      pins MOVED FROM this net (to net name listed on right)
+                                 U5.4            -276.50  836.41
+                                                                        N184241
+                                 U6.1             478.41 1034.50
+                                                                           +3V3
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ CAPACITOR POL_CASE-C-EIA6032-28
+ C_C1206_10U/3MR
+ C_C1206_10UF/3MR
+ C_C1206_330PF/0R
+ C_C1206_47NF/1MR
+ DIODE_0_SMBF-SS34BF_1A 340MV
+ LM27313_DBV5_LM27313
+ L_R0603_470R/1.5A
+ L_SMD4_4_33UH/1.44MR
+ R_R0603_13.3K
+ R_R0603_51K
+ R_R0603_75K
+ SCA100T_0_SCA100T-D01_SCA103T-D
+ TPS76350_DBV5_TPS76350
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   6  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ C14                 C_C0603_0.1U          
+ D1                  DIODE_0_SMBF-SS34BF_1A 340MV 
+ FB1                 L_R0603_470R/1.5A     
+ L1                  L_SMD4_4_33UH/1.44MR  
+ R7                  AAC-0603_R0603_510R   
+ U7                  SN74LVC1T45_DCK6_SN74LVC1T45DCK 
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   7  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| COMPONENTS CHANGED from one device type to another in design                 |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        | new device type     |   x   |   y   |  old  device type  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ C1                  C_C1206_330PF/0R      -583.00  277.00 C_C0603_1U
+ C2                  CAPACITOR POL_CASE-C-EIA6032-28 -472.00  321.00 C_C0603_0.1U
+ C3                  C_C1206_10UF/3MR      -553.00  885.00 C_C0603_0.1U
+ C4                  C_C1206_47NF/1MR      -460.00  610.00 C_C0603_0.1U
+ C5                  C_C1206_10U/3MR       -460.00  754.00 C_C0603_0.1U
+ C8                  C_C0603_0.1U          -259.00  256.00 C_C0603_10N
+ C9                  C_C0603_0.1U          -198.00  255.00 C_C0603_10U
+ R1                  R_R0603_75K           -316.00  264.00 AAC-0603_R0603_78.7K
+ R2                  R_R0603_51K           -178.00  706.00 AAC-0603_R0603_2K
+ R3                  R_R0603_13.3K         -175.00  906.00 AAC-0603_R0603_510R
+ R5                  AAC-0603_R0603_2K     -365.00  348.00 AAC-0603_R0603_510R
+ R6                  AAC-0603_R0603_510R   -291.00  238.00 AAC-0603_R0603_24.9K
+ U1                  LM27313_DBV5_LM27313  -449.00  270.00 TPS73133_DBV5_TPS73101
+ U2                  TPS76350_DBV5_TPS76350 -418.00  433.00 SN74LVC1T45_DCK6_SN74LVC1T45DCK
+ U3                  SCA100T_0_SCA100T-D01_SCA103T-D -315.00  571.00 SN74LVC1T45_DCK6_SN74LVC1T45DCK
+ U6                  SN74LVC1T45_DCK6_SN74LVC1T45DCK  504.00  996.00 SCA100T_0_SCA100T-D01_SCA100T-D
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   8  |
+|------------------------------------------------------------------------------|
+|  D:/task/LKY/SCA103T200827/设计/PCB/SCA100T.brd                              |
+|                                                    Sun Aug 30 15:09:16 2020  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ C1.2           -583.00  277.00 PRIM_FILE      .\pstchip.dat
+ C2.2           -472.00  321.00 PRIM_FILE      .\pstchip.dat
+ C3.2           -553.00  885.00 PRIM_FILE      .\pstchip.dat
+ C4.2           -460.00  610.00 PRIM_FILE      .\pstchip.dat
+ C5.2           -460.00  754.00 PRIM_FILE      .\pstchip.dat
+ C8.2           -259.00  256.00 PRIM_FILE      .\pstchip.dat
+ C9.2           -198.00  255.00 PRIM_FILE      .\pstchip.dat
+ C14.2                          PRIM_FILE      .\pstchip.dat
+ D1.1                           PRIM_FILE      .\pstchip.dat
+ FB1.2                          PRIM_FILE      .\pstchip.dat
+ L1.2                           PRIM_FILE      .\pstchip.dat
+ R1.2           -316.00  264.00 PRIM_FILE      .\pstchip.dat
+ R2.2           -178.00  706.00 PRIM_FILE      .\pstchip.dat
+ R3.2           -175.00  906.00 PRIM_FILE      .\pstchip.dat
+ R5.2           -365.00  348.00 PRIM_FILE      .\pstchip.dat
+ R6.2           -291.00  238.00 PRIM_FILE      .\pstchip.dat
+ R7.2                           PRIM_FILE      .\pstchip.dat
+ U1.5           -449.00  270.00 PRIM_FILE      .\pstchip.dat
+ U2.5           -418.00  433.00 PRIM_FILE      .\pstchip.dat
+ U3.12          -315.00  571.00 PRIM_FILE      .\pstchip.dat
+ U6.6            504.00  996.00 PRIM_FILE      .\pstchip.dat
+ U7.6                           PRIM_FILE      .\pstchip.dat
+|------------------------------------------------------------------------------|
+|       Nets changed          :      68                                        |
+|       Comp definitions added:      14                                        |
+|       Components added      :       6                                        |
+|       Components changed    :      16                                        |
+|       Slot property added   :      22                                        |
+|                                                                              |
+|   Total ECO changes reported:     126                                        |
+|------------------------------------------------------------------------------|

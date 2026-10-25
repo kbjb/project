@@ -1,0 +1,27 @@
+  Revised: Friday, December 21, 2018
+          Revision: 
+
+
+
+
+
+
+
+Bill Of Materials       December 22,2018      22:39:25	Page1
+
+Item	Manufacturer	Part	Footprint	Quantity	Reference	Backup
+______________________________________________
+
+1		1u	C0603	1	C1	
+2		0.1u	C0603	10	C2,C3,C4,C5,C6,C7,C10,C11,C12,C13	
+3		10n	C0603	1	C8	
+4		10u	C0603	1	C9	
+5		CON7	EBC7	1	J1	
+6		78.7k	R0603	1	R1	
+7		2k	R0603	1	R2	
+8		510R	R0603	3	R3,R4,R5	
+9		24.9k	R0603	1	R6	
+10		TEST POINT	TPC130H80T	2	TP1,TP2	
+11	TPS73101DBV	TPS73101	DBV5	1	U1	
+12	SN74LVC1T45DCK	SN74LVC1T45DCK	DCK6	4	U2,U3,U4,U5	
+13	SCA100T-D01	SCA100T-D01	SCA100T-D01	1	U6	

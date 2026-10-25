@@ -1,0 +1,54 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\sca100t.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File
+       "E:\华夏高铁\轮廓仪\设计\SCA100T\SCA100T181221\设计\SCH\SCA100T.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0
+       "{Item}\t{Manufacturer_Part_Number}\t{Value}\t{PCB Footprint}\t{Quantity}\t{Reference}\t{Backup_part_Number}")
+    (BOM_Header
+       "Item\tManufacturer\tPart\tFootprint\tQuantity\tReference\tBackup")
+    (BOM_Include_File
+       "E:\华夏高铁\轮廓仪\设计\SCA100T\SCA100T181221\设计\SCH\SCA100T.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "TRUE")
+    (BOM_View_Output "FALSE")
+    (NoModify))
+  (Folder "Outputs"
+    (File ".\sca100t.bom"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\sca100t.dsn")
+      (Path "Design Resources" ".\sca100t.dsn" "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources" ".\sca100t.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 336"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 104 1126 104 357")
+        (Scroll "0 230")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "D:\TASK\LKY\电路\SCA100T181221\设计\SCH\SCA100T.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1")))
+  (MPSSessionName "技术研发中心一部"))
