@@ -1,0 +1,25 @@
+[
+  {
+    "guid": {
+      "a": "41c4ad66-8acb-658d-7f8a-88d915bc3a6e",
+      "b": ""
+    },
+    "extraType": "ResItemGame",
+    "name": "双屏换轨",
+    "version": "0.1.0",
+    "rttiType": "AGameAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "gameCoreVersion": "1.0.0",
+    "businessTags": [
+      "MCP_AGame"
+    ],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\dream\\Downloads\\双屏换轨_两个都得活\\Assets\\双屏换轨.gamebundle",
+    "references": []
+  }
+]

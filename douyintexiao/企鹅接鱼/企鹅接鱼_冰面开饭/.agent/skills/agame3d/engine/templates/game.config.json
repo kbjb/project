@@ -1,0 +1,115 @@
+{
+  "renderMode": "napi",
+  "gameDescription": {
+    "gameName": "三维小游戏",
+    "gameIntro": "三维互动场景",
+    "orientation": "portrait",
+    "thirdPartyLibraries": ["three"]
+  },
+  "presentation": {
+    "background": 15068660,
+    "cameraBackground": true,
+    "toneMapping": "pbr-neutral",
+    "exposure": 2.19,
+    "whitePoint": 1.13,
+    "pixelRatio": 1,
+    "shadows": true,
+    "shadowRadius": 6,
+    "shadow": {
+      "radius": 4.5,
+      "intensity": 0.71,
+      "opacity": 0.3
+    },
+    "lighting": {
+      "key": {
+        "intensity": 1.64,
+        "color": 16776954,
+        "position": [-2.82, 15, 11.08],
+        "target": [0, 0, 0]
+      }
+    },
+    "environment": {
+      "path": "assets/textures/equirectangular/default.pmrem.rgb9e5.agpm.bin",
+      "intensity": 1.36,
+      "rotationY": 0.40142572795869574
+    }
+  },
+  "gamePlayConfig": {
+    "subjectModel": {
+      "type": "model",
+      "updateMode": "reload",
+      "transformUpdateMode": "live",
+      "value": "",
+      "displayName": "主角"
+    },
+    "subjectColor": {
+      "type": "color",
+      "updateMode": "reload",
+      "reloadReason": "重新加载预制模型并按颜色元数据应用主色，几何与反弹光变化在编辑态重新构建。",
+      "value": "#FFD36B",
+      "displayName": "主角颜色"
+    },
+    "accentColor": {
+      "type": "color",
+      "updateMode": "reload",
+      "reloadReason": "重新加载预制模型并应用强调色，烘焙反弹光变化在编辑态重新构建。",
+      "value": "#3A4A6B",
+      "displayName": "强调配色"
+    },
+    "groundColor": {
+      "type": "color",
+      "updateMode": "reload",
+      "reloadReason": "重新加载预制场地并应用顶点配色，几何与反弹光变化在编辑态重新构建。",
+      "value": "#6EC4FF",
+      "displayName": "地面颜色"
+    },
+    "standbyText": {
+      "type": "string",
+      "updateMode": "live",
+      "value": "开拍后按住左右拖动控制目标",
+      "displayName": "待机提示"
+    },
+    "controlRange": {
+      "type": "float",
+      "updateMode": "live",
+      "value": 2.2,
+      "range": [1.2, 3.2],
+      "displayName": "控制幅度"
+    },
+    "moveSmoothness": {
+      "type": "float",
+      "updateMode": "live",
+      "value": 0.06,
+      "range": [0.02, 0.2],
+      "displayName": "移动平滑"
+    },
+    "showShadow": {
+      "type": "bool",
+      "updateMode": "live",
+      "value": true,
+      "displayName": "显示投影"
+    }
+  },
+  "experienceContract": {
+    "sessionEndPolicy": "bounded_by_recording",
+    "progressionPolicy": "free_manipulation",
+    "recoveryPolicy": "continue_without_reset"
+  },
+  "runtimeSmoke": {
+    "actions": [],
+    "observe": {
+      "subject": "subject",
+      "controlResponse": {
+        "property": "screenPosition",
+        "axis": "horizontal",
+        "driver": "touch"
+      }
+    }
+  },
+  "openCamera": true,
+  "dependencyInput": {
+    "device": { "capabilities": ["touch"] },
+    "algorithm": { "capabilities": [] },
+    "audio": { "capabilities": [], "options": {} }
+  }
+}

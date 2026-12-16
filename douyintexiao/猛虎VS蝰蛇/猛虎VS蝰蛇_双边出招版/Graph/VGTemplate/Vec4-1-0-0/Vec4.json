@@ -1,0 +1,103 @@
+{
+	"name": "Const Vec4",
+	"id": "b4e07749-29f6-946d-1981-04d0e479f7fa",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [
+		{
+			"name": "X",
+			"shaderName": "X",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The first value of the vector4",
+			"nameKey": "vfxgraph_const_vec4_input_x",
+			"descriptionKey": "vfxgraph_const_vec4_input_x_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Y",
+			"shaderName": "Y",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The second value of the vector4",
+			"nameKey": "vfxgraph_const_vec4_input_y",
+			"descriptionKey": "vfxgraph_const_vec4_input_y_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Z",
+			"shaderName": "Z",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The third value of the vector4",
+			"nameKey": "vfxgraph_const_vec4_input_z",
+			"descriptionKey": "vfxgraph_const_vec4_input_z_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "W",
+			"shaderName": "W",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The fourth value of the vector4",
+			"nameKey": "vfxgraph_const_vec4_input_w",
+			"descriptionKey": "vfxgraph_const_vec4_input_w_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The value of the operator",
+			"type": "Vector4f",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_const_vec4_output_result",
+			"descriptionKey": "vfxgraph_const_vec4_output_result_description",
+			"displayType": "Vec4",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"category": "Constant",
+	"description": "Stores an instance of a vector4",
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "vec4(%X%,%Y%,%Z%,%W%);",
+	"outputPortTypeUpdate": "Default",
+	"externalVariables": [],
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"prevAliases": [
+		"Vector4"
+	],
+	"nameKey": "vfxgraph_const_vec4_name",
+	"categoryKey": "vfxgraph_category_constant",
+	"descriptionKey": "vfxgraph_const_vec4_description"
+}

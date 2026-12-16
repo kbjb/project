@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "070fcd73-d68a-32ad-d378-53f1656c5bf3",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "滤镜_原相机色卡",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": true,
+    "objGuid": "",
+    "assetPackageID": "7614048788780548147",
+    "resourceFilePath": "C:\\Users\\有鱼提灯\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7614048788780548147\\原相机\\贴图\\滤镜_原相机色卡.png",
+    "references": []
+  }
+]

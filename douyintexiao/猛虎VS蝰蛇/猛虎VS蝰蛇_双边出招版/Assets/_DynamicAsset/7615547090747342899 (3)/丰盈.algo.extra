@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "be247b09-c94c-c71b-b556-84d356ff000f",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "丰盈",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

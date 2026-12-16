@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "14fce590-dddb-215e-4f91-d9bede1a9153",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "frost_ice",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人雪绒版\\外部素材\\frost_ice.png",
+    "references": []
+  }
+]

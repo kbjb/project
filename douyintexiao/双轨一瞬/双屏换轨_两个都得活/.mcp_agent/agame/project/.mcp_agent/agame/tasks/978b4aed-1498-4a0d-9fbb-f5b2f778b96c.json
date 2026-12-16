@@ -1,0 +1,203 @@
+{
+  "id": "978b4aed-1498-4a0d-9fbb-f5b2f778b96c",
+  "name": "双屏换轨",
+  "instanceId": "1",
+  "projectId": "d34ca144-cda7-f112-bb06-d7062aa77a97",
+  "savedProjectPath": "C:\\Users\\dream\\Downloads\\双屏换轨_两个都得活",
+  "projectRoot": "C:\\Users\\dream\\Downloads\\双屏换轨_两个都得活\\.mcp_agent\\agame",
+  "releaseId": "5675c3bb9d379b07e963",
+  "status": "awaiting_package",
+  "runtime": "offline",
+  "browserTest": "not_run",
+  "importState": "not_submitted",
+  "hostAcceptance": "not_run",
+  "requirements": [
+    "上下屏一键反向换轨，固定18秒高难度时序",
+    "辨明失误屏幕与时机，停拍重置、局内重试",
+    "昼夜双城和原创飞车、闸门视听反馈"
+  ],
+  "production": {
+    "protocol": 1,
+    "revision": "87a2b33b-b99f-4ad3-ae9f-324c482fd644",
+    "planRevision": "ef31d4bc-854c-4bd2-9019-aa5d3b7ab649",
+    "implementationRevision": "aac5ecef-be92-4396-ac6c-76f74c14a23a",
+    "plan": [],
+    "entries": []
+  },
+  "cursor": 0,
+  "evidence": [],
+  "calls": [],
+  "authorPath": "project",
+  "assetDirectory": "project/.mcp_agent/agame/assets/978b4aed-1498-4a0d-9fbb-f5b2f778b96c",
+  "packageDirectory": "project/dist",
+  "revision": "e36b3035-e05b-41f0-a2e3-04f7ff5232f6",
+  "managedFiles": [
+    {
+      "path": "types/agame-runtime.d.ts",
+      "sha256": "cb1ce699665eebb2f756e373d8b24900d6fe5f1693217b82d5a69633e4cbad99"
+    },
+    {
+      "path": "types/cannon.d.ts",
+      "sha256": "632b5aaf96c7a254c48d7945d463749be669a4c431f5a1a4821e64edaa3e02ce"
+    },
+    {
+      "path": "types/effect-house-host.d.ts",
+      "sha256": "73e264ba205324dcac5075f01f4daee1bd8a13ffdba11b1b457924a5c4c1d757"
+    },
+    {
+      "path": "types/three-ui.d.ts",
+      "sha256": "7a652fbbc4e59d334bd9c68660daad1076c215e39e81c79f50744098d3c4cf90"
+    },
+    {
+      "path": "types/tt.d.ts",
+      "sha256": "813ba45364dcf8609bc8fbd5fe12c3ac7527399bccc7717c0aec352180f43c4c"
+    },
+    {
+      "path": "types/tt.record.d.ts",
+      "sha256": "d7fe6499b9663d46c1ab6130aa021796edfc3dda54643baede9637029e2f1ba7"
+    },
+    {
+      "path": "libs/agame-adapter.js",
+      "sha256": "b3b69e85ebe14d26e430e571d63411e00fa15b0b310d59769777b024d3d1d446"
+    },
+    {
+      "path": "libs/cannon.js",
+      "sha256": "194a814fb00c200e2b45013c0cf3cd0c2a20cd780619171e243c3ca8910ddac1"
+    },
+    {
+      "path": "libs/CANNON_LICENSE.txt",
+      "sha256": "9c3e432d653ed8f929aaf08319f788907885c56bedb00599fa398e3c286d623d"
+    },
+    {
+      "path": "libs/three.js",
+      "sha256": "21b26ef6dc275f4d3e5407b24e7fd50e22859a7aadf16eefc7e31b6ac6e884d9"
+    },
+    {
+      "path": "libs/THREE_LICENSE.txt",
+      "sha256": "5d5dad8147523d59bc15cca838ae0bdaae7075230ec49132c551a1d18e7b3412"
+    },
+    {
+      "path": "addons/ar-placement.js",
+      "sha256": "c352074703adae3d37d5058ad3f13af3b750c46553954c3697906ee6bf31a947"
+    },
+    {
+      "path": "addons/loaders/GLTFLoader.js",
+      "sha256": "ad2565d2e02315c1141a738620befa099db93b79a657dc2e6610201786b8ce57"
+    },
+    {
+      "path": "addons/loaders/PrecomputedPMREMLoader.js",
+      "sha256": "5d5822f9f214f601679afcc69f4eb4c37f904a7b77f25de00cbdac02722ddf09"
+    },
+    {
+      "path": "addons/math/Capsule.js",
+      "sha256": "ac5e48cbcff56d690c01d87be1a9f834dd6681ec3890e4dc6017aeb770bbe219"
+    },
+    {
+      "path": "addons/math/Octree.js",
+      "sha256": "1695642d0f8a0840a6ab873eecae59206d9d873109954f7b98e61e23a50087ef"
+    },
+    {
+      "path": "addons/three-ui.js",
+      "sha256": "03c39260c590f34810434cd51d8c63a6239d43dd8a8608b7b2d4d31efef16e50"
+    },
+    {
+      "path": "addons/three.js",
+      "sha256": "461224712101abd68f3c21cf1e268c4e7f7f5790e8148c643a6da3f9733fcffc"
+    },
+    {
+      "path": "agame-core.js",
+      "sha256": "7697ce72bc406f890e1233e59042430cba32f0753cc0a3087739de6d377755d3"
+    },
+    {
+      "path": "tempsdk.js",
+      "sha256": "7f0b960ba156e579777ab5f966735e7d3044cf548d94011bb62e87b40e4e4d91"
+    },
+    {
+      "path": "config.json",
+      "sha256": "a227902d356889fb89eca6a6cd96e79d65cb04b2908763662cb2265171953748"
+    },
+    {
+      "path": "assets/textures/equirectangular/default.pmrem.rgb9e5.agpm.bin",
+      "sha256": "e6b7f565e61f14b02f416eb52e74a7512b85502a2b3d7e28f174204576f4d75c"
+    },
+    {
+      "path": "experience-runtime.js",
+      "sha256": "44ebc4ab0f6bd371b5ad976f1111cc421793394e79f84936e747eeea74d5195d"
+    },
+    {
+      "path": "amg-input.js",
+      "sha256": "f6a4e39d621b4f4540747a6e992e63bed846622ddf99e314a1a4b636717a7793"
+    },
+    {
+      "path": "face-input.js",
+      "sha256": "0cc2fe98db62e3941d764920b0ddd5fcf6da4fcbed6e54de8c279dc3e391473e"
+    },
+    {
+      "path": "game.json",
+      "sha256": "82526622d158db584fe0783eb469d01eaaa33a85360c28d83bf2b01cb031b8ec"
+    },
+    {
+      "path": "src/editor/shape-kit.ts",
+      "sha256": "9b8bdddba929660d12c0c5829dced4e3f6bab2cf95596fae7d5aa9f1b1f2162b"
+    },
+    {
+      "path": "src/editor/model-contract.ts",
+      "sha256": "3707b970ac5413a060b815e491e093657a5134c9681d0d9d23ae2d0de5493e8b"
+    },
+    {
+      "path": "src/shared/baked-light.ts",
+      "sha256": "011308d6ce945f281d6c7b7e72f219f786cb400f54a1c00295218a3ea1b1dc23"
+    },
+    {
+      "path": "src/runtime/model-runtime.ts",
+      "sha256": "0f3b15a3f3e9dc14148c1b8851b6f71bb267533010575d9f5410e1ea8ff676af"
+    },
+    {
+      "path": "src/runtime/prebuilt-models.ts",
+      "sha256": "212ee48364f2e5d8f11cfed32d930e113824d8056b619b7d18145996cc12fc77"
+    },
+    {
+      "path": "src/runtime/visual-runtime.ts",
+      "sha256": "ab3dfaa3affff70c13156d08b5772df6a98337e94b36f6bc3a1bd403aa772ea2"
+    },
+    {
+      "path": "src/runtime/gameplay-config.ts",
+      "sha256": "173c37fc67976093239ace6702577808b609f956d7571492dec276301d0f9f1f"
+    },
+    {
+      "path": "src/runtime/host-input.ts",
+      "sha256": "6cdbb44ef92fc82e8f27157ae5c63a8228e33360099bc508afa2c4cdb041e978"
+    },
+    {
+      "path": ".managed/model-builder.js",
+      "sha256": "02812aeaad02a45f8faf795f7b763a7a70a78b2833632dcd04a082e3db21cd8a"
+    },
+    {
+      "path": "types/preview-core.d.ts",
+      "sha256": "6bf931ce6b1d169412c358ed846741463a415e6cfb7185e27523611f26f03472"
+    },
+    {
+      "path": "index.html",
+      "sha256": "96a64334486e5e7044d3367258626ce5c45b4fb49f371039fb8e7510e5497d1a"
+    },
+    {
+      "path": "tsconfig.agame.json",
+      "sha256": "6608b329681ebf763becfc40a56e26c75ab1f1d77f827cab2c25748cc2bd4286"
+    },
+    {
+      "path": "src/runtime/interaction-contracts.ts",
+      "sha256": "2397d983ed2c252b8a4eedc03f52a05d10f2c9c7b38db5c53b54871c812af499"
+    },
+    {
+      "path": "src/runtime/view-projection.ts",
+      "sha256": "bddfab02ee92038c2cad9d99f043073d2523e4688cb48a2f7dc82d2ca0aca5ed"
+    },
+    {
+      "path": "src/runtime/camera-window.ts",
+      "sha256": "9a43c634137a05b4a3d068c40bd6397dec5a8d3937f3f7d7233e0faa88df9914"
+    }
+  ],
+  "compilerVersion": "5.9.3",
+  "modelBuildPolicy": "external_assets",
+  "currentPackageOnly": true
+}

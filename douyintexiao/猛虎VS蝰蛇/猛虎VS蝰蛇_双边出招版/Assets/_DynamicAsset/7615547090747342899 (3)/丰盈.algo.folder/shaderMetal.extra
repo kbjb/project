@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "12544ed1-b873-66eb-ec29-003a2e691391",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderMetal",
+    "expandInPanel": false,
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "objGuid": ""
+  }
+]

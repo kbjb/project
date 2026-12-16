@@ -1,0 +1,51 @@
+[
+  {
+    "guid": {
+      "a": "5ad036f0-3674-0950-ac74-40d88e3ba4cb",
+      "b": ""
+    },
+    "extraType": "ResItemTimelineDY",
+    "name": "特效时间轴",
+    "timelineType": "EffectTimeline",
+    "isSelected": true,
+    "trackInfoArr": [
+      {
+        "type": 6,
+        "apjsGuid": "Guid(5341878500731878795, 15002505287276356773)",
+        "clipsInfo": [
+          {
+            "startTime": 0,
+            "endTime": 11.333333333333334,
+            "animationInDuration": 0,
+            "animationOutDuration": 0,
+            "animationLoopDuration": 0
+          }
+        ],
+        "keyFrameTrackInfo": [
+          {
+            "keyFrameTrackGuid": [
+              "Guid(5722630687548988528, 11009526668523586744)"
+            ],
+            "label": "text_text"
+          }
+        ]
+      }
+    ],
+    "trackHeaderWidth": 500,
+    "tracksExpandedArr": [
+      false
+    ],
+    "kFrameTrackHeaderLabels": [],
+    "version": "0.1.0",
+    "rttiType": "TimelineAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": true,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Resources\\BuiltinResource\\InternalPlugins\\TimelineDY\\PluginResource\\timeline.timeline",
+    "references": []
+  }
+]

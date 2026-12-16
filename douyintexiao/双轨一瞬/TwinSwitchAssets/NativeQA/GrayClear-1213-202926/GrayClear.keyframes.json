@@ -1,0 +1,532 @@
+{
+  "success": true,
+  "manifest_path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\GrayClear-1213-202926\\GrayClear.keyframes.json",
+  "pages": [
+    {
+      "path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\GrayClear-1213-202926\\GrayClear.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 98007,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        0,
+        1.13333,
+        3.13333,
+        4.3,
+        5.1,
+        6.3
+      ]
+    },
+    {
+      "path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\GrayClear-1213-202926\\GrayClear.keyframes-2.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 93976,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        8.6,
+        10.8333,
+        13.1,
+        15.1667,
+        16.1333,
+        17.4667
+      ]
+    }
+  ],
+  "frame_count": 12,
+  "duration_seconds": 17.5,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 29,
+  "schema_version": 2,
+  "video_path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\GrayClear-1213-202926\\GrayClear.mp4",
+  "timestamps_seconds": [
+    0,
+    1.13333,
+    3.13333,
+    4.3,
+    5.1,
+    6.3,
+    8.6,
+    10.8333,
+    13.1,
+    15.1667,
+    16.1333,
+    17.4667
+  ],
+  "frame_markers": [
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "491e83b1-033c-42d9-9aa6-f2a07a098a98",
+      "offset_ms": 907,
+      "end_offset_ms": 907,
+      "success": true,
+      "target_seconds": 1.116248919619706,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 1.13333
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "f7891506-1f77-4613-8c42-09a74cfb94d4",
+      "offset_ms": 2896,
+      "end_offset_ms": 2896,
+      "success": true,
+      "target_seconds": 3.121866897147796,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 3.13333
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "4ec6a267-2eee-4da2-888e-a5eb66d4760f",
+      "offset_ms": 4035,
+      "end_offset_ms": 4035,
+      "success": true,
+      "target_seconds": 4.270383174877557,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 4.3
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "d8f8f875-b0f4-461c-9d50-d8b0236def82",
+      "offset_ms": 4838,
+      "end_offset_ms": 4839,
+      "success": true,
+      "target_seconds": 5.0811005473926825,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 5.1
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "cb223076-6203-4f06-a3fa-f8dbe9eecd43",
+      "offset_ms": 6017,
+      "end_offset_ms": 6017,
+      "success": true,
+      "target_seconds": 6.268942667819072,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 6.3
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "08e5d370-022d-446c-9f2c-cc41560344de",
+      "offset_ms": 8304,
+      "end_offset_ms": 8304,
+      "success": true,
+      "target_seconds": 8.575050417747047,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 8.6
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "496421df-5377-447a-91ac-63346b50b645",
+      "offset_ms": 10536,
+      "end_offset_ms": 10536,
+      "success": true,
+      "target_seconds": 10.825698645923364,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 10.8333
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "52b04cfc-e865-4cd7-98dc-3911a1046fbf",
+      "offset_ms": 12782,
+      "end_offset_ms": 12782,
+      "success": true,
+      "target_seconds": 13.090463843272833,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 13.1
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "1fbe8440-33f3-460e-b07d-fd50f6449469",
+      "offset_ms": 14827,
+      "end_offset_ms": 14827,
+      "success": true,
+      "target_seconds": 15.152549697493518,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 15.1667
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "ee4044f5-1b25-49f8-9822-136ef2e0cfcf",
+      "offset_ms": 15784,
+      "end_offset_ms": 15784,
+      "success": true,
+      "target_seconds": 16.11754537597234,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 16.1333
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "a58037b3-8e82-4bba-bbe9-f8b251d14817",
+      "offset_ms": 15784,
+      "end_offset_ms": 17335,
+      "success": true,
+      "target_seconds": 17.466666666666665,
+      "sample_reason": "wait_end",
+      "frame_timestamp_seconds": 17.4667
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "4a2e3fad-1578-4299-ada8-0cb5a74521fd",
+      "offset_ms": 17350,
+      "end_offset_ms": 17355,
+      "success": true,
+      "target_seconds": 17.466666666666665,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 17.4667
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "6cc1bcce-7351-45a0-83b7-8884a7d0ce05",
+      "offset_ms": 0,
+      "end_offset_ms": 4,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "dea4a1f6-a85f-4d2d-bc05-0c55584fc22b",
+      "offset_ms": 4,
+      "end_offset_ms": 906,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "491e83b1-033c-42d9-9aa6-f2a07a098a98",
+      "offset_ms": 907,
+      "end_offset_ms": 907,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "c0220427-dcef-4dc4-babd-e16d31f6ec75",
+      "offset_ms": 907,
+      "end_offset_ms": 2896,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "f7891506-1f77-4613-8c42-09a74cfb94d4",
+      "offset_ms": 2896,
+      "end_offset_ms": 2896,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "d5ef0424-1505-4afe-a6f6-f1b8d6992aa0",
+      "offset_ms": 2896,
+      "end_offset_ms": 4035,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "4ec6a267-2eee-4da2-888e-a5eb66d4760f",
+      "offset_ms": 4035,
+      "end_offset_ms": 4035,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "f7a77463-3a40-429f-8501-fc8050d0158e",
+      "offset_ms": 4035,
+      "end_offset_ms": 4838,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "d8f8f875-b0f4-461c-9d50-d8b0236def82",
+      "offset_ms": 4838,
+      "end_offset_ms": 4839,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "a08bb253-9051-46ce-a67d-144752c90e26",
+      "offset_ms": 4839,
+      "end_offset_ms": 6017,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "cb223076-6203-4f06-a3fa-f8dbe9eecd43",
+      "offset_ms": 6017,
+      "end_offset_ms": 6017,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "8bcfd67f-219a-468b-a714-0310102c1021",
+      "offset_ms": 6017,
+      "end_offset_ms": 6655,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "96e07761-aa25-4fa9-a584-5c5d6b5f8cdc",
+      "offset_ms": 6655,
+      "end_offset_ms": 6655,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "fa439a2a-0031-4009-8834-a285109894d6",
+      "offset_ms": 6655,
+      "end_offset_ms": 7770,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "9eb6cfb2-b565-4777-99bb-095011bc0504",
+      "offset_ms": 7770,
+      "end_offset_ms": 7771,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "a1af3854-17a0-4946-a9b2-7eb1a7626f2d",
+      "offset_ms": 7771,
+      "end_offset_ms": 8304,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "08e5d370-022d-446c-9f2c-cc41560344de",
+      "offset_ms": 8304,
+      "end_offset_ms": 8304,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "6fd84644-1749-41e9-a5bb-4da74f5553e6",
+      "offset_ms": 8304,
+      "end_offset_ms": 8893,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "5b3ac709-e53d-475c-93a8-c962a4f22aad",
+      "offset_ms": 8893,
+      "end_offset_ms": 8893,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "19646559-0562-4159-ba8f-b7e0d79457a1",
+      "offset_ms": 8893,
+      "end_offset_ms": 9991,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "c8c2d283-dbcd-42df-bdc8-5af8c3408cd7",
+      "offset_ms": 9991,
+      "end_offset_ms": 9992,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "97d78c2b-14a4-4c47-bc1b-498e1c7fb4cc",
+      "offset_ms": 9992,
+      "end_offset_ms": 10535,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "496421df-5377-447a-91ac-63346b50b645",
+      "offset_ms": 10536,
+      "end_offset_ms": 10536,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "774871e5-f9a7-4ae7-9845-52ecb7f4dafe",
+      "offset_ms": 10536,
+      "end_offset_ms": 11123,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "d16cd4b6-79fb-4142-8416-1bc9654b6201",
+      "offset_ms": 11123,
+      "end_offset_ms": 11124,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "5940f8fe-6704-45f4-befc-f74589f3f6a1",
+      "offset_ms": 11124,
+      "end_offset_ms": 12251,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "838a9d25-4d6b-418f-bcff-741386f6f3f2",
+      "offset_ms": 12251,
+      "end_offset_ms": 12254,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "4b6f6250-b05b-417d-985a-cfdbfd88d25e",
+      "offset_ms": 12254,
+      "end_offset_ms": 12782,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "52b04cfc-e865-4cd7-98dc-3911a1046fbf",
+      "offset_ms": 12782,
+      "end_offset_ms": 12782,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "e899ed03-b223-49b0-b0a1-bf60b23edd89",
+      "offset_ms": 12782,
+      "end_offset_ms": 13311,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "f44aba03-8f23-40b1-8021-44618daab250",
+      "offset_ms": 13311,
+      "end_offset_ms": 13311,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "6fe01b9c-0352-4ae7-a806-ad4c0cdb92fe",
+      "offset_ms": 13311,
+      "end_offset_ms": 14329,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "8aab6ef9-0056-4931-8443-f070914bfa51",
+      "offset_ms": 14330,
+      "end_offset_ms": 14330,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "2dfd2cdb-52cf-401a-8de5-8814d0628d01",
+      "offset_ms": 14330,
+      "end_offset_ms": 14827,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "1fbe8440-33f3-460e-b07d-fd50f6449469",
+      "offset_ms": 14827,
+      "end_offset_ms": 14827,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "c4ac7b3c-32e7-4f06-9458-0db9b70e520e",
+      "offset_ms": 14827,
+      "end_offset_ms": 15306,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "82f24201-1bf0-4ae1-8ac4-bb626de1ddc0",
+      "offset_ms": 15306,
+      "end_offset_ms": 15306,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "77cb304d-0c49-44ed-83c0-5c3ca6425c0a",
+      "offset_ms": 15307,
+      "end_offset_ms": 15784,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "ee4044f5-1b25-49f8-9822-136ef2e0cfcf",
+      "offset_ms": 15784,
+      "end_offset_ms": 15784,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "a58037b3-8e82-4bba-bbe9-f8b251d14817",
+      "offset_ms": 15784,
+      "end_offset_ms": 17335,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "4a2e3fad-1578-4299-ada8-0cb5a74521fd",
+      "offset_ms": 17350,
+      "end_offset_ms": 17355,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 41,
+  "omitted_node_count": 29
+}

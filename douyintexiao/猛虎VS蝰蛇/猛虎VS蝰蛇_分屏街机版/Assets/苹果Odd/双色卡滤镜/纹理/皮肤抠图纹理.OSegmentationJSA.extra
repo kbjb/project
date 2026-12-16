@@ -1,0 +1,31 @@
+[
+  {
+    "guid": {
+      "a": "ef7a98ab-3c01-5ea1-0b0b-fe230de1e965",
+      "b": ""
+    },
+    "extraType": "ResItemSegmentationTexture",
+    "name": "皮肤抠图纹理",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7638920798878646282",
+    "resourceFilePath": "C:\\Users\\有鱼提灯\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7638920798878646282\\双色卡滤镜\\纹理\\皮肤抠图纹理.OSegmentationJSA",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000153F",
+        "propertyName": "00000000-0000-0000-0000-00000000153F"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000153E",
+        "propertyName": "00000000-0000-0000-0000-00000000153E"
+      }
+    ]
+  }
+]

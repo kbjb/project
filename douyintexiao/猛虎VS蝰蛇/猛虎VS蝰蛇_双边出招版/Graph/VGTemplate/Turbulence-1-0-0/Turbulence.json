@@ -1,0 +1,167 @@
+{
+	"id": "5d230aa8-0089-0d7d-a3cc-42d4a85ca24e",
+	"name": "Add Turbulence",
+	"category": "Force",
+	"function": "Turbulence",
+	"NodeType": "VFXGRAPHBLOCK",
+	"options": [],
+	"inputs": [
+		{
+			"name": "Position",
+			"shaderName": "Position",
+			"type": "Vec3",
+			"default": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The position of the turbulence field",
+			"nameKey": "vfxgraph_add_turbulence_input_position",
+			"descriptionKey": "vfxgraph_add_turbulence_input_position_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		},
+		{
+			"name": "Scale",
+			"shaderName": "Scale",
+			"type": "Vec3",
+			"default": {
+				"x": 1,
+				"y": 1,
+				"z": 1
+			},
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The size of the turbulence field",
+			"nameKey": "vfxgraph_add_turbulence_input_scale",
+			"descriptionKey": "vfxgraph_add_turbulence_input_scale_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		},
+		{
+			"name": "Orientation",
+			"shaderName": "Orientation",
+			"type": "Vec3",
+			"default": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The orientation of the turbulence field",
+			"nameKey": "vfxgraph_add_turbulence_input_orientation",
+			"descriptionKey": "vfxgraph_add_turbulence_input_orientation_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		},
+		{
+			"name": "Intensity",
+			"shaderName": "Intensity",
+			"type": "Float",
+			"default": 1.001,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The intensity of the turbulence field force",
+			"nameKey": "vfxgraph_add_turbulence_input_intensity",
+			"descriptionKey": "vfxgraph_add_turbulence_input_intensity_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Drag",
+			"shaderName": "Drag",
+			"type": "Float",
+			"default": 1.001,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The transition speed at which the particles' velocity change to the target velocity",
+			"nameKey": "vfxgraph_add_turbulence_input_drag",
+			"descriptionKey": "vfxgraph_add_turbulence_input_drag_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Frequency",
+			"shaderName": "Frequency",
+			"type": "Float",
+			"default": 1.001,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The noise level of the turbulence field",
+			"nameKey": "vfxgraph_add_turbulence_input_frequency",
+			"descriptionKey": "vfxgraph_add_turbulence_input_frequency_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Octaves",
+			"shaderName": "Octaves",
+			"type": "Uint",
+			"default": 1,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The number of noise layer",
+			"nameKey": "vfxgraph_add_turbulence_input_octaves",
+			"descriptionKey": "vfxgraph_add_turbulence_input_octaves_description",
+			"displayType": "Uint",
+			"displayTypeKey": "graph_type_uint"
+		},
+		{
+			"name": "Roughness",
+			"shaderName": "Roughness",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The scaling factor of each noise layer",
+			"nameKey": "vfxgraph_add_turbulence_input_roughness",
+			"descriptionKey": "vfxgraph_add_turbulence_input_roughness_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Lacunarity",
+			"shaderName": "Lacunarity",
+			"type": "Float",
+			"default": 2.001,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The rate of change of the frequency for each noise layer",
+			"nameKey": "vfxgraph_add_turbulence_input_lacunarity",
+			"descriptionKey": "vfxgraph_add_turbulence_input_lacunarity_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"optionalInputs": [],
+	"uniforms": [],
+	"parameters": [],
+	"shaderCode": "Turbulence.glsl",
+	"optionalMethodBodies": [],
+	"outputPortTypeUpdate": "HighestInput",
+	"externalVariables": [],
+	"compatibleContexts": [
+		"Update",
+		"PhysicsUpdate"
+	],
+	"attributes": [
+		"position",
+		"velocity",
+		"mass"
+	],
+	"usedelta": true,
+	"description": "Add a turbulence force on particles to create an irregular movement",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_add_turbulence_name",
+	"categoryKey": "vfxgraph_category_force",
+	"descriptionKey": "vfxgraph_add_turbulence_description"
+}

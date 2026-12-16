@@ -1,0 +1,17 @@
+{
+  "used": true,
+  "committed_import_ids": [],
+  "content_features": [
+    "MCP",
+    "MCP_Agent_dot",
+    "MCP_AGame"
+  ],
+  "tools": {
+    "project_plan": 7,
+    "describe_project": 2,
+    "agame_production": 10,
+    "interact_by_dsl": 7,
+    "get_script_logs": 4,
+    "save_project": 2
+  }
+}

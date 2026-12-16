@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "2d32ae74-9c79-1de1-d336-0bb3dca5b04c",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "预置体",
+    "version": "0.1.0",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

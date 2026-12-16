@@ -1,0 +1,200 @@
+{
+	"name": "Split",
+	"id": "e9a01aca-7673-b530-b638-29c02dfa7e68",
+	"optionalOutputMode": "FirstInput",
+	"inputs": [
+		{
+			"name": "A",
+			"shaderName": "InputVar",
+			"type": "Vec3",
+			"default": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"allowedTypes": [
+				"Color",
+				"Vector2f",
+				"Vector3f",
+				"Vector4f"
+			],
+			"isShowColor": true,
+			"description": "The input vector",
+			"nameKey": "vfxgraph_split_input_a",
+			"descriptionKey": "vfxgraph_split_input_a_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"outputs": [],
+	"optionalOutputs": [
+		{
+			"optionType": "Mode",
+			"optionValue": [
+				"Vector2f",
+				"Vector3f",
+				"Vector4f"
+			],
+			"output": {
+				"name": "X",
+				"invoke": "x",
+				"description": "The first output",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_x",
+				"descriptionKey": "vfxgraph_split_option_output_x_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": [
+				"Vector2f",
+				"Vector3f",
+				"Vector4f"
+			],
+			"output": {
+				"name": "Y",
+				"invoke": "y",
+				"description": "The second output",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_y",
+				"descriptionKey": "vfxgraph_split_option_output_y_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": [
+				"Vector3f",
+				"Vector4f"
+			],
+			"output": {
+				"name": "Z",
+				"invoke": "z",
+				"description": "The third output",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_z",
+				"descriptionKey": "vfxgraph_split_option_output_z_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": "Vector4f",
+			"output": {
+				"name": "W",
+				"invoke": "w",
+				"description": "The fourth output",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_w",
+				"descriptionKey": "vfxgraph_split_option_output_w_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": "Color",
+			"output": {
+				"name": "R",
+				"invoke": "r",
+				"description": "The red value",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_r",
+				"descriptionKey": "vfxgraph_split_option_output_r_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": "Color",
+			"output": {
+				"name": "G",
+				"invoke": "g",
+				"description": "The green value",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_g",
+				"descriptionKey": "vfxgraph_split_option_output_g_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": "Color",
+			"output": {
+				"name": "B",
+				"invoke": "b",
+				"description": "The blue value",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_b",
+				"descriptionKey": "vfxgraph_split_option_output_b_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Mode",
+			"optionValue": "Color",
+			"output": {
+				"name": "A",
+				"invoke": "a",
+				"description": "The alpha value",
+				"type": "Float",
+				"nameKey": "vfxgraph_split_option_output_a",
+				"descriptionKey": "vfxgraph_split_option_output_a_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"Color"
+			],
+			"out": []
+		},
+		{
+			"in": [
+				"Vector2f"
+			],
+			"out": []
+		},
+		{
+			"in": [
+				"Vector3f"
+			],
+			"out": []
+		},
+		{
+			"in": [
+				"Vector4f"
+			],
+			"out": []
+		}
+	],
+	"category": "Vector Operations",
+	"description": "Splits the input vector value to 2, 3 or 4 output ports",
+	"version": "1.0.0",
+	"uniforms": [],
+	"parameters": [],
+	"externalVariables": [],
+	"TSPATH": "",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"outputPortTypeUpdate": "Default",
+	"invokeString": "%InputVar%",
+	"function": "SplitVector",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_split_name",
+	"categoryKey": "vfxgraph_category_vectoroperations",
+	"descriptionKey": "vfxgraph_split_description"
+}

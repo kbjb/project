@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "40738298-ac95-15bc-59a9-25adf58a9359",
+      "b": ""
+    },
+    "extraType": "JSAssetCaptureFrame",
+    "name": "NoelWardrobeLive",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人终版\\Assets\\渲染组输入纹理.oCaptureFrameJSA",
+    "references": []
+  }
+]

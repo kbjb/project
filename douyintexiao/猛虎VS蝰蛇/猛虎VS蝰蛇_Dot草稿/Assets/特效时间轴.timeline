@@ -1,0 +1,273 @@
+%YAML 1.1
+--- !ScriptCustomExternalObject &1
+name: !<str> 特效时间轴
+guid: {a: 5694489095997693875, b: 14175150189746238861}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5007002480176084069, b: 11057945502571856012}
+  properties:
+    __class: Map
+    __scriptClassName: !<str> TimelineAsset
+    durationMode: 0
+    fixedDuration: 0
+    frameRate: 30
+    m_enablePlayRange: false
+    m_playRangeBegin: 0
+    m_playRangeEnd: 0
+    muted: false
+    tracks:
+      - __class: ScriptCustomObject
+        name: !<str> ""
+        guid: {a: 4660011944723320150, b: 11045322118716787134}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5408210263702813631, b: 13072318441749242013}
+          properties:
+            __class: Map
+            __scriptClassName: !<str> TimelineText2DTrackAsset
+            clips:
+              - __class: ScriptCustomObject
+                name: !<str> ""
+                guid: {a: 4613761796739558279, b: 16864438126260297118}
+                serializedProperty:
+                  __class: ScriptSerializedProperty
+                  name: !<str> ""
+                  guid: {a: 5707294916446510886, b: 4435985130934445981}
+                  properties:
+                    __class: Map
+                    __scriptClassName: !<str> TimelineText2DClipAsset
+                    endTime: 11.33333333333333
+                    initialEndTime: 0
+                    initialStartTime: 0
+                    startTime: 0
+            m_keyframeTrack:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 5334885297811847055, b: 15628030153051024258}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 5258893386280262818, b: 14695103798651716754}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> TimelineKeyFrameTrackAsset
+                  clips:
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 5357787601864099637, b: 7504017036516066212}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 4641874310280604780, b: 9571733759026970805}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> TimelineKeyFrameClipAsset
+                          endTime: 9.366666666666667
+                          fadeInDuration: 0
+                          fadeOutDuration: 0
+                          keyFrameTracks:
+                            - __class: ScriptCustomObject
+                              name: !<str> ""
+                              guid: {a: 5201647600553424215, b: 1276683017126146963}
+                              serializedProperty:
+                                __class: ScriptSerializedProperty
+                                name: !<str> ""
+                                guid: {a: 5215678488502942792, b: 6112650290320398499}
+                                properties:
+                                  __class: Map
+                                  __scriptClassName: !<str> KeyFrameTrackAsset
+                                  bindType: 3
+                                  curvy:
+                                    __class: ScriptCustomObject
+                                    name: !<str> ""
+                                    guid: {a: 4648159435670607208, b: 2416715022208002236}
+                                    serializedProperty:
+                                      __class: ScriptSerializedProperty
+                                      name: !<str> ""
+                                      guid: {a: 5271230337036421935, b: 7616363136273345464}
+                                      properties:
+                                        __class: Map
+                                        __scriptClassName: !<str> KeyFrameCurveAsset
+                                        keyframes:
+                                          - __class: ScriptCustomObject
+                                            name: !<str> ""
+                                            guid: {a: 4811543660770992492, b: 845299043810729636}
+                                            serializedProperty:
+                                              __class: ScriptSerializedProperty
+                                              name: !<str> ""
+                                              guid: {a: 5322335732790146086, b: 16921224146691151000}
+                                              properties:
+                                                __class: Map
+                                                __scriptClassName: !<str> KeyFrameAsset
+                                                inPoint: [0, 0]
+                                                keyFrameHandle: !<str> Guid(4702569036411921236, 16891387988403879103)
+                                                outPoint: [0, 0]
+                                                time: 0
+                                                value: !<str> 猛虎 VS 蝰蛇
+                                          - __class: ScriptCustomObject
+                                            name: !<str> ""
+                                            guid: {a: 5515560581478939080, b: 4421022794917897143}
+                                            serializedProperty:
+                                              __class: ScriptSerializedProperty
+                                              name: !<str> ""
+                                              guid: {a: 5178219046132987346, b: 447926047894060172}
+                                              properties:
+                                                __class: Map
+                                                __scriptClassName: !<str> KeyFrameAsset
+                                                inPoint: [0, 0]
+                                                keyFrameHandle: !<str> Guid(5560991298706102675, 1057711179173706917)
+                                                outPoint: [0, 0]
+                                                time: 2
+                                                value: !<str> 猛虎：咔！咔！咔！
+                                          - __class: ScriptCustomObject
+                                            name: !<str> ""
+                                            guid: {a: 5310431008495199935, b: 12664033746100791447}
+                                            serializedProperty:
+                                              __class: ScriptSerializedProperty
+                                              name: !<str> ""
+                                              guid: {a: 4727426441757896645, b: 16202630893648194471}
+                                              properties:
+                                                __class: Map
+                                                __scriptClassName: !<str> KeyFrameAsset
+                                                inPoint: [0, 0]
+                                                keyFrameHandle: !<str> Guid(5720922681796779803, 17319421445574161060)
+                                                outPoint: [0, 0]
+                                                time: 6.033333333333333
+                                                value: !<str> 蝰蛇：嘶！嘶！嘶！
+                                          - __class: ScriptCustomObject
+                                            name: !<str> ""
+                                            guid: {a: 5277914375908277420, b: 3998513293047665854}
+                                            serializedProperty:
+                                              __class: ScriptSerializedProperty
+                                              name: !<str> ""
+                                              guid: {a: 5698670091621627481, b: 17018033581367919776}
+                                              properties:
+                                                __class: Map
+                                                __scriptClassName: !<str> KeyFrameAsset
+                                                inPoint: [0, 0]
+                                                keyFrameHandle: !<str> Guid(5156984866027936997, 6778811397823134114)
+                                                outPoint: [0, 0]
+                                                time: 9.366666666666667
+                                                value: !<str> 双方都没赢，只有气势
+                                  interpolationType: 7
+                                  objectInfo: !<str> Text
+                                  objectType: 1
+                                  propertyName: !<str> input
+                                  propertyType: 9
+                          postExtrapolation: 1
+                          preExtrapolation: 2
+                          startTime: 0
+                          wrapMode: -2
+                  trackName: !<str> ""
+            trackName: !<str> ""
+      - __class: ScriptCustomObject
+        name: !<str> ""
+        guid: {a: 5189655462562179941, b: 5019208400428992150}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5087349815300887465, b: 10698936530108419000}
+          properties:
+            __class: Map
+            __scriptClassName: !<str> TimelineActivityTrackAsset
+            clips:
+              - __class: ScriptCustomObject
+                name: !<str> ""
+                guid: {a: 4939014823602401674, b: 1347322849672183684}
+                serializedProperty:
+                  __class: ScriptSerializedProperty
+                  name: !<str> ""
+                  guid: {a: 5379247225481385264, b: 17102928980737088130}
+                  properties:
+                    __class: Map
+                    __scriptClassName: !<str> TimelineActivityClipAsset
+                    endTime: 6
+                    startTime: 2.033333333333333
+            m_keyframeTrack:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 4893287686313923530, b: 11582550989304873603}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 4819345177239208438, b: 7232242609341474190}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> TimelineKeyFrameTrackAsset
+                  clips:
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 4956802099064873958, b: 15315965328853476229}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 5417285093612063987, b: 15471236346074863250}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> TimelineKeyFrameClipAsset
+                          endTime: 0
+                          fadeInDuration: 0
+                          fadeOutDuration: 0
+                          postExtrapolation: 1
+                          preExtrapolation: 2
+                          startTime: 9007199254740991
+                          wrapMode: -2
+                  trackName: !<str> ""
+            trackName: !<str> ""
+      - __class: ScriptCustomObject
+        name: !<str> ""
+        guid: {a: 5189131610509771506, b: 16803285674965926582}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5762694119533232005, b: 8461167843018110905}
+          properties:
+            __class: Map
+            __scriptClassName: !<str> TimelineActivityTrackAsset
+            clips:
+              - __class: ScriptCustomObject
+                name: !<str> ""
+                guid: {a: 5591269549367060660, b: 17612272282626932159}
+                serializedProperty:
+                  __class: ScriptSerializedProperty
+                  name: !<str> ""
+                  guid: {a: 4864354356207114367, b: 2388991736460165516}
+                  properties:
+                    __class: Map
+                    __scriptClassName: !<str> TimelineActivityClipAsset
+                    endTime: 9.333333333333332
+                    startTime: 6.066666666666666
+            m_keyframeTrack:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 5456246516404419210, b: 3765981625235031463}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 5164388614485347557, b: 8615138081275149227}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> TimelineKeyFrameTrackAsset
+                  clips:
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 5348168377447884688, b: 662399652152473528}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 5129559486102897690, b: 2679871252815265686}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> TimelineKeyFrameClipAsset
+                          endTime: 0
+                          fadeInDuration: 0
+                          fadeOutDuration: 0
+                          postExtrapolation: 1
+                          preExtrapolation: 2
+                          startTime: 9007199254740991
+                          wrapMode: -2
+                  trackName: !<str> ""
+            trackName: !<str> ""
+    volume: 100

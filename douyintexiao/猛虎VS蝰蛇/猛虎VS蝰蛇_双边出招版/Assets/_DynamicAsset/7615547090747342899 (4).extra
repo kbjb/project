@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "774a409e-ebc6-6a90-91be-084d2fe5cc3d",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "7615547090747342899 (4)",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

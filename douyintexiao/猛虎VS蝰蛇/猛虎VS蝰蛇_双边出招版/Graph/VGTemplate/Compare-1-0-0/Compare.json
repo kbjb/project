@@ -1,0 +1,142 @@
+{
+	"id": "94bf03fe-f90d-15a2-9cb6-f60bf7c8163a",
+	"name": "Compare",
+	"category": "Logic",
+	"function": "Compare",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"options": [
+		{
+			"type": "Condition",
+			"values": [
+				"Equal",
+				"Not Equal",
+				"Less",
+				"Less Or Equal",
+				"Greater",
+				"Greater Or Equal"
+			],
+			"typeKey": "vfxgraph_compare_option_type_condition",
+			"valuesKey": [
+				"vfxgraph_compare_option_value_equal",
+				"vfxgraph_compare_option_value_notequal",
+				"vfxgraph_compare_option_value_less",
+				"vfxgraph_compare_option_value_lessorequal",
+				"vfxgraph_compare_option_value_greater",
+				"vfxgraph_compare_option_value_greaterorequal"
+			]
+		}
+	],
+	"inputs": [
+		{
+			"name": "A",
+			"shaderName": "A",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The first input to compare",
+			"nameKey": "vfxgraph_compare_input_a",
+			"descriptionKey": "vfxgraph_compare_input_a_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "B",
+			"shaderName": "B",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The second input to compare",
+			"nameKey": "vfxgraph_compare_input_b",
+			"descriptionKey": "vfxgraph_compare_input_b_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"shaderName": "o",
+			"type": "Bool",
+			"description": "The comparison result based on the condition",
+			"nameKey": "vfxgraph_compare_output_result",
+			"descriptionKey": "vfxgraph_compare_output_result_description",
+			"displayType": "Boolean",
+			"displayTypeKey": "graph_type_boolean"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"Float",
+				"Float"
+			],
+			"out": [
+				"Bool"
+			]
+		},
+		{
+			"in": [
+				"Int",
+				"Int"
+			],
+			"out": [
+				"Bool"
+			]
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"optionalInvokeStrings": [
+		{
+			"optionType": "Condition",
+			"optionValue": "Equal",
+			"invokeString": "(abs(%A% - %B%) <= 0.0001);"
+		},
+		{
+			"optionType": "Condition",
+			"optionValue": "Not Equal",
+			"invokeString": "(abs(%A% - %B%) > 0.0001);"
+		},
+		{
+			"optionType": "Condition",
+			"optionValue": "Less",
+			"invokeString": "(%B% - %A% > 0.0001);"
+		},
+		{
+			"optionType": "Condition",
+			"optionValue": "Less Or Equal",
+			"invokeString": "(%B% - %A% > -0.0001);"
+		},
+		{
+			"optionType": "Condition",
+			"optionValue": "Greater",
+			"invokeString": "(%A% - %B% > 0.0001);"
+		},
+		{
+			"optionType": "Condition",
+			"optionValue": "Greater Or Equal",
+			"invokeString": "(%A% - %B% > -0.0001);"
+		}
+	],
+	"outputPortTypeUpdate": "Default",
+	"externalVariables": [],
+	"description": "Compares two input values based on a condition",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_compare_name",
+	"categoryKey": "vfxgraph_category_logic",
+	"descriptionKey": "vfxgraph_compare_description"
+}

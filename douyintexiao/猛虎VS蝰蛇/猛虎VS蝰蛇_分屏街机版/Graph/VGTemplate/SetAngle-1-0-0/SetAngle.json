@@ -1,0 +1,205 @@
+{
+	"name": "Set Angle",
+	"function": "SetAngle",
+	"id": "577a57c6-25f6-f16b-3b83-43403cd1a986",
+	"NodeType": "VFXGRAPHBLOCK",
+	"options": [
+		{
+			"type": "Channels",
+			"values": [
+				"xyz",
+				"x",
+				"y",
+				"z",
+				"xy",
+				"yz",
+				"xz"
+			],
+			"typeKey": "vfxgraph_set_angle_option_type_channels",
+			"valuesKey": [
+				"vfxgraph_set_angle_option_value_xyz",
+				"vfxgraph_set_angle_option_value_x",
+				"vfxgraph_set_angle_option_value_y",
+				"vfxgraph_set_angle_option_value_z",
+				"vfxgraph_set_angle_option_value_xy",
+				"vfxgraph_set_angle_option_value_yz",
+				"vfxgraph_set_angle_option_value_xz"
+			]
+		}
+	],
+	"inputs": [],
+	"optionalInputs": [
+		{
+			"optionType": "Channels",
+			"optionValue": "xyz",
+			"input": {
+				"name": "AngleXYZ",
+				"shaderName": "AngleXYZ",
+				"description": "The angle of one particle in radians",
+				"type": "Vector3f",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_anglexyz",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_anglexyz_description",
+				"displayType": "Vec3",
+				"displayTypeKey": "graph_type_vec3"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "x",
+			"input": {
+				"name": "AngleX",
+				"shaderName": "AngleX",
+				"description": "The angle of one particle in radians",
+				"type": "Float",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_anglex",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_anglex_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "y",
+			"input": {
+				"name": "AngleY",
+				"shaderName": "AngleY",
+				"description": "The angle of one particle in radians",
+				"type": "Float",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_angley",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_angley_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "z",
+			"input": {
+				"name": "AngleZ",
+				"shaderName": "AngleZ",
+				"description": "The angle of one particle in radians",
+				"type": "Float",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_anglez",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_anglez_description",
+				"displayType": "Float",
+				"displayTypeKey": "graph_type_float"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "xy",
+			"input": {
+				"name": "AngleXY",
+				"shaderName": "AngleXY",
+				"description": "The angle of one particle in radians",
+				"type": "Vector2f",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_anglexy",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_anglexy_description",
+				"displayType": "Vec2",
+				"displayTypeKey": "graph_type_vec2"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "yz",
+			"input": {
+				"name": "AngleYZ",
+				"shaderName": "AngleYZ",
+				"description": "The angle of one particle in radians",
+				"type": "Vector2f",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_angleyz",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_angleyz_description",
+				"displayType": "Vec2",
+				"displayTypeKey": "graph_type_vec2"
+			}
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "xz",
+			"input": {
+				"name": "AngleXZ",
+				"shaderName": "AngleXZ",
+				"description": "The angle of one particle in radians",
+				"type": "Vector2f",
+				"allowedTypes": [],
+				"nameKey": "vfxgraph_set_angle_optional_input_anglexz",
+				"descriptionKey": "vfxgraph_set_angle_optional_input_anglexz_description",
+				"displayType": "Vec2",
+				"displayTypeKey": "graph_type_vec2"
+			}
+		}
+	],
+	"outputs": [],
+	"category": "Attribute Set",
+	"description": "Sets the angle for each particle",
+	"version": "1.0.0",
+	"compatibleContexts": [
+		"Init",
+		"Update",
+		"Output",
+		"MeshOutput",
+		"PhysicsInit",
+		"AnimatedMeshOutput"
+	],
+	"attributes": [
+		"angle"
+	],
+	"optionalMethodBodies": [
+		{
+			"optionType": "Channels",
+			"optionValue": "xyz",
+			"methodBody": "angle.xyz = AngleXYZ.xyz;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "x",
+			"methodBody": "angle.x = AngleX;",
+			"deprecatedMethodBody": "angle.x = Angle;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "y",
+			"methodBody": "angle.y = AngleY;",
+			"deprecatedMethodBody": "angle.y = Angle;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "z",
+			"methodBody": "angle.z = AngleZ;",
+			"deprecatedMethodBody": "angle.z = Angle;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "xy",
+			"methodBody": "angle.xy = AngleXY.xy;",
+			"deprecatedMethodBody": "angle.xy = Angle.xy;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "yz",
+			"methodBody": "angle.yz = AngleYZ.xy;",
+			"deprecatedMethodBody": "angle.yz = Angle.xy;"
+		},
+		{
+			"optionType": "Channels",
+			"optionValue": "xz",
+			"methodBody": "angle.xz = AngleXZ.xy;",
+			"deprecatedMethodBody": "angle.xz = Angle.xy;"
+		}
+	],
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_set_angle_name",
+	"categoryKey": "vfxgraph_category_attributeset",
+	"descriptionKey": "vfxgraph_set_angle_description"
+}

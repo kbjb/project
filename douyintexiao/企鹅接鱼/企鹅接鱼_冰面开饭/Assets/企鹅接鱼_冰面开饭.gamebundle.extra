@@ -1,0 +1,25 @@
+[
+  {
+    "guid": {
+      "a": "b21944af-d16f-d746-fe9a-581c5a9c4201",
+      "b": ""
+    },
+    "extraType": "ResItemGame",
+    "name": "企鹅接鱼_冰面开饭",
+    "version": "0.1.0",
+    "rttiType": "AGameAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "gameCoreVersion": "1.0.0",
+    "businessTags": [
+      "MCP_AGame"
+    ],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\dream\\Downloads\\企鹅接鱼_冰面开饭\\Assets\\企鹅接鱼_冰面开饭.gamebundle",
+    "references": []
+  }
+]

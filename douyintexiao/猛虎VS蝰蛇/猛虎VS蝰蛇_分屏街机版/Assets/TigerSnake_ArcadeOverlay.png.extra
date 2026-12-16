@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "717fce26-a6a3-79cb-57c9-7ab8d07f3d1d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "TigerSnake_ArcadeOverlay",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\dream\\Downloads\\TigerSnake_ArcadeOverlay.png",
+    "references": []
+  }
+]

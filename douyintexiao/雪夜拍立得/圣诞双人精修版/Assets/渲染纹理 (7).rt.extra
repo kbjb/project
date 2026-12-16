@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "e80976a8-24bc-09cf-5239-9b73aeb1012f",
+      "b": ""
+    },
+    "extraType": "ResItemRenderTexture",
+    "name": "DuoPaint1",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Plugins\\BasicComponents@1.0.38\\resources\\assets\\rt\\Render Texture.rt",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000004b",
+        "propertyName": "inputTexture"
+      }
+    ]
+  }
+]

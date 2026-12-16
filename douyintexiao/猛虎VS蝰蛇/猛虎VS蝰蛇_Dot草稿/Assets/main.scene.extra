@@ -1,0 +1,1530 @@
+[
+  {
+    "guid": {
+      "a": "00000000-0000-0000-0000-000000000000",
+      "b": ""
+    },
+    "objGuid": "Guid(7875085725817850609, 329766013828765107)",
+    "extraType": "SceneEditor",
+    "rttiType": "Scene",
+    "signalRegistry": "{\n  \"signals\": []\n}"
+  },
+  {
+    "guid": {
+      "a": "3226bfc4-0a8d-a830-673d-4ead38f10560",
+      "b": ""
+    },
+    "objGuid": "Guid(5736167554873104067, 13428779845194690975)",
+    "extraType": "Entity",
+    "name": "通用",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "90357143-17d4-9825-4854-34099cf97824",
+      "b": ""
+    },
+    "objGuid": "Guid(5253412159364123973, 8692453085478344347)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "fac02176-052b-8108-3abc-003f47a9c0cd",
+      "b": ""
+    },
+    "objGuid": "Guid(4831146501187507849, 5593501170283974831)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 5,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "95084bf1-8979-221b-8d94-fbca54ef6f0d",
+      "b": ""
+    },
+    "objGuid": "Guid(5742726726887226246, 4760538319722685373)",
+    "extraType": "Entity",
+    "name": "文字",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "a44c03a6-2801-70d4-baa1-d890bb494148",
+      "b": ""
+    },
+    "objGuid": "Guid(5134754700070581991, 9547328827222751115)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "3c5a4d6b-1f10-6ee1-984b-3b228eaa5d69",
+      "b": ""
+    },
+    "objGuid": "Guid(5580640749602782592, 345061518887874211)",
+    "extraType": "Text2D",
+    "name": "文字",
+    "version": "1.2.0",
+    "rttiType": "Text",
+    "editable": true,
+    "_lazyUpgrateVersion": "1.2.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "artTextDropdown": "",
+    "artTextNameDropdown": "00000000-0000-0000-0000-000000008000",
+    "totalAnimationTime": 11.333333333333334,
+    "inAnimationAssetID": "",
+    "loopAnimationAssetID": "",
+    "outAnimationAssetID": "",
+    "inAnimationDuration": 0,
+    "loopAnimationDuration": 0,
+    "outAnimationDuration": 0,
+    "userEditable": false,
+    "maxInputWords": 0,
+    "templateId": ""
+  },
+  {
+    "guid": {
+      "a": "57dd20ac-33c0-71fe-984c-a6d566b1d126",
+      "b": ""
+    },
+    "objGuid": "Guid(5594079287918428855, 14694160773041246885)",
+    "extraType": "Entity",
+    "name": "摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "499ac581-f491-b748-40d5-13a4eff991e1",
+      "b": ""
+    },
+    "objGuid": "Guid(5172491179223813173, 679232109079125950)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "4c53f937-7c82-5e5d-97ed-092bcf241825",
+      "b": ""
+    },
+    "objGuid": "Guid(5637821012525876258, 4480389845587228290)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "8281d4f1-852c-23eb-b318-f3b65499e310",
+      "b": ""
+    },
+    "objGuid": "Guid(5551725581513001597, 16991065882544120960)",
+    "extraType": "Entity",
+    "name": "特效时间轴",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": true,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "14634c8d-49b0-a8a3-8ad8-7f7c18ff611d",
+      "b": ""
+    },
+    "objGuid": "Guid(5140487082383783826, 741507441735341966)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "c29b5c37-2cdd-cde9-c3e6-2168b8c3bfe1",
+      "b": ""
+    },
+    "objGuid": "Guid(5397488845730561243, 13275013631155983800)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 17,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "41a51ce5-8dd7-f338-2394-465face7969e",
+      "b": ""
+    },
+    "objGuid": "Guid(5289666699259236745, 7080449442635640225)",
+    "extraType": "Entity",
+    "name": "特效时间轴",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "obj_effect_timeline",
+    "disableSelection": false,
+    "hiddenInHierarchy": true,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "ac5b4886-e4a2-624e-0c9d-e6c3b5646ed3",
+      "b": ""
+    },
+    "objGuid": "Guid(5246128938106625708, 3132679120229729671)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "454bfb6b-4b74-b10c-9924-55447b50ea27",
+      "b": ""
+    },
+    "objGuid": "Guid(5486029088629503872, 4033946510748414382)",
+    "extraType": "TimelinePlayer",
+    "name": "时间轴",
+    "version": "0.2.0",
+    "rttiType": "TimelinePlayer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.2.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "tracksWithMissingTarget": [],
+    "bindings": [
+      [
+        "Guid(5134754700070581991, 9547328827222751115)",
+        [
+          "Guid(4660011944723320150, 11045322118716787134)"
+        ]
+      ],
+      [
+        "Guid(5617704909464077052, 11241118112046406322)",
+        [
+          "Guid(5189655462562179941, 5019208400428992150)"
+        ]
+      ],
+      [
+        "Guid(5629701388946724740, 4698662662203539123)",
+        [
+          "Guid(5189131610509771506, 16803285674965926582)"
+        ]
+      ]
+    ]
+  },
+  {
+    "guid": {
+      "a": "ce31e736-a1db-d571-a155-6e92930d1923",
+      "b": ""
+    },
+    "objGuid": "Guid(5105321202324642844, 15366155015127345322)",
+    "extraType": "Animator",
+    "name": "动画",
+    "version": "0.2.0",
+    "rttiType": "Animator",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": false,
+      "expanded": true
+    },
+    "runningAnimazIdx": -1,
+    "animationsListEditor": [],
+    "autoPlay": true
+  },
+  {
+    "guid": {
+      "a": "7610c6f1-3af5-1d5e-fb21-f815d3065275",
+      "b": ""
+    },
+    "objGuid": "Guid(5433779824527760681, 6810498224275217834)",
+    "extraType": "Entity",
+    "name": "特效时间轴摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "obj_effect_timeline",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "4b2d6c46-4879-38ae-5599-242a14048d86",
+      "b": ""
+    },
+    "objGuid": "Guid(5707887819504297633, 14186056809839688382)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "1c690405-97b8-5eb5-8327-deaa3e292eab",
+      "b": ""
+    },
+    "objGuid": "Guid(5031721406942535191, 18287611911321931445)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "1d09bf46-7785-d881-2d03-58818007c7ad",
+      "b": ""
+    },
+    "objGuid": "Guid(5339228481498223059, 7781815005613248145)",
+    "extraType": "Entity",
+    "name": "面部拉伸",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "454ac0dc-be25-8457-e870-0b583e4e7ea8",
+      "b": ""
+    },
+    "objGuid": "Guid(5496592356049379810, 5029783758416626578)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "551ee671-d2af-458b-a24a-7b2f4f158848",
+      "b": ""
+    },
+    "objGuid": "Guid(4661315037225142674, 5742649291802023040)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 4,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "3b65fdbd-cb26-e232-0855-88e2d28547ba",
+      "b": ""
+    },
+    "objGuid": "Guid(5018269290268418350, 4689310523134119582)",
+    "extraType": "Entity",
+    "name": "拉伸形变",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_face_shape",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "ecaa745f-638d-4917-caa8-682a79fc2e6b",
+      "b": ""
+    },
+    "objGuid": "Guid(5617704909464077052, 11241118112046406322)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "006911be-ab27-5690-99a4-7f72e1360c8c",
+      "b": ""
+    },
+    "objGuid": "Guid(4881681636381557931, 6376115538103544710)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "ace6a104-d2fd-aa01-31bd-0eb48fd61a7c",
+      "b": ""
+    },
+    "objGuid": "Guid(5173912711432932045, 5968226658394267070)",
+    "extraType": "FaceStretchComponent",
+    "name": "拉伸形变",
+    "version": "0.1.0",
+    "rttiType": "FaceStretchComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "Intensity": 50,
+    "externalIntensity": 1,
+    "symmetry": true,
+    "allPointsLocked": false,
+    "lockedPointIndexes": [
+      3,
+      4,
+      9,
+      22,
+      25,
+      26,
+      55,
+      56,
+      71,
+      72
+    ],
+    "stretchPoints": [
+      {
+        "x": 360.0000000000001,
+        "y": 352.78303196050433
+      },
+      {
+        "x": 246.01232229534634,
+        "y": 363.4536815772973
+      },
+      {
+        "x": 473.9876777046538,
+        "y": 363.4536815772973
+      },
+      {
+        "x": 267.9999999932864,
+        "y": 408.9999999913454
+      },
+      {
+        "x": 452.00000000671366,
+        "y": 408.9999999913454
+      },
+      {
+        "x": 134.31854579797016,
+        "y": 462.58407621206476
+      },
+      {
+        "x": 585.6814542020301,
+        "y": 462.58407621206493
+      },
+      {
+        "x": 220.0867253916662,
+        "y": 452.536205006379
+      },
+      {
+        "x": 499.9132746083336,
+        "y": 452.53620500637896
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 520.000000003468
+      },
+      {
+        "x": 181.05696455305275,
+        "y": 552.8360103780687
+      },
+      {
+        "x": 538.9430354469472,
+        "y": 552.8360103780686
+      },
+      {
+        "x": 142.20284156761724,
+        "y": 575.516318114275
+      },
+      {
+        "x": 577.7971584323825,
+        "y": 575.5163181142752
+      },
+      {
+        "x": 182.85849353556418,
+        "y": 582.0704043568409
+      },
+      {
+        "x": 537.1415064644358,
+        "y": 582.0704043568409
+      },
+      {
+        "x": 309.9471061131061,
+        "y": 595.594603042599
+      },
+      {
+        "x": 410.052893886894,
+        "y": 595.594603042599
+      },
+      {
+        "x": 359.9999999999999,
+        "y": 616.3897725442356
+      },
+      {
+        "x": 325.9540355714163,
+        "y": 651.5785020074935
+      },
+      {
+        "x": 394.04596442858383,
+        "y": 651.5785020074935
+      },
+      {
+        "x": 359.9999999999999,
+        "y": 652.5413618777383
+      },
+      {
+        "x": 359.99999999999983,
+        "y": 688.0000000456661
+      },
+      {
+        "x": 109.41874730267804,
+        "y": 613.7552236418643
+      },
+      {
+        "x": 610.5812526973219,
+        "y": 613.7552236418641
+      },
+      {
+        "x": 184.99999996596762,
+        "y": 643.9999999975128
+      },
+      {
+        "x": 535.0000000340322,
+        "y": 643.9999999975128
+      },
+      {
+        "x": 204.4696743900945,
+        "y": 633.255375440599
+      },
+      {
+        "x": 515.5303256099053,
+        "y": 633.255375440599
+      },
+      {
+        "x": 224.57180358761465,
+        "y": 626.591988781172
+      },
+      {
+        "x": 495.4281964123852,
+        "y": 626.5919887811716
+      },
+      {
+        "x": 246.2680708373426,
+        "y": 627.1289425394802
+      },
+      {
+        "x": 473.73192916265725,
+        "y": 627.1289425394801
+      },
+      {
+        "x": 265.3117415521791,
+        "y": 636.6901441214553
+      },
+      {
+        "x": 454.6882584478208,
+        "y": 636.6901441214552
+      },
+      {
+        "x": 277.8223091779278,
+        "y": 645.9410338141405
+      },
+      {
+        "x": 442.17769082207195,
+        "y": 645.9410338141405
+      },
+      {
+        "x": 288.2762164199721,
+        "y": 661.1506505164087
+      },
+      {
+        "x": 431.72378358002777,
+        "y": 661.1506505164087
+      },
+      {
+        "x": 267.8687385028785,
+        "y": 669.798742569077
+      },
+      {
+        "x": 452.13126149712144,
+        "y": 669.7987425690769
+      },
+      {
+        "x": 243.5824830715247,
+        "y": 670.7937306321747
+      },
+      {
+        "x": 476.4175169284752,
+        "y": 670.7937306321746
+      },
+      {
+        "x": 227.65341316847227,
+        "y": 667.4269771671458
+      },
+      {
+        "x": 492.34658683152776,
+        "y": 667.4269771671457
+      },
+      {
+        "x": 211.8647843384919,
+        "y": 661.8122955809735
+      },
+      {
+        "x": 508.13521566150797,
+        "y": 661.8122955809733
+      },
+      {
+        "x": 196.65247127717842,
+        "y": 654.9831783170425
+      },
+      {
+        "x": 523.3475287228215,
+        "y": 654.9831783170425
+      },
+      {
+        "x": 330.48505638092,
+        "y": 716.711587017645
+      },
+      {
+        "x": 389.5149436190799,
+        "y": 716.711587017645
+      },
+      {
+        "x": 97.8155025231544,
+        "y": 713.1637524785252
+      },
+      {
+        "x": 622.1844974768458,
+        "y": 713.1637524785252
+      },
+      {
+        "x": 293.642732476387,
+        "y": 771.6546879103742
+      },
+      {
+        "x": 426.357267523613,
+        "y": 771.6546879103742
+      },
+      {
+        "x": 206.99999980819103,
+        "y": 784.0000000458688
+      },
+      {
+        "x": 513.0000001918092,
+        "y": 784.0000000458688
+      },
+      {
+        "x": 260.34715417286503,
+        "y": 813.1969432262395
+      },
+      {
+        "x": 459.65284582713497,
+        "y": 813.1969432262393
+      },
+      {
+        "x": 360,
+        "y": 807.2750002441105
+      },
+      {
+        "x": 302.8651370986784,
+        "y": 829.5356422358392
+      },
+      {
+        "x": 417.1348629013216,
+        "y": 829.5356422358391
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 864.3538850569101
+      },
+      {
+        "x": 262.56511605519296,
+        "y": 851.0364324897471
+      },
+      {
+        "x": 457.4348839448071,
+        "y": 851.0364324897469
+      },
+      {
+        "x": 309.01564384560555,
+        "y": 865.3535481880672
+      },
+      {
+        "x": 410.9843561543944,
+        "y": 865.3535481880672
+      },
+      {
+        "x": 99.22878210438887,
+        "y": 813.3012513793936
+      },
+      {
+        "x": 620.7712178956114,
+        "y": 813.3012513793938
+      },
+      {
+        "x": 72.56337014601345,
+        "y": 930.0248992580026
+      },
+      {
+        "x": 647.4366298539867,
+        "y": 930.0248992580026
+      },
+      {
+        "x": 133.62963118455102,
+        "y": 941.3333778191706
+      },
+      {
+        "x": 586.3703688154491,
+        "y": 941.3333778191706
+      },
+      {
+        "x": 203.90251057451363,
+        "y": 932.0616655254508
+      },
+      {
+        "x": 516.0974894254864,
+        "y": 932.0616655254507
+      },
+      {
+        "x": 283.9650587164214,
+        "y": 917.4708324807668
+      },
+      {
+        "x": 436.0349412835785,
+        "y": 917.4708324807668
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 930.4884707337815
+      },
+      {
+        "x": 237.09354674907482,
+        "y": 954.4913546824621
+      },
+      {
+        "x": 482.9064532509252,
+        "y": 954.4913546824623
+      },
+      {
+        "x": 360,
+        "y": 959.644893987195
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 987.2465938322529
+      },
+      {
+        "x": 233.60993191545597,
+        "y": 975.6461515771906
+      },
+      {
+        "x": 486.3900680845441,
+        "y": 975.6461515771906
+      },
+      {
+        "x": 161.62233074775708,
+        "y": 954.4776712940981
+      },
+      {
+        "x": 558.377669252243,
+        "y": 954.477671294098
+      },
+      {
+        "x": 231.2438824761213,
+        "y": 1017.5778141888895
+      },
+      {
+        "x": 488.7561175238788,
+        "y": 1017.5778141888898
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 1038.57855872152
+      },
+      {
+        "x": 100.26338186458774,
+        "y": 973.2788869015866
+      },
+      {
+        "x": 619.7366181354122,
+        "y": 973.2788869015867
+      },
+      {
+        "x": 96.21143156164975,
+        "y": 1015.7812708750482
+      },
+      {
+        "x": 623.7885684383501,
+        "y": 1015.7812708750482
+      },
+      {
+        "x": 176.4751911842087,
+        "y": 1093.7637926930056
+      },
+      {
+        "x": 543.5248088157914,
+        "y": 1093.7637926930054
+      },
+      {
+        "x": 359.9999999999999,
+        "y": 1159.384195230929
+      }
+    ]
+  },
+  {
+    "guid": {
+      "a": "bd4ea20f-a61e-7914-efef-6590109fc5b7",
+      "b": ""
+    },
+    "objGuid": "Guid(5641392534980761295, 9166396582374992287)",
+    "extraType": "Entity",
+    "name": "面部拉伸摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_face_shape",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "b903f4af-7583-9b7b-ae4e-4c2d4dd9ca66",
+      "b": ""
+    },
+    "objGuid": "Guid(5004956769926539122, 8729073136572413836)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "e505656d-4253-b855-d62f-a62d680b3557",
+      "b": ""
+    },
+    "objGuid": "Guid(5608024371129758604, 4376853770178534567)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  },
+  {
+    "guid": {
+      "a": "7e78e4de-014d-01fc-9148-39068bdc83f7",
+      "b": ""
+    },
+    "objGuid": "Guid(4911012043299222237, 13877030271330105778)",
+    "extraType": "Entity",
+    "name": "拉伸形变 (1)",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_face_shape",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "b49b8867-4a23-3c6c-83ae-8c1d1e843c0a",
+      "b": ""
+    },
+    "objGuid": "Guid(5629701388946724740, 4698662662203539123)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "aa6f6cf6-6678-a0f3-3b7c-2fe127292584",
+      "b": ""
+    },
+    "objGuid": "Guid(5234522374941963792, 7571162372006989720)",
+    "extraType": "MeshRenderer",
+    "name": "网格渲染",
+    "version": "0.2.0",
+    "rttiType": "MeshRenderer",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": false
+    },
+    "visualization": false,
+    "shadowMode": 0
+  },
+  {
+    "guid": {
+      "a": "1c7e6443-cb67-4d7f-0406-2c450c576000",
+      "b": ""
+    },
+    "objGuid": "Guid(5004091865150160913, 17591435632563814532)",
+    "extraType": "FaceStretchComponent",
+    "name": "拉伸形变",
+    "version": "0.1.0",
+    "rttiType": "FaceStretchComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "Intensity": 50,
+    "externalIntensity": 1,
+    "symmetry": true,
+    "allPointsLocked": false,
+    "lockedPointIndexes": [
+      3,
+      4,
+      9,
+      22,
+      25,
+      26,
+      55,
+      56,
+      71,
+      72
+    ],
+    "stretchPoints": [
+      {
+        "x": 360.00000000000006,
+        "y": 355.3113422585243
+      },
+      {
+        "x": 246.42058409771482,
+        "y": 365.16509555545485
+      },
+      {
+        "x": 473.5794159022852,
+        "y": 365.16509555545485
+      },
+      {
+        "x": 267.9999999969982,
+        "y": 409.0000000000794
+      },
+      {
+        "x": 452.00000000300196,
+        "y": 409.0000000000794
+      },
+      {
+        "x": 139.11233766194619,
+        "y": 468.55951096198845
+      },
+      {
+        "x": 580.8876623380537,
+        "y": 468.5595109619884
+      },
+      {
+        "x": 221.82443196900851,
+        "y": 453.85256410014557
+      },
+      {
+        "x": 498.1755680309915,
+        "y": 453.85256410014557
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 520.0000000100573
+      },
+      {
+        "x": 184.20663425594276,
+        "y": 556.57470728489
+      },
+      {
+        "x": 535.7933657440569,
+        "y": 556.5747072848901
+      },
+      {
+        "x": 145.8434926541324,
+        "y": 580.2804324645435
+      },
+      {
+        "x": 574.1565073458673,
+        "y": 580.2804324645435
+      },
+      {
+        "x": 184.74846836082284,
+        "y": 584.8823899425996
+      },
+      {
+        "x": 535.251531639177,
+        "y": 584.8823899425996
+      },
+      {
+        "x": 311.7865490100354,
+        "y": 596.5496754497525
+      },
+      {
+        "x": 408.21345098996477,
+        "y": 596.5496754497524
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 617.3723328502764
+      },
+      {
+        "x": 327.8218767661971,
+        "y": 653.1818151213001
+      },
+      {
+        "x": 392.1781232338029,
+        "y": 653.1818151213001
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 654.1579747887992
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 688.0000000437874
+      },
+      {
+        "x": 115.06587863054462,
+        "y": 620.0292540798941
+      },
+      {
+        "x": 604.9341213694552,
+        "y": 620.029254079894
+      },
+      {
+        "x": 184.99999999875942,
+        "y": 644.0000000181691
+      },
+      {
+        "x": 535.0000000012403,
+        "y": 644.0000000181691
+      },
+      {
+        "x": 204.45185941294397,
+        "y": 633.2695639427097
+      },
+      {
+        "x": 515.5481405870556,
+        "y": 633.2695639427099
+      },
+      {
+        "x": 225.61382710773782,
+        "y": 627.2228284548347
+      },
+      {
+        "x": 494.3861728922621,
+        "y": 627.2228284548347
+      },
+      {
+        "x": 248.5465846362671,
+        "y": 628.3084133026371
+      },
+      {
+        "x": 471.4534153637328,
+        "y": 628.308413302637
+      },
+      {
+        "x": 268.44688416835703,
+        "y": 638.0915028100201
+      },
+      {
+        "x": 451.55311583164297,
+        "y": 638.0915028100202
+      },
+      {
+        "x": 281.3566864836117,
+        "y": 647.4399269274329
+      },
+      {
+        "x": 438.64331351638816,
+        "y": 647.4399269274329
+      },
+      {
+        "x": 292.2838463913837,
+        "y": 662.6779999795948
+      },
+      {
+        "x": 427.7161536086162,
+        "y": 662.6779999795948
+      },
+      {
+        "x": 272.7465660035263,
+        "y": 671.0803919765176
+      },
+      {
+        "x": 447.2534339964737,
+        "y": 671.0803919765178
+      },
+      {
+        "x": 247.99789873188854,
+        "y": 671.4777155619634
+      },
+      {
+        "x": 472.00210126811146,
+        "y": 671.4777155619635
+      },
+      {
+        "x": 230.8940097498191,
+        "y": 667.5466748346015
+      },
+      {
+        "x": 489.10599025018075,
+        "y": 667.5466748346015
+      },
+      {
+        "x": 213.6201493511868,
+        "y": 661.4498483564181
+      },
+      {
+        "x": 506.37985064881303,
+        "y": 661.4498483564181
+      },
+      {
+        "x": 197.26748684130823,
+        "y": 654.5600616633222
+      },
+      {
+        "x": 522.7325131586917,
+        "y": 654.5600616633222
+      },
+      {
+        "x": 334.1297714309833,
+        "y": 715.2261952413953
+      },
+      {
+        "x": 385.8702285690166,
+        "y": 715.2261952413953
+      },
+      {
+        "x": 113.84818095866878,
+        "y": 723.4286619691513
+      },
+      {
+        "x": 606.1518190413312,
+        "y": 723.4286619691513
+      },
+      {
+        "x": 310.9021051432459,
+        "y": 769.2516889363994
+      },
+      {
+        "x": 409.0978948567543,
+        "y": 769.2516889363995
+      },
+      {
+        "x": 207.0000000516104,
+        "y": 784.0000001008527
+      },
+      {
+        "x": 512.99999994839,
+        "y": 784.0000001008528
+      },
+      {
+        "x": 299.88389155119097,
+        "y": 810.051262254696
+      },
+      {
+        "x": 420.11610844880903,
+        "y": 810.0512622546961
+      },
+      {
+        "x": 360,
+        "y": 799.3349315786752
+      },
+      {
+        "x": 334.6046063818177,
+        "y": 821.8650716851473
+      },
+      {
+        "x": 385.39539361818225,
+        "y": 821.8650716851474
+      },
+      {
+        "x": 360.00000000000006,
+        "y": 850.8822255416916
+      },
+      {
+        "x": 325.23773483322145,
+        "y": 844.2419020879996
+      },
+      {
+        "x": 394.76226516677866,
+        "y": 844.2419020879996
+      },
+      {
+        "x": 347.4006236862903,
+        "y": 853.1595750817615
+      },
+      {
+        "x": 372.5993763137097,
+        "y": 853.1595750817618
+      },
+      {
+        "x": 137.4105704258761,
+        "y": 830.1972813957332
+      },
+      {
+        "x": 582.5894295741241,
+        "y": 830.1972813957328
+      },
+      {
+        "x": 204.4188105772907,
+        "y": 950.349499428257
+      },
+      {
+        "x": 515.5811894227094,
+        "y": 950.3494994282569
+      },
+      {
+        "x": 329.18524638504044,
+        "y": 941.3333777910238
+      },
+      {
+        "x": 390.81475361495956,
+        "y": 941.333377791024
+      },
+      {
+        "x": 350.7736767621766,
+        "y": 917.783148374335
+      },
+      {
+        "x": 369.2263232378234,
+        "y": 917.7831483743352
+      },
+      {
+        "x": 355.9171504134151,
+        "y": 896.9318632079676
+      },
+      {
+        "x": 364.08284958658504,
+        "y": 896.9318632079676
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 903.4152287961978
+      },
+      {
+        "x": 358.82679096540016,
+        "y": 928.2074991414295
+      },
+      {
+        "x": 361.17320903459995,
+        "y": 928.2074991414296
+      },
+      {
+        "x": 360,
+        "y": 923.4837318816521
+      },
+      {
+        "x": 360,
+        "y": 941.580398677556
+      },
+      {
+        "x": 359.1932004001208,
+        "y": 942.8650298850712
+      },
+      {
+        "x": 360.8067995998792,
+        "y": 942.8650298850712
+      },
+      {
+        "x": 345.602684569261,
+        "y": 942.4759015979039
+      },
+      {
+        "x": 374.39731543073907,
+        "y": 942.4759015979039
+      },
+      {
+        "x": 353.2392410234421,
+        "y": 971.5523710095298
+      },
+      {
+        "x": 366.76075897655795,
+        "y": 971.5523710095301
+      },
+      {
+        "x": 359.99999999999994,
+        "y": 976.0598361085441
+      },
+      {
+        "x": 287.19243364111105,
+        "y": 975.448457013481
+      },
+      {
+        "x": 432.8075663588889,
+        "y": 975.4484570134808
+      },
+      {
+        "x": 261.9580868291783,
+        "y": 1005.7943798822967
+      },
+      {
+        "x": 458.0419131708217,
+        "y": 1005.7943798822967
+      },
+      {
+        "x": 301.8191953697823,
+        "y": 1040.93290444051
+      },
+      {
+        "x": 418.18080463021784,
+        "y": 1040.9329044405097
+      },
+      {
+        "x": 360,
+        "y": 1073.427633293145
+      }
+    ]
+  }
+]

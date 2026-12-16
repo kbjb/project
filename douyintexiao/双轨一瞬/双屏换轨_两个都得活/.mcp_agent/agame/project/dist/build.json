@@ -1,0 +1,9 @@
+{
+  "taskId": "978b4aed-1498-4a0d-9fbb-f5b2f778b96c",
+  "compiled": true,
+  "packagePath": "C:\\Users\\dream\\Downloads\\双屏换轨_两个都得活\\.mcp_agent\\agame\\project\\dist\\agame.gamebundle",
+  "digest": "2cb0fd1a9cbd19bcbdb39d5ae3e26d1fa7ee4f7eea1981df61d4a79d134f751c",
+  "compilerVersion": "5.9.3",
+  "acceptance": "not_run",
+  "next": "用本次 taskId 和 digest 导入或更新。预览重载后，按需用 interact_by_dsl 截图或验证交互。"
+}

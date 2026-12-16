@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "16056570-f7f6-3524-1f53-b7221d9ebdbd",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "frost_mist",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人雪绒版\\外部素材\\frost_mist.png",
+    "references": []
+  }
+]

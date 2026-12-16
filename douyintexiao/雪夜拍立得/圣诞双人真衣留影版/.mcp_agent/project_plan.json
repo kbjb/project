@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "project_id": "d6902015-7b20-4b19-8a39-1ddfe8faa2e0",
+  "current_plan_id": null,
+  "plans": {},
+  "project_facts": {
+    "bindings": [],
+    "observations": [],
+    "evidence": [
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, … (executed=19, failed=0, skipped=0).",
+        "result": {
+          "executed": 19,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\DuoSelectV1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1200
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.3972,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 950
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.5639,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 950
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.2306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.7306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "omitted_count": 7
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\9823e050ffd511c33b85db292083e86d9387d8d07806d0e0afa1283d0c34e116.json",
+          "workspace_path": "facts/9823e050ffd511c33b85db292083e86d9387d8d07806d0e0afa1283d0c34e116.json",
+          "sha256": "9823e050ffd511c33b85db292083e86d9387d8d07806d0e0afa1283d0c34e116",
+          "size_bytes": 2342,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\DuoSelectV1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "89149b746a1fd61dac3174c7a17104e2666f1ff1b9de01bc20f90f73c06ddc4e.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\DuoSelectV1.keyframes-1.jpg",
+            "session_id": "3-d7d52cd0-f98e-4ebb-be2a-e20270b53271"
+          },
+          {
+            "source": "log",
+            "log_image_id": "c06b6a238ff76a174789a259a3e222ac2ba586682ceaf8d0dc3fdff823fe788b.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\DuoSelectV1.keyframes-2.jpg",
+            "session_id": "3-d7d52cd0-f98e-4ebb-be2a-e20270b53271"
+          }
+        ],
+        "id": "evidence.a07c2154-a463-439c-b446-514e027636b7",
+        "source": "tool",
+        "at": "2026-12-14T14:13:02.304Z",
+        "log_event_id": "gateway-e6a68e26-d446-4716-bd7c-0e4980025039",
+        "session_id": "3-d7d52cd0-f98e-4ebb-be2a-e20270b53271"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 8200
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.mp4",
+                "size_bytes": 12528322,
+                "duration_seconds": 8.3,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\50867da4d8de4146dd3fc117aea4144eca2e1c275336c1e796348f13098100d3.json",
+          "workspace_path": "facts/50867da4d8de4146dd3fc117aea4144eca2e1c275336c1e796348f13098100d3.json",
+          "sha256": "50867da4d8de4146dd3fc117aea4144eca2e1c275336c1e796348f13098100d3",
+          "size_bytes": 1173,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "3b2136ad28ced913441902ad29e2b111b81596a816d5253654a7e22b449e8f48.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV1.keyframes-1.jpg",
+            "session_id": "3-d7d52cd0-f98e-4ebb-be2a-e20270b53271"
+          }
+        ],
+        "id": "evidence.5866ea33-54c0-41d7-8c57-4582755a4b22",
+        "source": "tool",
+        "at": "2026-12-14T14:13:12.644Z",
+        "log_event_id": "gateway-ff56c28e-9f2e-4f4f-b6f7-dde418614a82",
+        "session_id": "3-d7d52cd0-f98e-4ebb-be2a-e20270b53271"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 8500
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.mp4",
+                "size_bytes": 13468598,
+                "duration_seconds": 8.533984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\eca905a6e95efc72ff0fda665a783a2ec3cecba6888747f34e01398badcb1b6f.json",
+          "workspace_path": "facts/eca905a6e95efc72ff0fda665a783a2ec3cecba6888747f34e01398badcb1b6f.json",
+          "sha256": "eca905a6e95efc72ff0fda665a783a2ec3cecba6888747f34e01398badcb1b6f",
+          "size_bytes": 1178,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "609b6fd9e3a77a92e913adaf6d155d7f949a21343a10e68248fa78c81c7e33cc.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryGirlV2.keyframes-1.jpg",
+            "session_id": "5-a7fffc88-301b-438b-b3f5-c7a43717c693"
+          }
+        ],
+        "id": "evidence.d835604e-13e0-4290-917b-e1327d965283",
+        "source": "tool",
+        "at": "2026-12-14T14:14:25.400Z",
+        "log_event_id": "gateway-22f4da06-a1cd-4842-95f8-484d1a27f906",
+        "session_id": "5-a7fffc88-301b-438b-b3f5-c7a43717c693"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 8000
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.mp4",
+                "size_bytes": 12206383,
+                "duration_seconds": 8,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\282e45c80e04bc23a64e54b4bff5ec597e35997ac3d7ce87e35b8cd665b3ad04.json",
+          "workspace_path": "facts/282e45c80e04bc23a64e54b4bff5ec597e35997ac3d7ce87e35b8cd665b3ad04.json",
+          "sha256": "282e45c80e04bc23a64e54b4bff5ec597e35997ac3d7ce87e35b8cd665b3ad04",
+          "size_bytes": 1167,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "0c55a4091658ba12ee891af97b9ce318062ca3f6e2543319baa84f22608eff9c.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryBoyV2.keyframes-1.jpg",
+            "session_id": "5-a7fffc88-301b-438b-b3f5-c7a43717c693"
+          }
+        ],
+        "id": "evidence.8a026fdb-c4ce-4e79-828d-f3f4f8e48838",
+        "source": "tool",
+        "at": "2026-12-14T14:14:36.666Z",
+        "log_event_id": "gateway-b7d7a407-f1ba-4dc4-a11b-43da43f8f997",
+        "session_id": "5-a7fffc88-301b-438b-b3f5-c7a43717c693"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 5800
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.mp4",
+                "size_bytes": 8660877,
+                "duration_seconds": 5.766992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\4f037ee9f8632e2fef044ae6158f3dea41a45e4388efa38ba901741db880b671.json",
+          "workspace_path": "facts/4f037ee9f8632e2fef044ae6158f3dea41a45e4388efa38ba901741db880b671.json",
+          "sha256": "4f037ee9f8632e2fef044ae6158f3dea41a45e4388efa38ba901741db880b671",
+          "size_bytes": 1165,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "c8fafb668a5da5ee510c9f9ced525e79ce6627d1a3dc2aeda0af54ce266f4bc6.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyV3.keyframes-1.jpg",
+            "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+          }
+        ],
+        "id": "evidence.70d07a92-a42f-4456-a339-357b391a37d4",
+        "source": "tool",
+        "at": "2026-12-14T14:15:31.710Z",
+        "log_event_id": "gateway-15484b53-3a63-41ee-b877-46810a43ccf7",
+        "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7650
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.mp4",
+                "size_bytes": 12092137,
+                "duration_seconds": 7.733984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\ee82e10f2cb09abf594724bb981f16c99211158d6d6055230b7bbafedf3606a9.json",
+          "workspace_path": "facts/ee82e10f2cb09abf594724bb981f16c99211158d6d6055230b7bbafedf3606a9.json",
+          "sha256": "ee82e10f2cb09abf594724bb981f16c99211158d6d6055230b7bbafedf3606a9",
+          "size_bytes": 1174,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "c63d21053d090a60095f70c7543a8e469e73efe90b5ffb0034d0f35d641fea08.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryFinal.keyframes-1.jpg",
+            "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+          }
+        ],
+        "id": "evidence.f1b97757-c366-4378-b9ec-c3c5db260a84",
+        "source": "tool",
+        "at": "2026-12-14T14:15:42.578Z",
+        "log_event_id": "gateway-37bcada5-2351-4b5c-ba9e-b5225094224b",
+        "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, … (executed=19, failed=0, skipped=0).",
+        "result": {
+          "executed": 19,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeFinal.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 850
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.3972,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 680
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.5639,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 680
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.2306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 630
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.7306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "omitted_count": 7
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\83b81f69cdd1a882cbd35a4535134de38e15634eb7ca3c5045132b01ac110690.json",
+          "workspace_path": "facts/83b81f69cdd1a882cbd35a4535134de38e15634eb7ca3c5045132b01ac110690.json",
+          "sha256": "83b81f69cdd1a882cbd35a4535134de38e15634eb7ca3c5045132b01ac110690",
+          "size_bytes": 2350,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeFinal.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "6560db13c21934bb638200ad5547567c3ad5d9ccc298656390eaf40d2b3bcfc1.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeFinal.keyframes-1.jpg",
+            "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+          },
+          {
+            "source": "log",
+            "log_image_id": "ef036cf5f048d5fb590578d3a32b709805c954690369d70086a39411ab374153.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeFinal.keyframes-2.jpg",
+            "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+          }
+        ],
+        "id": "evidence.bf5108d8-8335-4b8b-8285-88b6694db2c5",
+        "source": "tool",
+        "at": "2026-12-14T14:15:54.135Z",
+        "log_event_id": "gateway-0473e9df-561b-478b-bf15-b2c9db6597bf",
+        "session_id": "7-d984d718-c054-4d5e-b0bd-c892c356d23c"
+      },
+      {
+        "kind": "script",
+        "status": "passed",
+        "summary": "The latest run_otsc_check call completed without compilation errors.",
+        "result": {
+          "project_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版",
+          "tsconfig_path": "tsconfig.json",
+          "tsconfig_abs": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\tsconfig.json",
+          "command": "E:\\tool\\douyin ar\\Douyin AR\\otsc.exe",
+          "args": [
+            "-b",
+            "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\MCP\\temp\\otsc\\check-aeq6hl\\tsconfig.noemit.json",
+            "--incremental",
+            "false",
+            "--pretty",
+            "false"
+          ],
+          "exit_code": 0,
+          "duration_ms": 419,
+          "stdout": "",
+          "stderr": "",
+          "timed_out": false,
+          "truncated": false,
+          "success": true
+        },
+        "coverage": "script",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\06dd96c2d7ed86f76c1784ba35126f71f75c732c997d4fafa301d043a33f98cd.json",
+          "workspace_path": "facts/06dd96c2d7ed86f76c1784ba35126f71f75c732c997d4fafa301d043a33f98cd.json",
+          "sha256": "06dd96c2d7ed86f76c1784ba35126f71f75c732c997d4fafa301d043a33f98cd",
+          "size_bytes": 573,
+          "format": "json"
+        },
+        "id": "evidence.f58ee969-0d54-4a41-936a-666f62bcf330",
+        "source": "tool",
+        "at": "2026-12-14T14:16:22.695Z",
+        "log_event_id": "gateway-934f0464-a9db-4b00-b96b-f852bff586ab",
+        "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c",
+        "media_refs": []
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 4200
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.mp4",
+                "size_bytes": 6679070,
+                "duration_seconds": 4.2,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\e5a01a4f247797e41a0b6a52e81ebeee75b8fa1aaa8941b5077c627d388b8bd9.json",
+          "workspace_path": "facts/e5a01a4f247797e41a0b6a52e81ebeee75b8fa1aaa8941b5077c627d388b8bd9.json",
+          "sha256": "e5a01a4f247797e41a0b6a52e81ebeee75b8fa1aaa8941b5077c627d388b8bd9",
+          "size_bytes": 1184,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "468beb6f97562a0f8229c9b28d12ff917f880db2f87b8a4db4058f31f18d0095.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\FullBodyDelivery.keyframes-1.jpg",
+            "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+          }
+        ],
+        "id": "evidence.e751d246-36ba-42b8-b79e-d0c2768ce5b1",
+        "source": "tool",
+        "at": "2026-12-14T14:16:29.828Z",
+        "log_event_id": "gateway-a432e692-d67f-40cb-b0f0-88f9082e0a89",
+        "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7450
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.mp4",
+                "size_bytes": 11725209,
+                "duration_seconds": 7.533984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\80d7d27dcb59c418d3f53c7169e80c0757fb5967092e6578371c46b010dcae80.json",
+          "workspace_path": "facts/80d7d27dcb59c418d3f53c7169e80c0757fb5967092e6578371c46b010dcae80.json",
+          "sha256": "80d7d27dcb59c418d3f53c7169e80c0757fb5967092e6578371c46b010dcae80",
+          "size_bytes": 1186,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "d2c567e2d620dc7f995da410ce2b2eb8820728d89eba8e8337a7db46dd6bbd9c.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\VictoryDelivery.keyframes-1.jpg",
+            "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+          }
+        ],
+        "id": "evidence.499a509a-7a85-4177-beb3-e35ae74565a1",
+        "source": "tool",
+        "at": "2026-12-14T14:16:40.432Z",
+        "log_event_id": "gateway-aeae7e6f-eb8d-4a79-ace2-08a1bd2a7400",
+        "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, … (executed=19, failed=0, skipped=0).",
+        "result": {
+          "executed": 19,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeDelivery.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 650
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.3972,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 660
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.5639,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 660
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.2306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 590
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.7306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "omitted_count": 7
+            }
+          ]
+        },
+        "intention": "录制本地运行验收，不上传",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\.mcp_agent\\facts\\0f348584985a7091aea14cabac41fc0f020eab236a3deef2108b92479c4f64c4.json",
+          "workspace_path": "facts/0f348584985a7091aea14cabac41fc0f020eab236a3deef2108b92479c4f64c4.json",
+          "sha256": "0f348584985a7091aea14cabac41fc0f020eab236a3deef2108b92479c4f64c4",
+          "size_bytes": 2365,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeDelivery.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "6b1f5947aebd683d6c9c3a40771a34c50fdbc17e1f51faec33233e951399cb77.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeDelivery.keyframes-1.jpg",
+            "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+          },
+          {
+            "source": "log",
+            "log_image_id": "6beb19ed90a4fd3c13ec0c58e3e0bc54416ad3bc0350238a07ec2930f2ab7354.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\真衣留影验收\\WardrobeDelivery.keyframes-2.jpg",
+            "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+          }
+        ],
+        "id": "evidence.d6f42a3a-e5cc-4ad6-a9e0-14d891f7ba38",
+        "source": "tool",
+        "at": "2026-12-14T14:16:51.557Z",
+        "log_event_id": "gateway-8cefcd69-cf87-4452-b23a-8404ad21dcc1",
+        "session_id": "8-58542ed8-f972-44ed-ba8e-101caf1d217c"
+      }
+    ],
+    "knowledge": []
+  }
+}

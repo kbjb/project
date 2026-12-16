@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "715fe3ab-b4c6-a8ac-ef44-d2f5e245808c",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "pupil",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 1,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7215851591109394491",
+    "resourceFilePath": "C:\\Users\\PC\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7215851591109394491\\纹理\\pupil.png",
+    "references": []
+  }
+]

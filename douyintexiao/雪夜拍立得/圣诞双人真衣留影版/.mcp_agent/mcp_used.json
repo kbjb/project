@@ -1,0 +1,14 @@
+{
+  "used": false,
+  "committed_import_ids": [],
+  "tools": {
+    "validate_omtl": 3,
+    "get_script_logs": 7,
+    "set_preview_video": 9,
+    "interact_by_dsl": 10,
+    "list_preview_videos": 1,
+    "run_otsc_check": 1,
+    "save_project": 1,
+    "project_status": 1
+  }
+}

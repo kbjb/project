@@ -1,0 +1,140 @@
+{
+	"id": "32bbe200-badd-8e57-8e7e-3bea9a9d642c",
+	"name": "If",
+	"category": "Logic",
+	"function": "Branch",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [
+		{
+			"name": "Predicate",
+			"shaderName": "Predicate",
+			"type": "Bool",
+			"default": true,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The boolean value to test",
+			"nameKey": "vfxgraph_if_input_predicate",
+			"descriptionKey": "vfxgraph_if_input_predicate_description",
+			"displayType": "Boolean",
+			"displayTypeKey": "graph_type_boolean"
+		},
+		{
+			"name": "True",
+			"shaderName": "True",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The output value if Predicate is true",
+			"nameKey": "vfxgraph_if_input_true",
+			"descriptionKey": "vfxgraph_if_input_true_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "False",
+			"shaderName": "False",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The output value if Predicate is false",
+			"nameKey": "vfxgraph_if_input_false",
+			"descriptionKey": "vfxgraph_if_input_false_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"shaderName": "BranchOutput",
+			"type": "Float",
+			"description": "The ouput value based on the value of Predicate",
+			"nameKey": "vfxgraph_if_output_result",
+			"descriptionKey": "vfxgraph_if_output_result_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"Bool",
+				"Float",
+				"Float"
+			],
+			"out": [
+				"Float"
+			]
+		},
+		{
+			"in": [
+				"Bool",
+				"Vector2f",
+				"Vector2f"
+			],
+			"out": [
+				"Vector2f"
+			]
+		},
+		{
+			"in": [
+				"Bool",
+				"Vector3f",
+				"Vector3f"
+			],
+			"out": [
+				"Vector3f"
+			]
+		},
+		{
+			"in": [
+				"Bool",
+				"Vector4f",
+				"Vector4f"
+			],
+			"out": [
+				"Vector4f"
+			]
+		},
+		{
+			"in": [
+				"Bool",
+				"Int",
+				"Int"
+			],
+			"out": [
+				"Int"
+			]
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "%Predicate% ? %True% : %False%;",
+	"outputPortTypeUpdate": "HighestInput",
+	"externalVariables": [],
+	"description": "Returns different values based on different conditions",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_if_name",
+	"categoryKey": "vfxgraph_category_logic",
+	"descriptionKey": "vfxgraph_if_description"
+}

@@ -1,0 +1,86 @@
+{
+    "Shader": "SnowlightGrade",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        precision mediump float;
+        uniform sampler2D _MainTex;
+
+        vec4 ApplyPostFX(vec2 uv)
+        {
+            vec4 negative = texture(_MainTex, uv);
+            vec3 c = negative.rgb;
+            float luma = dot(c,vec3(0.2126,0.7152,0.0722));
+            float high = smoothstep(0.67,1.0,luma);
+            vec2 p = uv - vec2(0.5,0.54);
+            float edge = smoothstep(0.055,0.52,dot(p,p));
+            float chroma = smoothstep(0.01,0.20,c.r-c.b);
+            float skin = (1.0-edge)*chroma*0.80;
+            vec3 winter = (c - 0.44) * 1.075 + 0.437;
+            winter = mix(vec3(luma),winter,0.92);
+            winter *= mix(vec3(0.81,0.91,1.022),vec3(1.04,1.004,0.946),high);
+            winter += vec3(0.008,0.021,0.056)*(1.0-high);
+            vec3 tone = mix(winter,c*vec3(1.018,1.005,1.005),skin);
+            tone *= 1.0 - edge*0.205;
+            tone += vec3(0.018,0.008,0.001)*high;
+            return vec4(clamp(tone, 0.0, 1.0), negative.a);
+        }
+    #pragma end
+
+    void vertex()
+    {
+        gl_Position = vec4(attPosition.xy, 0.0, 1.0);
+        v_uv = attTexcoord0;
+    }
+
+    void fragment()
+    {
+        vec4 color = ApplyPostFX(v_uv);
+        o_fragColor = color;
+    }
+
+---END a1

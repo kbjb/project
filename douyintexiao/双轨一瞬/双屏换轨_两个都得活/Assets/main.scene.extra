@@ -1,0 +1,202 @@
+[
+  {
+    "guid": {
+      "a": "00000000-0000-0000-0000-000000000000",
+      "b": ""
+    },
+    "objGuid": "Guid(7875085725817850609, 329766013828765107)",
+    "extraType": "SceneEditor",
+    "rttiType": "Scene",
+    "signalRegistry": "{\n  \"signals\": []\n}"
+  },
+  {
+    "guid": {
+      "a": "9b6f7a91-bbb0-20a6-e592-eff12ebc2f39",
+      "b": ""
+    },
+    "objGuid": "Guid(4934680421397015561, 205197226143666354)",
+    "extraType": "Entity",
+    "name": "Game",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "18e3b993-5578-f305-0962-1a4c16eb7562",
+      "b": ""
+    },
+    "objGuid": "Guid(5709426548711487996, 12506422050893526441)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "db38660b-c50d-dba2-bd03-a0ac5e5b895f",
+      "b": ""
+    },
+    "objGuid": "Guid(4771270474119045252, 11813781266224056977)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 5,
+    "sortMethod": 2,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+  },
+  {
+    "guid": {
+      "a": "e5245025-f40e-cdb0-592c-53ebcec0d91a",
+      "b": ""
+    },
+    "objGuid": "Guid(5685782363638484870, 10095160651688618172)",
+    "extraType": "Entity",
+    "name": "双屏换轨",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": [],
+    "entityPanel": "2D"
+  },
+  {
+    "guid": {
+      "a": "72b0d547-fb6e-7df0-124c-f0c4e9cc5193",
+      "b": ""
+    },
+    "objGuid": "Guid(5431674457595531036, 16151897291650318474)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "f86ec131-2a6e-23d1-75e1-99d67c03d958",
+      "b": ""
+    },
+    "objGuid": "Guid(5134744996162089741, 9528910102964499898)",
+    "extraType": "GameComponent",
+    "name": "小游戏",
+    "version": "0.1.0",
+    "rttiType": "GameComponent",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "gameAsset": "41c4ad66-8acb-658d-7f8a-88d915bc3a6e",
+    "properties": {}
+  },
+  {
+    "guid": {
+      "a": "157defcd-27b1-2856-9ecc-87f3365246c9",
+      "b": ""
+    },
+    "objGuid": "Guid(4818484436514482573, 18267283526278558650)",
+    "extraType": "Entity",
+    "name": "摄像机",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_utility",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "ae648a32-0a81-7cb2-b4cf-2425f47ed67e",
+      "b": ""
+    },
+    "objGuid": "Guid(4706028711403793004, 14550769718410607794)",
+    "extraType": "Transform",
+    "name": "变换",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "18a2af7c-b4ed-66cf-1109-43f10d2d8c88",
+      "b": ""
+    },
+    "objGuid": "Guid(5549659106404557323, 10294167264399261084)",
+    "extraType": "Camera",
+    "name": "摄像机",
+    "version": "0.4.0",
+    "rttiType": "Camera",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "enableMask": false,
+    "maskTexture": "00000000-0000-0000-0000-000000000802",
+    "physicalFovy": false,
+    "fov": 60,
+    "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+    "isAnimatorBound": false
+  }
+]

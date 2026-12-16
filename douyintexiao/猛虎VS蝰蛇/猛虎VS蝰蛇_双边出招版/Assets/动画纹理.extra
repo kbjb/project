@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "bfff8c96-2c80-267e-0d34-e3d06ff12b64",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "动画纹理",
+    "version": "0.1.0",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

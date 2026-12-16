@@ -1,0 +1,24 @@
+抖音特效工程目录
+位置：E:\ziyanxiangmu\douyintexiao
+后续抖音 / 像塑特效工程、素材和交付物统一放在这里。
+请从下列路径打开 effect.dyehpj，不要从旧的「最近项目」入口继续编辑。
+
+雪夜拍立得\雪夜拍立得\effect.dyehpj
+双轨一瞬\双屏换轨_两个都得活\effect.dyehpj
+企鹅接鱼\企鹅接鱼_冰面开饭\effect.dyehpj
+猛虎VS蝰蛇\猛虎VS蝰蛇_双边出招版\effect.dyehpj
+猛虎VS蝰蛇\猛虎VS蝰蛇_分屏街机版\effect.dyehpj
+猛虎VS蝰蛇\猛虎VS蝰蛇_Dot草稿\effect.dyehpj
+
+配套素材、独立预览、录像和交付压缩包均在相应作品目录。
+雪夜拍立得\圣诞变装双人版\effect.dyehpj
+
+雪夜拍立得\圣诞双人雪绒版\effect.dyehpj
+
+雪夜拍立得\圣诞双人精修版\effect.dyehpj
+
+雪夜拍立得\圣诞双人终版\effect.dyehpj
+
+雪夜拍立得\圣诞双人短款版\effect.dyehpj
+
+雪夜拍立得\圣诞双人真衣留影版\effect.dyehpj

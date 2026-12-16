@@ -1,0 +1,19 @@
+{
+  "contextId": "dyeh-mcp-ea199e90-beb7-4712-b9d1-66eb72dc21bd",
+  "projectId": "d34ca144-cda7-f112-bb06-d7062aa77a97",
+  "projectPath": "C:\\Users\\dream\\Downloads\\双屏换轨_两个都得活",
+  "instanceId": "1",
+  "client": {
+    "agentId": "external",
+    "mcpSessionId": "dyeh-mcp-ea199e90-beb7-4712-b9d1-66eb72dc21bd"
+  },
+  "sessionId": "5-65e3776d-7e7c-4bf5-ad8a-2d8e339d23e6",
+  "startedAt": "2026-12-13T12:28:25.729Z",
+  "status": "running",
+  "fornaxTraces": [
+    {
+      "traceId": "240940026489aaac78289fbb5c19120b",
+      "logId": "2ac76a1766c67126af5dc42ca6125f6b"
+    }
+  ]
+}

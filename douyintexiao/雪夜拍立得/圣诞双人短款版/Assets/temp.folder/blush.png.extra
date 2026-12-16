@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "c0a7383f-a5c6-89b3-f95b-18349578d0e0",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "blush",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\dream\\Downloads\\SnowNoelArt2026\\blush.png",
+    "references": []
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "d90c9b78-1794-e32b-919b-944bd757d2aa",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "张元英",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

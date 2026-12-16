@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "1d2f7137-ee8a-470c-8ff1-be494e6f7b41",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "noel_astra_active",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 1,
+    "compressQuality": 0,
+    "compressMaxResolution": 1024,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\Assets\\noel_astra_active.png",
+    "references": []
+  }
+]

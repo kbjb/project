@@ -1,0 +1,68 @@
+{
+    "Shader": "NoelBokehMask",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        uniform sampler2D _MainTex;
+
+        uniform vec4 u_Face0;    // center.xy, soft ellipse radii.zw in normalized screen space
+        uniform vec4 u_Face1;    // invalid slot radii=(0,0), reset on loss
+        uniform vec4 u_Bokeh;    // seconds, amount, mask max opacity, y flip toggle
+        float outOfFace(highp vec2 p, highp vec4 ell)
+        {
+            if (min(ell.z,ell.w)<0.0001) return 1.0;
+            highp vec2 q=(p-ell.xy)/ell.zw;
+            return smoothstep(0.65,1.26,dot(q,q));
+        }
+        vec4 ApplyPostFX(highp vec2 uv)
+        {
+            vec4 src=texture(_MainTex,uv);
+            highp vec2 pos=vec2(uv.x,mix(uv.y,1.0-uv.y,step(0.5,u_Bokeh.w)));
+            float avoid=min(outOfFace(pos,u_Face0),outOfFace(pos,u_Face1));
+            float cover=avoid*(0.93+0.07*sin(u_Bokeh.x*1.45));
+            return vec4(src.rgb,src.a*cover*clamp(u_Bokeh.y*u_Bokeh.z,0.0,1.0));
+        }
+
+    #pragma end
+    void vertex() { gl_Position = vec4(attPosition.xy, 0.0, 1.0); v_uv = attTexcoord0; }
+    void fragment() { o_fragColor = ApplyPostFX(v_uv); }
+---END a1

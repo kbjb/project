@@ -1,0 +1,384 @@
+{
+  "executed": 44,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "reset_preview",
+      "status": "success",
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 550
+      }
+    },
+    {
+      "command_type": "start_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 900
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 2038
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1188
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 853
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1228
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 688
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1163
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 583
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 638
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1148
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 593
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 638
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1178
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 578
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 578
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1068
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 548
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 528
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 528
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1570
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "stop_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": false
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "evidence.6a507326-da3c-420f-ab1f-0617bc0e7e4a"
+    ]
+  }
+}

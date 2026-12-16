@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "15487773-e3ba-12a5-eb91-162396cd341b",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "古早韩妆",
+    "version": "0.1.0",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

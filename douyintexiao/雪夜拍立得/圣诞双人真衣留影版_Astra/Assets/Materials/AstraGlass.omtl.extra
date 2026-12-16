@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "28d8398e-e047-4cc0-b0ab-1a0e881bfa40",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "AstraGlass",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

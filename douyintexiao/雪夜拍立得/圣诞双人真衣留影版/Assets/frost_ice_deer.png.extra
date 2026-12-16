@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "c53a5c66-08ea-7bd9-9e8b-3b6f200fe8c2",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "frost_ice_deer",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\终版素材暂存\\frost_ice_deer.png",
+    "references": []
+  }
+]

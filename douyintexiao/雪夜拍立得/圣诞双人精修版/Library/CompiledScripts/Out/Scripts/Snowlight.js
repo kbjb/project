@@ -1,0 +1,1401 @@
+const {BasicScriptNode} = require('../BasicScriptNode');
+const {
+  customNode,
+  component,
+  input,
+  output,
+  serializeSceneObjectFlag,
+  serializeProperty,
+  label, readOnly, slider, spinBox, dropDown,
+  textArea, header, showIf, tooltip, separator,
+  space, groupBegin, groupEnd, disablePin,
+} = require('../OrionDecorators');
+
+"use strict";
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Snowlight = void 0;
+// Snowlight 2026 · Atelier / precise snow-safe costume portrait.  All face/hand input and frame copies live in the renderer.
+// No canvas, network, file writes or retained photo history.
+function bound(v, lo = 0, hi = 1) { return Math.max(lo, Math.min(hi, v)); }
+function p2(x, y) { return new APJS.Vector2f(x, y); }
+function rand(lo, hi) { return lo + Math.random() * (hi - lo); }
+const deg = 180 / Math.PI;
+function v4(a, b, c, d) { return new APJS.Vector4f(a, b, c, d); }
+function tx(x) { return 720 * x - 360; }
+function ty(y) { return 1280 * y - 640; }
+class LayerSprite {
+    constructor(o, order) {
+        this.obj = o;
+        this.st = o.getComponent('ScreenTransform');
+        this.im = o.getComponent('Image');
+        this.im.autoSortingOrder = false;
+        this.im.sortingOrder = order;
+    }
+    place(x, y, w, h, r, a) {
+        this.st.anchoredPosition = p2(x, y);
+        this.st.sizeDelta = p2(w, h);
+        this.st.rotation = r;
+        this.im.opacity = bound(a);
+    }
+}
+// Screen coordinates are artwork pixels centred on the frame, +Y up.
+// Fit to actual outer eye/brow, nose and lip samples in a rotating eye-line
+// basis rather than a fixed rectangle or a guessed central face position.
+class Sightline {
+    constructor() {
+        this.x = 0;
+        this.y = 0;
+        this.rx = 0;
+        this.ry = 0;
+        this.cs = 1;
+        this.sn = 0;
+        this.smaller = 1;
+        this.indices = [33, 35, 37, 38, 40, 42, 43, 46, 49, 52, 53, 55, 57, 58, 60, 61, 62, 72, 73, 75, 76, 84, 87, 90, 93];
+    }
+    fit(p, width) {
+        const lx = (tx(p[104]) + tx(p[110])) * .5, ly = (ty(p[105]) + ty(p[111])) * .5;
+        const ex = (tx(p[116]) + tx(p[122])) * .5, ey = (ty(p[117]) + ty(p[123])) * .5;
+        const d = length2(ex - lx, ey - ly);
+        this.cs = d > 2 ? (ex - lx) / d : 1;
+        this.sn = d > 2 ? (ey - ly) / d : 0;
+        const mx = .25 * (tx(p[168]) + tx(p[174]) + tx(p[180]) + tx(p[186]));
+        const my = .25 * (ty(p[169]) + ty(p[175]) + ty(p[181]) + ty(p[187]));
+        const u = (ex + lx) * .5, v = (ey + ly) * .5;
+        this.x = .58 * u + .34 * mx + .08 * tx(p[92]);
+        this.y = .58 * v + .34 * my + .08 * ty(p[93]);
+        this.rx = Math.max(.405 * width, .826 * d);
+        this.ry = Math.max(.345 * width, .812 * length2(u - mx, v - my));
+        // An individual point may be farther from the centre when a jaw opens
+        // or a face rotates. Grow the axes to contain every measured point.
+        let maxSq = 1;
+        for (let i = 0; i < this.indices.length; i++) {
+            const index = this.indices[i] * 2;
+            const dx = tx(p[index]) - this.x, dy = ty(p[index + 1]) - this.y;
+            const a = (this.cs * dx + this.sn * dy) / this.rx, b = (this.cs * dy - this.sn * dx) / this.ry;
+            maxSq = Math.max(maxSq, a * a + b * b);
+        }
+        const grow = Math.sqrt(maxSq) * 1.012;
+        this.rx *= grow;
+        this.ry *= grow;
+        this.smaller = Math.max(1, Math.min(this.rx, this.ry));
+    }
+    distance(x, y) {
+        const dx = x - this.x, dy = y - this.y;
+        return length2((this.cs * dx + this.sn * dy) / this.rx, (this.cs * dy - this.sn * dx) / this.ry);
+    }
+    visibility(x, y, radius, clear) {
+        // An inscribed circle would leave square sprite corners over the eye.
+        // Half diagonal / minor axis is conservative under rotation and skew.
+        const margin = (radius + 2 + 4 * clear) / this.smaller;
+        const q = this.distance(x, y) - margin - 1.0 - .105 * clear;
+        return ease(q / .273);
+    }
+}
+function safeAlpha(a, b, x, y, radius, clear) {
+    let alpha = 1;
+    if (a.active)
+        alpha = a.sight.visibility(x, y, radius, clear);
+    if (b.active && alpha > 0)
+        alpha = Math.min(alpha, b.sight.visibility(x, y, radius, clear));
+    return alpha;
+}
+class Flurry {
+    constructor(source, near, extra) {
+        this.visible = true;
+        this.near = near;
+        this.extra = extra;
+        const o = source.clone();
+        o.enabled = true;
+        this.sprite = new LayerSprite(o, near ? 67 : 61);
+        this.x = rand(-400, 400);
+        this.y = rand(-700, 700);
+        this.size = near ? rand(24, 73) : rand(3.5, 11.5);
+        this.speed = near ? rand(37, 78) : rand(119, 228);
+        this.phase = rand(0, 6.283);
+        this.freq = rand(0.4, 1.32);
+        this.opacity = near ? rand(.29, .69) : rand(.48, .96);
+        this.sprite.st.sizeDelta = p2(this.size, this.size);
+    }
+    step(dt, t, surge, p, q, clear) {
+        this.y -= dt * this.speed * (1 + surge);
+        if (this.y < -710) {
+            this.y += 1420;
+            this.x = rand(-400, 400);
+        }
+        const active = !this.extra || surge > .004;
+        if (active !== this.visible) {
+            this.sprite.obj.enabled = active;
+            this.visible = active;
+        }
+        if (!active)
+            return;
+        const x = this.x + Math.sin(this.phase + t * this.freq) * (this.near ? 39 : 24);
+        this.sprite.st.anchoredPosition = p2(x, this.y);
+        let a = this.opacity * (this.extra ? surge : 1) * (.87 + .13 * Math.sin(this.phase + 3.1 * t));
+        this.sprite.im.opacity = a * safeAlpha(p, q, x, this.y, this.size * .708, clear);
+    }
+}
+class GoldDust {
+    constructor(source) {
+        this.dx = 0;
+        this.dy = 0;
+        this.size = 0;
+        this.delay = 0;
+        this.x0 = 0;
+        this.y0 = 0;
+        this.pending = false;
+        this.ordinal = 0;
+        this.total = 1;
+        const o = source.clone();
+        o.enabled = false;
+        this.sprite = new LayerSprite(o, 73);
+    }
+    seed(i, n) {
+        this.pending = true;
+        this.ordinal = i;
+        this.total = n;
+        this.size = rand(11, 33);
+        this.delay = rand(0, .087);
+    }
+    spawn(a, b) {
+        this.pending = false;
+        // Delay seeding until both fresh tracks are available, even when pitch
+        // triggered while iterating through the first person.
+        const pair = a.active && b.active;
+        const which = pair ? (this.ordinal % 2 === 0 ? a : b) : (a.active ? a : b);
+        const f = which.sight;
+        const ring = pair ? Math.floor(this.ordinal * .5) : this.ordinal;
+        const angle0 = 6.283 * (ring + rand(.04, .82)) / (pair ? .5 * this.total : this.total);
+        const speed = rand(110, 228);
+        for (let j = 0; j < 18; j++) {
+            const angle = angle0 + j * 2.39996;
+            const cs = Math.cos(angle), sn = Math.sin(angle);
+            this.x0 = which.active ? f.x + cs * (f.rx * 1.39 + this.size * .78) : 0;
+            this.y0 = which.active ? f.y + sn * (f.ry * 1.46 + this.size * .78) : 0;
+            this.dx = speed * cs;
+            this.dy = speed * sn + 23;
+            if (Math.abs(this.x0) < 380 && Math.abs(this.y0) < 660 &&
+                safeAlpha(a, b, this.x0, this.y0, this.size * .78, 1) > .68 &&
+                safeAlpha(a, b, this.x0 + this.dx * .33, this.y0 + this.dy * .33, this.size * .78, 1) > .83)
+                return;
+        }
+        // If there is no open perimeter in a very tight close-up, skip this
+        // one star rather than seeding it over a face.
+        this.size = 0;
+    }
+    step(a, b, t, clear) {
+        if (this.pending)
+            this.spawn(a, b);
+        const u = (t - this.delay) / .84;
+        if (this.size === 0 || u < 0 || u >= 1) {
+            if (this.sprite.obj.enabled)
+                this.sprite.obj.enabled = false;
+            return;
+        }
+        if (!this.sprite.obj.enabled)
+            this.sprite.obj.enabled = true;
+        const d = 1 - Math.pow(1 - u, 2.15), w = this.size * (.64 + .5 * Math.sin(u * 3.14159));
+        const x = this.x0 + this.dx * d, y = this.y0 + this.dy * d - 51 * u * u;
+        const avoid = safeAlpha(a, b, x, y, w * .708, clear);
+        this.sprite.place(x, y, w, w, u * 91, Math.min(1, u * 20) * (1 - u * u) * avoid);
+    }
+}
+// Costume codes only. A face ID lives for a short on-screen track, not an identity.
+const AUTO = 0, DEER = 1, SANTA = 2;
+const IDLE = 0, BURST = 1, FREEZE = 2, RESETTING = 3;
+function ease(t) { const x = bound(t); return x * x * (3 - 2 * x); }
+function length2(x, y) { return Math.sqrt(x * x + y * y); }
+function cloneLayer(t, tex, order) {
+    const o = t.clone();
+    o.enabled = true;
+    const s = new LayerSprite(o, order);
+    s.im.stretchMode = APJS.StretchMode.Stretch;
+    s.im.texture = tex;
+    s.im.opacity = 0;
+    return s;
+}
+function anchored(s, x, y, w, h, ax, ay, r, a) {
+    // Art anchors are measured top-left. Transform pivots are centered, +Y up.
+    const dx = (.5 - ax) * w, dy = (ay - .5) * h, cr = Math.cos(r / deg), sr = Math.sin(r / deg);
+    s.place(x + dx * cr - dy * sr, y + dx * sr + dy * cr, w, h, r, a);
+}
+// Exact damped step response; zeta=.70. With 0.20s tuning the first 90%
+// step crossing is near 0.20s. Fixed analytic integration also works at 15 fps.
+class Pendant {
+    constructor() {
+        this.value = 0;
+        this.velocity = 0;
+        this.fresh = true;
+    }
+    sample(target, dt, lag) {
+        if (this.fresh || dt > .22) {
+            this.fresh = false;
+            this.value = target;
+            this.velocity = 0;
+            return target;
+        }
+        const omega = 2.644 / lag, d = .70 * omega, wd = .71414284 * omega;
+        const t = bound(dt, 0, .11), c = Math.cos(wd * t), s = Math.sin(wd * t), fall = Math.exp(-d * t);
+        const z = this.value - target, v = this.velocity;
+        this.value = target + fall * (z * c + (v + d * z) / wd * s);
+        this.velocity = fall * (v * c - (d * v + omega * omega * z) / wd * s);
+        return this.value;
+    }
+}
+// Strict hysteresis: dwell requires uninterrupted fresh samples; losing a
+// face or missing a frame drops the dwell, never unlocks a fired high pose.
+class TiltGate {
+    constructor() {
+        this.since = -1;
+        this.latched = false;
+    }
+    sample(up, now, gap, high, low, hold) {
+        if (gap > .1001 || !isFinite(up))
+            this.since = -1;
+        if (up < low) {
+            this.latched = false;
+            this.since = -1;
+        }
+        if (this.latched || !(up > high)) {
+            this.since = -1;
+            return false;
+        }
+        if (this.since < 0)
+            this.since = now;
+        if (now - this.since + 1e-7 < hold)
+            return false;
+        this.latched = true;
+        this.since = -1;
+        return true;
+    }
+}
+class Outfit {
+    constructor(template, tex, cloth) {
+        this.id = -1;
+        this.last = -10;
+        this.active = false;
+        this.mode = AUTO;
+        this.route = AUTO;
+        this.cx = 0;
+        this.cy = 0;
+        this.fw = 0;
+        this.eyeY = 0;
+        this.tilt = 0;
+        this.gate = new TiltGate();
+        this.sight = new Sightline();
+        this.parts = [];
+        this.candidate = AUTO;
+        this.votes = 0;
+        this.selected = -1;
+        this.blink = 1;
+        this.swing = new Pendant();
+        this.kick = new Pendant();
+        this.fresh = true;
+        this.neckX = 0;
+        this.neckY = 0;
+        this.waistX = 0;
+        this.span = 0;
+        this.slope = 0;
+        this.chinY = 0;
+        this.hasSurface = false;
+        // Independent makeup, jewelry and garments for each tracker slot.
+        const textureIndex = [0, 0, 0, 0, 0, 1, 1, 2, 3, 3, 8, 5, 6, 7, 12, 12, 10, 10, 11, 11];
+        const order = [26, 26, 27, 27, 28, 33, 33, 47, 48, 48, 14, 47, 50, 45, 38, 10, 34, 34, 35, 35];
+        for (let i = 0; i < order.length; i++) {
+            this.parts.push(cloneLayer(template, tex[textureIndex[i]], order[i]));
+        }
+        this.hasSurface = !!cloth;
+        if (cloth)
+            this.parts[10].im.texture = cloth;
+        this.parts[6].im.flipX = true;
+        this.parts[9].im.flipX = true;
+        this.parts[16].im.flipX = true;
+        this.parts[18].im.flipX = true;
+        this.hide();
+    }
+    hide() {
+        if (this.selected !== -2) {
+            for (let i = 0; i < this.parts.length; i++)
+                this.parts[i].im.opacity = 0;
+        }
+        this.selected = -2;
+        this.active = false;
+        this.gate.since = -1;
+        this.fresh = true;
+        this.swing.fresh = true;
+        this.kick.fresh = true;
+    }
+    assign(id, preset) {
+        this.hide();
+        this.id = id;
+        this.mode = preset;
+        this.route = AUTO;
+        this.votes = 0;
+        this.candidate = AUTO;
+        this.gate.latched = false;
+        this.blink = 1;
+    }
+    // Native attributes have no IDs of their own. Only use same-index results
+    // when ALL detected faces have attributes; never carry a route across IDs.
+    vote(attr) {
+        if (!attr) {
+            this.votes = 0;
+            return;
+        }
+        const tag = attr.gender === APJS.FaceAttrGender.Male ? SANTA :
+            (attr.gender === APJS.FaceAttrGender.Female ? DEER : AUTO);
+        if (tag === AUTO) {
+            this.votes = 0;
+            return;
+        }
+        if (tag !== this.candidate) {
+            this.candidate = tag;
+            this.votes = 0;
+        }
+        this.votes = Math.min(24, this.votes + 1);
+        if (this.votes >= (this.route === AUTO ? 2 : 15))
+            this.route = tag;
+    }
+    measure(face, now) {
+        const p = face.pointsArray;
+        if (!p || p.length < 212) {
+            this.hide();
+            return false;
+        }
+        const dx = (p[56] - p[8]) * 720, dy = (p[57] - p[9]) * 1280;
+        const width = length2(dx, dy);
+        if (!(width > 24 && width < 1650)) {
+            this.hide();
+            return false;
+        }
+        this.sight.fit(p, width);
+        this.fw = width;
+        this.cx = (p[56] + p[8] - 1) * 360;
+        this.cy = (p[57] + p[9] - 1) * 640;
+        this.eyeY = ((p[105] + p[111] + p[117] + p[123]) * .25 - .5) * 1280;
+        this.tilt = Math.atan2(dy, dx) * deg;
+        this.last = now;
+        this.active = true;
+        return true;
+    }
+    style() { return this.mode !== AUTO ? this.mode : this.route; }
+    guard() {
+        if (!this.active)
+            return v4(0, 0, 0, 0);
+        const h = Math.max(.40 * this.fw, (this.eyeY - this.chinY) * .90);
+        return v4(360 + this.cx, 640 - this.chinY - h, this.fw * .486, h);
+    }
+    // Skeleton tracker IDs have no relationship to face tracker IDs. Pair by
+    // nose location and shoulder geometry, with exclusive ownership each frame.
+    findBody(face, r, busy) {
+        const pts = face.pointsArray;
+        const nx = tx(pts[92]), ny = ty(pts[93]);
+        let distance = .47 * this.fw, index = -1;
+        for (let j = 0; j < Math.min(4, r.getBody2DCount()); j++) {
+            if (j === busy)
+                continue;
+            const b = r.getBody2DInfo(j);
+            if (!b)
+                continue;
+            const ok = b.landmarkValidities, k = b.landmarks;
+            if (!ok[0] || !ok[2] || !ok[5])
+                continue;
+            const span = length2((k[2].x - k[5].x) * 720, (k[2].y - k[5].y) * 1280);
+            if (span < this.fw * .73 || span > this.fw * 3.75)
+                continue;
+            const d = length2(tx(k[0].x) - nx, ty(k[0].y) - ny);
+            if (d < distance) {
+                index = j;
+                distance = d;
+            }
+        }
+        return index;
+    }
+    fit(face, body, dt) {
+        const f = face.pointsArray, w = this.fw;
+        const orbit = bound(this.cx - tx(f[92]), -.28 * w, .28 * w) * ease((Math.abs(face.yaw) - .08) / .54);
+        const chinX = tx(f[32]), chinY = ty(f[33]);
+        this.chinY = chinY;
+        let x = .50 * chinX + .50 * this.cx + .79 * orbit;
+        let y = chinY - .246 * w, span = 2.48 * w, waist = x;
+        let slope = bound(-this.tilt * .19 / deg, -.23, .23);
+        if (body) {
+            const points = body.landmarks, ok = body.landmarkValidities;
+            const a = points[2], b = points[5], sx = (a.x - b.x) * 720, sy = (a.y - b.y) * 1280;
+            const neck = ok[1] ? points[1] : p2((a.x + b.x) / 2, (a.y + b.y) / 2);
+            x += bound((tx(neck.x) - x) * .48, -.31 * w, .31 * w);
+            y = chinY - bound(.136 * w + .215 * (chinY - ty(neck.y)), .135 * w, .315 * w);
+            const inferred = bound(length2(sx, sy) * 1.38, 1.89 * w, 3.44 * w);
+            span = .18 * span + .82 * inferred;
+            if (Math.abs(sx) > .73 * w)
+                slope = bound(-.82 * sy / sx + .18 * slope, -.34, .34);
+            if (ok[8] && ok[11])
+                waist = x + bound(tx((points[8].x + points[11].x) * .5) - x, -.26 * span, .26 * span);
+            else
+                waist = x + bound(tx((a.x + b.x) * .5) - x, -.13 * span, .13 * span);
+        }
+        if (this.style() === DEER) {
+            // Face106 does not expose hairline; use measured chin-to-brow length
+            // plus a short forehead allowance to lower the actual collar by 7%.
+            const height = bound(length2(chinX - (tx(f[74]) + tx(f[76])) * .5, chinY - (ty(f[75]) + ty(f[77])) * .5) + .275 * w, .96 * w, 1.51 * w);
+            y -= .070 * height;
+        }
+        // Different response rates keep rapid speech from pumping the shoulders.
+        const fast = this.fresh ? 1 : 1 - Math.exp(-dt * 21.0);
+        const k = this.fresh ? 1 : 1 - Math.exp(-dt * 8.2);
+        this.neckX += (x - this.neckX) * fast;
+        this.neckY += (y - this.neckY) * fast;
+        this.waistX += (waist - this.waistX) * k;
+        this.span += (span - this.span) * k;
+        this.slope += (slope - this.slope) * k;
+        this.fresh = false;
+    }
+    render(face, other, dt, lag, strength, fog, ice) {
+        const look = this.mode !== AUTO ? this.mode : this.route;
+        const sprites = this.parts, fw = this.fw;
+        if (this.selected !== look) {
+            for (let i = 0; i < sprites.length; i++)
+                sprites[i].im.opacity = 0;
+            this.selected = look;
+        }
+        // No guessing in the startup gap: manual controls are live even when
+        // the attribute model has not supplied an aligned observation yet.
+        if (look === AUTO)
+            return;
+        const p = face.pointsArray;
+        const x = (i) => (p[2 * i] - .5) * 720;
+        const y = (i) => (p[2 * i + 1] - .5) * 1280;
+        const dist = (i, j) => length2(x(i) - x(j), y(i) - y(j));
+        const lx = .5 * (x(52) + x(55)), ly = .5 * (y(52) + y(55));
+        const rx = .5 * (x(58) + x(61)), ry = .5 * (y(58) + y(61));
+        const wEyes = length2(rx - lx, ry - ly);
+        const r = Math.atan2(ry - ly, rx - lx) * deg;
+        const cs = Math.cos(r / deg), sn = Math.sin(r / deg);
+        const yaw = Math.abs(face.yaw), frontal = bound((.97 - yaw) / .63);
+        const rootX = .5 * (x(37) + x(38)), rootY = .5 * (y(37) + y(38));
+        // The brow centre travels toward the nose in profile. The headband and
+        // fabric should stay nearer the cranium and neck, not track the nose.
+        const orbit = bound(this.cx - x(46), -.28 * fw, .28 * fw) * ease((yaw - .08) / .54);
+        const headX = .65 * rootX + .35 * this.cx + (.81 + .84 * (1 - frontal)) * orbit, headY = rootY;
+        const target = r + .18 * face.yaw * deg;
+        const swing = this.swing.sample(target, dt, lag) - target;
+        const kick = (this.kick.sample(headX, dt, lag) - headX) / fw;
+        const wobble = bound(1.12 * swing + 112 * kick, -31, 31);
+        // The neck shadow disappears underneath the actual brushed-cotton trim.
+        anchored(sprites[15], this.neckX, this.neckY + .03 * fw, 1.013 * fw, .335 * fw, .5, .48, -this.slope * deg, look === DEER ? .71 : .50);
+        if (this.hasSurface) {
+            sprites[10].im.sortingOrder = other.active && this.neckY < other.neckY ? 15 : 14;
+            sprites[10].place(0, 0, 720, 1280, 0, 1);
+        }
+        else {
+            const h = Math.max(this.span * 1.5, (this.neckY + 656) / .90);
+            anchored(sprites[10], this.neckX, this.neckY, this.span, h, .5, 153 / 1536, 0, 1);
+        }
+        // The alpha scale of both PNGs and fallback material is calibrated:
+        // 56/255 mist, 178/255 crystalline peak; never draw a solid white stamp.
+        for (let i = 0; i < 2; i++) {
+            const tail = i === 0 ? 33 : 42, inside = i === 0 ? 37 : 38, bend = i === 0 ? 35 : 40;
+            const dir = i === 0 ? -1 : 1;
+            const dw = dist(inside, tail);
+            const br = Math.atan2((y(tail) - y(inside)) * dir, (x(tail) - x(inside)) * dir) * deg;
+            const bx = .50 * x(bend) + .30 * x(tail) + .20 * x(inside) - sn * fw * .007;
+            const by = .46 * y(bend) + .32 * y(tail) + .22 * y(inside) + cs * fw * .001;
+            const cream = bound(dw / (.19 * fw)) * bound(.29 + .96 * frontal);
+            const scale = dw * 1.236;
+            const haze = bound(fog / .22) * cream * (look === DEER ? 1 : .895);
+            const frost = bound(ice / .70) * cream * (look === DEER ? .91 : .84);
+            sprites[16 + i].place(bx, by, scale, scale * .316, br, haze);
+            sprites[18 + i].place(bx - .006 * fw * sn, by + .006 * fw * cs, scale, scale * .350, br, frost);
+        }
+        const lift = fw * (look === DEER ? .262 : .141);
+        const hx = headX - sn * lift, hy = headY + cs * lift;
+        const verticalRoom = bound((631 - hy) / (fw * (look === DEER ? .68 : .69)), .50, 1);
+        if (look === DEER) {
+            const shutting = face.hasAction(APJS.FaceAction.EyeBlink) ||
+                face.hasAction(APJS.FaceAction.EyeBlinkLeft) || face.hasAction(APJS.FaceAction.EyeBlinkRight);
+            const eyeOpen = bound((Math.min(dist(72, 73), dist(75, 76)) / fw - .012) / .045);
+            this.blink += ((shutting ? 0 : eyeOpen) - this.blink) * (1 - Math.exp(-dt * (shutting ? 39 : 14)));
+            for (let j = 0; j < 2; j++) {
+                const left = j === 0, k = left ? 5 : 27, u = left ? 57 : 62, a = left ? 80 : 81, v = left ? 52 : 61;
+                const side = bound(Math.abs(x(a) - x(k)) / (fw * .34), .3, 1);
+                const weight = bound(side * 1.45) * bound(.50 + .65 * frontal);
+                const px = .40 * x(k) + .34 * x(u) + .26 * x(a);
+                const py = .40 * y(k) + .34 * y(u) + .26 * y(a) - .025 * fw;
+                sprites[j].place(px, py, fw * .515 * side, fw * .302, r, strength * weight);
+                sprites[2 + j].place((left ? lx : rx) + sn * fw * .086, (left ? ly : ry) - cs * fw * .086, fw * .31 * side, fw * .115, r, strength * .45 * weight);
+                sprites[5 + j].place(.71 * x(v) + .29 * x(u) + sn * fw * .058, .71 * y(v) + .29 * y(u) - cs * fw * .058, fw * .119, fw * .0595, r, .94 * this.blink * frontal * weight);
+            }
+            sprites[4].place(x(46), y(46), fw * .202, fw * .148, r, bound(strength * 1.11));
+            const w = fw * 1.555, h = w * .625 * verticalRoom;
+            anchored(sprites[14], hx, hy + .011 * fw, 1.072 * fw, .142 * fw, .5, .52, r, .58);
+            anchored(sprites[7], hx, hy, w, h, .5, 548 / 640, r, 1);
+            for (let i = 0; i < 2; i++) {
+                const dir = i === 0 ? -1 : 1, off = dir * w * 350 / 1024, up = h * 38 / 640;
+                const bx = hx + cs * off - sn * up, by = hy + sn * off + cs * up;
+                anchored(sprites[8 + i], bx, by, fw * .145, fw * .169, .5, 24 / 224, r * .42 + wobble + dir * 3, 1);
+            }
+        }
+        else {
+            sprites[4].place(x(46), y(46), fw * .192, fw * .148, r, strength * .54);
+            const w = fw * 1.615, h = w * .625 * verticalRoom, tailX = w * (932 - 470) / 1024, tailY = h * (570 - 468) / 640;
+            const hatTilt = r + .065 * wobble, htC = Math.cos(hatTilt / deg), htS = Math.sin(hatTilt / deg);
+            anchored(sprites[14], hx, hy - .004 * fw, fw * 1.18, .224 * fw, .5, .53, hatTilt, .62);
+            anchored(sprites[11], hx, hy, w, h, 470 / 1024, 570 / 640, hatTilt, 1);
+            const arc = wobble / deg;
+            const px = hx + htC * tailX - htS * tailY + Math.sin(arc) * .125 * fw;
+            const py = hy + htS * tailX + htC * tailY + (.008 + .114 * (1 - Math.cos(arc))) * fw;
+            sprites[12].place(px, py, .174 * w, .174 * w, r + wobble, 1);
+            // Dim the far lens before it would leave the profile.
+            const profile = ease((1.055 - yaw) / .47);
+            const gw = bound(wEyes * 1024 / 474, .60 * fw, 1.085 * fw);
+            // Radius is in the artwork: 137 -> 163 px at fixed 474 px centre pitch.
+            // Keep the optical centres on the wearer, shifting down by .026 face widths.
+            anchored(sprites[13], (lx + rx) * .5 + sn * .026 * fw, (ly + ry) * .5 - cs * .026 * fw, gw, gw * 384 / 1024, .5, .5, r, .949 * profile);
+            // No beard or moustache: the lower face and lips stay fully visible.
+        }
+    }
+}
+let Snowlight = class Snowlight extends APJS.BasicScriptComponent {
+    constructor() {
+        super(...arguments);
+        this.blush = .395;
+        this.snowCount = 49;
+        this.tiltDeg = 18;
+        this.flashMs = 120;
+        this.holdSec = 3;
+        this.tiltHold = .20;
+        this.coolSec = 1.5;
+        this.printScale = .78;
+        this.returnDeg = 8;
+        this.lagSec = .2;
+        this.developSec = .8;
+        this.mistAmount = .215;
+        this.crystalAmount = .70;
+        this.dimAmount = .395;
+        this.diffusion = 2.6;
+        this.lightPower = .82;
+        this.wardrobe = [];
+        this.mattePresent = false;
+        this.rearSnow = [];
+        this.showUI = false;
+        this.ready = false;
+        this.primed = false;
+        this.elapsed = 0;
+        this.clock = 0;
+        this.rest = 0;
+        this.mode = IDLE;
+        this.openTime = 0;
+        this.released = .22;
+        this.palmLatch = false;
+        this.handId = -1;
+        this.tSpark = 8;
+        this.captured = false;
+        this.fadeStart = 1;
+        this.alpha = 0;
+        this.targetRoll = 0;
+        this.duration = .12;
+        this.peak = .27;
+        this.fullyDeveloped = false;
+        this.flakes = [];
+        this.sparks = [];
+        this.tracks = [];
+        this.buttons = [];
+        this.icons = [];
+        this.tags = [-1, -1];
+        this.screenL = -1;
+        this.screenR = -1;
+        this.visitorStyle = AUTO;
+        this.snapshot = null;
+    }
+    onStart() {
+        this.tap = (e) => {
+            const touch = e.args[0];
+            if (!touch || touch.phase !== APJS.TouchPhase.Began || !this.ready)
+                return;
+            const p = touch.position;
+            // Invisible toggle in the top-right 15% × 15%; it is outside the
+            // two mode chips. Always swallow this touch, even during the exit.
+            if (p.x >= .85 && p.y <= .15) {
+                if (this.mode === IDLE) {
+                    this.showUI = !this.showUI;
+                    this.redrawUI();
+                    console.log("[Noel] controls " + (this.showUI ? "shown" : "hidden") + "; shutter suppressed");
+                }
+                return;
+            }
+            const band = this.showUI && this.mode === IDLE && p.y >= .021 && p.y <= .126;
+            const a = band && (APJS.TouchUtils.isScreenPointOnImage(p, this.buttons[0].im) || (p.x >= .067 && p.x <= .38));
+            const b = band && this.screenR >= 0 && (APJS.TouchUtils.isScreenPointOnImage(p, this.buttons[1].im) || (p.x > .524 && p.x < .84));
+            if (a || b) {
+                if (this.mode === IDLE) {
+                    const idx = a ? this.screenL : this.screenR;
+                    if (idx < 0)
+                        this.visitorStyle = (this.visitorStyle + 1) % 3;
+                    else
+                        this.tracks[idx].mode = (this.tracks[idx].mode + 1) % 3;
+                    console.log("[Noel] selector " + (a ? "left" : "right") + "; shutter suppressed");
+                    this.redrawUI();
+                }
+                return;
+            }
+            this.request("tap");
+        };
+        this.start = (e) => { if (this.ready)
+            this.restart(); };
+        const events = APJS.EventManager.getGlobalEmitter();
+        events.on(APJS.EventType.Touch, this.tap, this);
+        events.on(APJS.EventType.RecordStart, this.start, this);
+    }
+    onDestroy() {
+        const events = APJS.EventManager.getGlobalEmitter();
+        if (this.tap)
+            events.off(APJS.EventType.Touch, this.tap, this);
+        if (this.start)
+            events.off(APJS.EventType.RecordStart, this.start, this);
+        if (this.ready)
+            this.dropPrint();
+    }
+    // Prefer the actual imported PNG. If a single *appearance* slot is
+    // empty, paint only its replacement once with the local procedural OMTL.
+    // The remaining tracked scene and the camera never wait for a texture.
+    dressAssets() {
+        const png = [this.peach, this.glint, this.crown, this.bell, this.cape, this.hat, this.pom,
+            this.glasses, this.gown, this.coat, this.mist, this.shards, this.shade, this.bokeh, this.shadow];
+        const spare = [this.backup0, this.backup1, this.backup2, this.backup3, this.backup4,
+            this.backup5, this.backup6, this.backup7, this.backup8, this.backup9, this.backup10,
+            this.backup11, this.backup12, this.backup13, this.backup14];
+        const cmd = new APJS.CommandBuffer();
+        let painted = 0;
+        for (let i = 0; i < png.length; i++) {
+            if (png[i])
+                continue;
+            if (this.paint && spare[i]) {
+                const prop = new APJS.MaterialPropertyBlock();
+                prop.setFloat("u_Mode", i);
+                prop.setFloat("u_FlipV", 0);
+                cmd.blitWithMaterial(this.camera.renderTexture, spare[i], this.paint, 0, false, prop);
+                png[i] = spare[i];
+                painted++;
+            }
+        }
+        if (painted) {
+            this.getSceneObject().scene.commitCommandBuffer(cmd);
+            console.log("[Noel] generated replacement textures: " + painted);
+        }
+        return png;
+    }
+    prepare() {
+        if (!(this.liveCam && this.frontCam && this.lights && this.snow && this.flake && this.star && this.paper && this.photo && this.frame && this.white && this.filmRT && this.developMat))
+            return false;
+        this.icons = [this.tagAuto, this.tagDeer, this.tagSanta];
+        this.camera = this.liveCam.getComponent("Camera");
+        const front = this.frontCam.getComponent("Camera");
+        if (!this.camera || !front || !this.camera.renderTexture)
+            return false;
+        // Lower camera: costumes and weather. Upper camera: exposure, physical
+        // paper and mode selectors, never sampled in the photograph.
+        this.wardrobe = this.dressAssets();
+        this.lamps = new LayerSprite(this.lights, 5);
+        if (this.faceMask && this.haloRT)
+            this.lamps.im.texture = this.haloRT;
+        else
+            this.lamps.im.texture = this.wardrobe[13];
+        this.cloth0 = this.garment0;
+        this.cloth1 = this.garment1;
+        this.fogLayer = cloneLayer(this.white, this.glassV, 96);
+        this.shadeLayer = cloneLayer(this.white, this.wardrobe[14], 99);
+        this.softLights = cloneLayer(this.white, this.haloRT, 97);
+        this.holder = this.paper.getComponent("ScreenTransform");
+        this.pic = new LayerSprite(this.photo, 101);
+        this.border = new LayerSprite(this.frame, 102);
+        this.shutter = new LayerSprite(this.white, 110);
+        this.emptyTexture = this.pic.im.texture;
+        this.rawFlash = this.shutter.im.texture;
+        // glassH is free while bursting; later it is reused for the background.
+        if (this.faceMask && this.glassH && this.rawFlash)
+            this.shutter.im.texture = this.glassH;
+        for (let i = 0; i < 2; i++) {
+            this.tracks.push(new Outfit(this.snow, this.wardrobe, i === 0 ? this.cloth0 : this.cloth1));
+            this.buttons.push(cloneLayer(this.white, this.icons[0], 108));
+        }
+        const count = bound(Math.round(this.snowCount), 12, 70);
+        for (let i = 0; i < count * 2; i++)
+            this.flakes.push(new Flurry((i % count) % 5 === 0 ? this.flake : this.snow, (i % count) % 5 === 0, i >= count));
+        for (let i = 0; i < 16; i++)
+            this.sparks.push(new GoldDust(this.star));
+        for (let i = 0; i < Math.min(48, this.flakes.length); i++) {
+            const native = this.flakes[i].sprite.im.texture;
+            this.rearSnow.push(cloneLayer(this.white, native, 98));
+        }
+        this.snow.enabled = false;
+        this.flake.enabled = false;
+        this.star.enabled = false;
+        this.ready = true;
+        console.log("[Noel] dual wardrobe ready; snow " + count + " x 2");
+        this.restart();
+        return true;
+    }
+    redrawUI() {
+        for (let side = 0; side < 2; side++) {
+            const node = this.buttons[side], i = side === 0 ? this.screenL : this.screenR;
+            const mode = i < 0 ? this.visitorStyle : this.tracks[i].mode;
+            if (mode !== this.tags[side]) {
+                this.tags[side] = mode;
+                node.im.texture = this.icons[mode];
+            }
+            const visible = this.mode === IDLE && this.showUI && (side === 0 || i >= 0);
+            node.place(side === 0 ? -201 : 138, 547, 179, 44.75, 0, visible ? .87 : 0);
+        }
+    }
+    dropPrint() {
+        this.pic.im.opacity = 0;
+        this.border.im.opacity = 0;
+        this.fogLayer.im.opacity = 0;
+        this.shadeLayer.im.opacity = 0;
+        this.softLights.im.opacity = 0;
+        for (let i = 0; i < this.rearSnow.length; i++)
+            this.rearSnow[i].im.opacity = 0;
+        this.pic.im.texture = this.emptyTexture;
+        this.snapshot = null;
+        this.alpha = 0;
+        this.captured = false;
+        this.fullyDeveloped = false;
+    }
+    restart() {
+        this.dropPrint();
+        this.shutter.im.opacity = 0;
+        this.tSpark = 8;
+        this.clock = 0;
+        this.mode = IDLE;
+        this.rest = 0;
+        for (let i = 0; i < this.tracks.length; i++) {
+            this.tracks[i].gate.since = -1;
+            this.tracks[i].gate.latched = false;
+        }
+        this.handId = -1;
+        this.openTime = 0;
+        this.released = .25;
+        this.palmLatch = false;
+        this.primed = false;
+        this.showUI = false;
+        this.redrawUI();
+        console.log("[Noel] quiet 2s");
+    }
+    request(reason) {
+        if (this.mode !== IDLE || this.clock < 2 || this.rest > 0) {
+            if (reason === "tap")
+                console.log("[Noel] blocked " + this.mode + " " + this.clock.toFixed(2) + " cool=" + this.rest.toFixed(2));
+            return;
+        }
+        this.tSpark = 0;
+        for (let i = 0; i < this.sparks.length; i++)
+            this.sparks[i].seed(i, this.sparks.length);
+        this.mode = BURST;
+        this.clock = 0;
+        this.duration = bound(this.flashMs, 100, 500) * .001;
+        this.peak = .22 + this.duration * .42;
+        this.targetRoll = rand(-3, 3);
+        this.captured = false;
+        this.showUI = false;
+        this.redrawUI();
+        console.log("[Noel] burst: " + reason);
+    }
+    track(dt) {
+        const result = APJS.AlgorithmManager.getResult();
+        const players = this.tracks;
+        const portrait = result ? result.getPersonMask() : null;
+        this.mattePresent = !!(portrait && portrait.width > 1 && portrait.height > 1);
+        players[0].active = false;
+        players[1].active = false;
+        this.screenL = -1;
+        this.screenR = -1;
+        const count = result ? result.getFaceCount() : 0;
+        const attrsOK = result && count > 0 && result.getFaceAttributeCount() === count;
+        const selected = [-1, -1];
+        // Reserve continuing tracks first, even if the detector changes its index order.
+        for (let pass = 0; pass < 2; pass++) {
+            for (let i = 0; i < Math.min(2, count); i++) {
+                if (selected[i] >= 0)
+                    continue;
+                const f = result.getFaceBaseInfo(i);
+                if (!f)
+                    continue;
+                let j = players[0].id === f.ID ? 0 : (players[1].id === f.ID ? 1 : -1);
+                if (j >= 0 && players[j].active)
+                    continue;
+                if (j < 0 && pass === 0)
+                    continue;
+                if (j < 0) {
+                    j = players[0].active ? 1 : (players[1].active ? 0 : (players[0].last <= players[1].last ? 0 : 1));
+                    players[j].assign(f.ID, this.visitorStyle);
+                    this.visitorStyle = AUTO;
+                }
+                const player = players[j];
+                if (!player.measure(f, this.elapsed))
+                    continue;
+                selected[i] = j;
+                player.vote(attrsOK ? result.getFaceAttributeInfo(i) : null);
+                if (player.gate.sample(-f.pitch * deg, this.elapsed, dt, bound(this.tiltDeg, 12, 35), bound(this.returnDeg, 4, 11), bound(this.tiltHold, .1, .8)))
+                    this.request("pitch");
+            }
+        }
+        let reserved = -1;
+        for (let i = 0; i < 2; i++) {
+            const j = selected[i];
+            if (j < 0)
+                continue;
+            const player = players[j], f = result.getFaceBaseInfo(i);
+            const sk = player.findBody(f, result, reserved);
+            if (sk >= 0)
+                reserved = sk;
+            player.fit(f, sk >= 0 ? result.getBody2DInfo(sk) : null, dt);
+        }
+        for (let i = 0; i < 2; i++) {
+            const j = selected[i];
+            if (j < 0)
+                continue;
+            const player = players[j], f = result.getFaceBaseInfo(i);
+            player.render(f, players[1 - j], dt, bound(this.lagSec, .15, .25), bound(this.blush, 0, .7), this.mistAmount, this.crystalAmount);
+            if (this.screenL < 0)
+                this.screenL = j;
+            else if (players[this.screenL].cx < player.cx)
+                this.screenR = j;
+            else {
+                this.screenR = this.screenL;
+                this.screenL = j;
+            }
+        }
+        for (let i = 0; i < 2; i++) {
+            if (!players[i].active) {
+                players[i].hide();
+                if (this.elapsed - players[i].last > .48)
+                    players[i].id = -1;
+            }
+        }
+        this.redrawUI();
+        let open = false;
+        if (dt > .10)
+            this.openTime = 0;
+        const hands = result ? result.getHandCount() : 0;
+        for (let i = 0; i < hands; i++) {
+            const h = result.getHandInfo(i);
+            if (!h || (h.action !== APJS.HandAction.HandOpen && h.action !== APJS.HandAction.Spread))
+                continue;
+            open = true;
+            if (this.handId !== h.ID) {
+                this.handId = h.ID;
+                this.openTime = 0;
+            }
+            this.released = 0;
+            this.openTime += Math.min(.055, dt);
+            if (this.openTime >= .058 && !this.palmLatch) {
+                this.palmLatch = true;
+                this.request("palm");
+            }
+            break;
+        }
+        if (!open) {
+            this.openTime = 0;
+            this.released += dt;
+            if (this.released > .18)
+                this.palmLatch = false;
+        }
+    }
+    shield(a, k) {
+        if (!a.active)
+            return v4(0, 0, 0, 0);
+        const s = a.sight;
+        return v4(s.x, s.y, s.rx * k + 4, s.ry * k + 4);
+    }
+    avoidLight(c, src, dst, shutter) {
+        const a = this.tracks[0], b = this.tracks[1], pad = shutter ? 1.14 : 1.20;
+        const k = new APJS.MaterialPropertyBlock();
+        k.setTexture("_MainTex", src);
+        k.setVector("u_Face0", this.shield(a, pad));
+        k.setVector("u_Face1", this.shield(b, pad));
+        k.setVector("u_Polar", v4(a.sight.cs, a.sight.sn, b.sight.cs, b.sight.sn));
+        k.setVector("u_Bokeh", v4(this.elapsed, shutter ? 1 : this.lightPower, 1, shutter ? 1 : 0));
+        c.blitWithMaterial(src, dst, this.faceMask, 0, false, k);
+    }
+    tailorOne(c, a, b, target) {
+        if (!a.active || a.style() === AUTO || !target || !this.tailor)
+            return;
+        const cloth = this.wardrobe[a.style() === DEER ? 8 : 9];
+        const k = new APJS.MaterialPropertyBlock();
+        k.setTexture("_MainTex", cloth);
+        k.setTexture("u_Cape", this.wardrobe[4]);
+        k.setTexture("u_Hair", this.hairMatte);
+        k.setTexture("u_Cloth", this.clothMatte);
+        k.setTexture("u_Portrait", this.personMatte);
+        k.setVector("u_Bust", v4(a.neckX + 360, 640 - a.neckY, a.span, a.slope));
+        k.setVector("u_Lines", v4(a.waistX + 360, a.fw, a.style() === DEER ? 1 : 0, this.mattePresent ? 1 : 0));
+        k.setVector("u_Peer", b.active && b.style() !== AUTO ? v4(b.neckX + 360, 640 - b.neckY, b.span, b.waistX + 360) : v4(0, 0, 0, 0));
+        k.setVector("u_Self", a.guard());
+        k.setVector("u_Protect", b.guard());
+        c.blitWithMaterial(cloth, target, this.tailor, 0, false, k);
+    }
+    prepareLayers() {
+        const a = this.tracks[0], b = this.tracks[1], tree = this.wardrobe[13];
+        const c = new APJS.CommandBuffer();
+        if (this.faceMask && this.haloRT && tree) {
+            this.avoidLight(c, tree, this.haloRT, false);
+            this.lamps.im.opacity = 1;
+        }
+        if (this.mode === BURST && this.faceMask && this.glassH && this.rawFlash) {
+            this.avoidLight(c, this.rawFlash, this.glassH, true);
+        }
+        this.tailorOne(c, a, b, this.cloth0);
+        this.tailorOne(c, b, a, this.cloth1);
+        this.getSceneObject().scene.commitCommandBuffer(c);
+    }
+    // Feed a fresh live scene every frame. The camera is separate from the
+    // display camera, so neither Gaussian pass can feed its own image back.
+    soften() {
+        const visible = this.mode === FREEZE || this.mode === RESETTING;
+        if (!visible || !this.blur || !this.glassH || !this.glassV) {
+            this.fogLayer.im.opacity = 0;
+            this.shadeLayer.im.opacity = 0;
+            return;
+        }
+        const src = this.camera.renderTexture, cmd = new APJS.CommandBuffer();
+        const h = new APJS.MaterialPropertyBlock(), v = new APJS.MaterialPropertyBlock();
+        h.setTexture("_MainTex", src);
+        h.setVector("u_Direction", p2(this.diffusion / 360, 0));
+        h.setFloat("u_Shade", 0);
+        h.setFloat("u_Haze", 0);
+        v.setTexture("_MainTex", this.glassH);
+        v.setVector("u_Direction", p2(0, this.diffusion / 640));
+        v.setFloat("u_Shade", bound(this.dimAmount, .35, .45));
+        v.setFloat("u_Haze", .014);
+        cmd.blitWithMaterial(src, this.glassH, this.blur, 0, false, h);
+        cmd.blitWithMaterial(this.glassH, this.glassV, this.blur, 0, false, v);
+        this.getSceneObject().scene.commitCommandBuffer(cmd);
+        // Maintain the dark live scene until paper and shadow are fully out.
+        const a = 1;
+        this.fogLayer.place(0, 0, 720, 1280, 0, a);
+        this.softLights.place(0, 0, 720, 1280, 0, .20 * a);
+        // Preserve the same moving snow outside the paper. Re-use the particle
+        // instances' positions; never duplicate or re-sample a photo.
+        for (let i = 0; i < this.rearSnow.length; i++) {
+            const s = this.flakes[i], at = s.sprite.st.anchoredPosition;
+            this.rearSnow[i].place(at.x, at.y, s.size, s.size, 0, s.sprite.im.opacity * a * (s.near ? .54 : .49));
+        }
+        const scale = this.holder.scale.x * .75 / .84;
+        const pos = this.holder.anchoredPosition;
+        this.shadeLayer.place(pos.x + 1, pos.y - 6, 720 * scale, 1280 * scale, this.holder.rotation, this.alpha * .95);
+    }
+    copyOnce() {
+        this.captured = true;
+        const rt = this.camera.renderTexture;
+        const ratio = rt.getWidth() / Math.max(1, rt.getHeight());
+        const wr = Math.min(1, (9 / 16) / Math.max(.05, ratio));
+        const hr = Math.min(1, ratio * 16 / 9);
+        const crop = new APJS.Rect((1 - wr) / 2, (1 - hr) / 2, wr, hr);
+        this.snapshot = APJS.CaptureFrameHelper.captureCameraOutput(this.camera, crop, .95);
+        if (!this.snapshot) {
+            console.error("[Noel] live camera does not have a capture target");
+            return;
+        }
+        console.log("[Noel] copied @" + this.clock.toFixed(3) + "s from " + rt.getWidth() + "x" + rt.getHeight());
+    }
+    // Only the *one* still captured at the peak is re-graded; no second camera read.
+    processFilm(amount) {
+        if (!this.snapshot || !this.developMat || !this.filmRT)
+            return;
+        const block = new APJS.MaterialPropertyBlock();
+        block.setTexture("_MainTex", this.snapshot);
+        block.setFloat("u_Expose", bound(amount));
+        const cmd = new APJS.CommandBuffer();
+        cmd.blitWithMaterial(this.snapshot, this.filmRT, this.developMat, 0, false, block);
+        this.getSceneObject().scene.commitCommandBuffer(cmd);
+    }
+    develop() {
+        if (!this.snapshot)
+            return;
+        this.processFilm(0);
+        this.pic.im.texture = this.filmRT;
+        this.paper.setEnabledInHierarchy(true);
+        this.mode = FREEZE;
+        this.clock = 0;
+        this.pose(0, 0);
+        console.log("[Noel] freeze; developing " + this.developSec.toFixed(2));
+    }
+    pose(t, a) {
+        const z = bound(t) - 1;
+        const easeBack = 1 + 2.70158 * z * z * z + 1.70158 * z * z;
+        const width = 1.08 + (bound(this.printScale, .50, .85) - 1.08) * easeBack;
+        const k = width / .75;
+        this.holder.scale = p2(k, k);
+        this.holder.anchoredPosition = p2(0, 27);
+        this.holder.rotation = this.targetRoll * (.4 + .6 * bound(easeBack));
+        this.alpha = a;
+        this.border.im.opacity = a;
+        this.pic.im.opacity = a;
+    }
+    beginFade() {
+        this.fadeStart = this.alpha;
+        this.mode = RESETTING;
+        this.clock = 0;
+        console.log("[Noel] slide out 350ms, clockwise 6 degrees");
+    }
+    cool() {
+        this.shutter.im.opacity = 0;
+        this.dropPrint();
+        this.mode = IDLE;
+        this.clock = 2;
+        this.rest = bound(this.coolSec, .4, 3);
+        console.log("[Noel] return, cooldown " + this.rest.toFixed(2));
+    }
+    animate() {
+        if (this.mode === BURST) {
+            const u = (this.clock - .22) / this.duration;
+            let a = 0;
+            if (!this.captured && this.clock >= this.peak) {
+                // GPU copy happens once in AFTER_RENDER, never sample it on this frame.
+                this.copyOnce();
+                a = 1;
+            }
+            else if (u < .42) {
+                a = bound(u / .42);
+                a = a * a;
+            }
+            else if (u < 1) {
+                a = Math.pow(bound((1 - u) / .58), 1.48);
+            }
+            this.shutter.im.opacity = a;
+            if (this.captured && u >= 1 && a <= 0) {
+                if (this.snapshot)
+                    this.develop();
+                else
+                    this.cool();
+            }
+        }
+        else if (this.mode === FREEZE) {
+            this.pose(this.clock / .51, bound(this.clock / .082));
+            if (!this.fullyDeveloped) {
+                const u = bound(this.clock / bound(this.developSec, .45, 1.2));
+                this.processFilm(ease(u));
+                if (u >= 1)
+                    this.fullyDeveloped = true;
+            }
+            if (this.clock >= bound(this.holdSec, 1, 7))
+                this.beginFade();
+        }
+        else if (this.mode === RESETTING) {
+            const u = bound(this.clock / .350), fall = u * u * u;
+            // APJS uses +Y up and positive CCW angles; clockwise six is -6.
+            // 1440px fully clears even the 85% print with its soft shadow.
+            this.holder.anchoredPosition = p2(0, 27 - 1440 * fall);
+            this.holder.rotation = this.targetRoll - 6 * fall;
+            this.alpha = this.fadeStart * (1 - ease((u - .653) / .314));
+            this.pic.im.opacity = this.alpha;
+            this.border.im.opacity = this.alpha;
+            if (u >= 1)
+                this.cool();
+        }
+    }
+    onUpdate(deltaTime) {
+        if (!this.ready && !this.prepare())
+            return;
+        const dt = Math.max(0, deltaTime);
+        this.elapsed += dt;
+        this.clock += dt;
+        this.tSpark += dt;
+        if (this.rest > 0)
+            this.rest = Math.max(0, this.rest - dt);
+        if (!this.primed && this.clock >= 2) {
+            this.primed = true;
+            console.log("[Noel] armed");
+        }
+        this.track(dt);
+        const boost = this.mode === IDLE ? 0 : (this.mode === RESETTING ? (1 - bound(this.clock / .35)) : 1);
+        // The conservative footprint is always respected. The extra clearance
+        // is established before the shutter and retained past the frame copy.
+        const strict = this.mode === BURST ? 1 : (this.mode === FREEZE ? 1 - ease(this.clock / .20) : 0);
+        const a = this.tracks[0], b = this.tracks[1];
+        for (let i = 0; i < this.flakes.length; i++)
+            this.flakes[i].step(Math.min(dt, .14), this.elapsed, boost, a, b, strict);
+        for (let i = 0; i < this.sparks.length; i++)
+            this.sparks[i].step(a, b, this.tSpark, strict);
+        this.prepareLayers();
+        this.animate();
+        this.soften();
+    }
+};
+__decorate([
+    header("双人精修 · Atelier"),
+    serializeProperty,
+    slider(0, 0.7, 0.01),
+    tooltip("蜜桃妆透明度，0–0.7。")
+], Snowlight.prototype, "blush", void 0);
+__decorate([
+    serializeProperty,
+    spinBox(12, 70, 1),
+    tooltip("基础雪粒总数 12–70，约 1/5 前景，触发时翻倍。")
+], Snowlight.prototype, "snowCount", void 0);
+__decorate([
+    serializeProperty,
+    slider(12, 35, 1),
+    tooltip("持续仰头的角度阈值，度。")
+], Snowlight.prototype, "tiltDeg", void 0);
+__decorate([
+    serializeProperty,
+    slider(100, 500, 5),
+    tooltip("暖白快门持续时间，毫秒。")
+], Snowlight.prototype, "flashMs", void 0);
+__decorate([
+    serializeProperty,
+    slider(1, 7, 0.1),
+    tooltip("显影停留时长，秒。")
+], Snowlight.prototype, "holdSec", void 0);
+__decorate([
+    serializeProperty,
+    slider(.1, .8, .01),
+    tooltip("仰头保持时长，秒。")
+], Snowlight.prototype, "tiltHold", void 0);
+__decorate([
+    serializeProperty,
+    slider(.4, 3, .1),
+    tooltip("回落后防误触，秒。")
+], Snowlight.prototype, "coolSec", void 0);
+__decorate([
+    serializeProperty,
+    slider(.5, .85, .01),
+    tooltip("相框宽度占画面比例。")
+], Snowlight.prototype, "printScale", void 0);
+__decorate([
+    serializeProperty,
+    slider(4, 11, 1),
+    tooltip("重新抬头前须低于此角度。")
+], Snowlight.prototype, "returnDeg", void 0);
+__decorate([
+    serializeProperty,
+    slider(.15, .25, .01),
+    tooltip("铃铛和毛球约90%阶跃响应时间，秒。")
+], Snowlight.prototype, "lagSec", void 0);
+__decorate([
+    serializeProperty,
+    slider(.45, 1.2, .05),
+    tooltip("乳白显影到暖色的时长，秒。")
+], Snowlight.prototype, "developSec", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    header("渲染绑定 · 无须改动"),
+    serializeProperty
+], Snowlight.prototype, "liveCam", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "frontCam", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "lights", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "snow", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "flake", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "star", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "paper", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "photo", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "frame", void 0);
+__decorate([
+    serializeSceneObjectFlag,
+    serializeProperty
+], Snowlight.prototype, "white", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "developMat", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "filmRT", void 0);
+__decorate([
+    header("衣橱 · 独立贴图"),
+    serializeProperty
+], Snowlight.prototype, "peach", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "glint", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "crown", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "bell", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "cape", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "hat", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "pom", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "glasses", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "coat", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "tagAuto", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "tagDeer", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "tagSanta", void 0);
+__decorate([
+    header("雪绒 · 质感与暗房"),
+    serializeProperty,
+    slider(.15, .25, .01),
+    tooltip("眉上冷白软雾。")
+], Snowlight.prototype, "mistAmount", void 0);
+__decorate([
+    serializeProperty,
+    slider(.3, .75, .01),
+    tooltip("冰晶薄霜透明度上限。")
+], Snowlight.prototype, "crystalAmount", void 0);
+__decorate([
+    serializeProperty,
+    slider(.35, .45, .01),
+    tooltip("拍立得后景压暗量。")
+], Snowlight.prototype, "dimAmount", void 0);
+__decorate([
+    serializeProperty,
+    slider(.9, 4, .1),
+    tooltip("高斯步宽，单位：半分辨率像素。")
+], Snowlight.prototype, "diffusion", void 0);
+__decorate([
+    serializeProperty,
+    slider(.45, 1, .01),
+    tooltip("脸部之外树光强度。")
+], Snowlight.prototype, "lightPower", void 0);
+__decorate([
+    header("雪绒 · 专用纹理及服装离屏表面"),
+    serializeProperty
+], Snowlight.prototype, "mist", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "shards", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "shade", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "gown", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "shadow", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "bokeh", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "personMatte", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "clothMatte", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "hairMatte", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "glassH", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "glassV", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "haloRT", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "garment0", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "garment1", void 0);
+__decorate([
+    header("独立程序化备用层 · 每张可单独接管缺失装备"),
+    serializeProperty
+], Snowlight.prototype, "backup0", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup1", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup2", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup3", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup4", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup5", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup6", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup7", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup8", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup9", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup10", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup11", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup12", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup13", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "backup14", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "blur", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "faceMask", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "paint", void 0);
+__decorate([
+    serializeProperty
+], Snowlight.prototype, "tailor", void 0);
+Snowlight = __decorate([
+    component()
+], Snowlight);
+exports.Snowlight = Snowlight;

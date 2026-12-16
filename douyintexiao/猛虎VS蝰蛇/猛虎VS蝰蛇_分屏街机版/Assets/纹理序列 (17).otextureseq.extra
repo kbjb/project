@@ -1,0 +1,25 @@
+[
+  {
+    "guid": {
+      "a": "979b4bed-ccbe-8299-d5e1-d57d0b59463e",
+      "b": ""
+    },
+    "extraType": "ResItemTextureSequence",
+    "name": "纹理序列 (17)",
+    "version": "0.2.0",
+    "rttiType": "TextureSequence",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\CacheDir\\CrossProjCopy\\copy\\Assets\\纹理序列 (17).otextureseq",
+    "references": []
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "ffa7f577-40fc-a093-0cd0-775d15a3ab08",
+      "b": ""
+    },
+    "extraType": "ResItemAnimatedTexture",
+    "name": "德牧",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\CacheDir\\CrossProjCopy\\copy\\Assets\\动画纹理\\德牧.animTex",
+    "references": [
+      {
+        "guid": "6c4605bb-f3a3-c176-208a-93d530b6d064",
+        "propertyName": "textureSequence"
+      }
+    ]
+  }
+]

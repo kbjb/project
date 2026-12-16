@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "05547161-5ffe-320a-a0e8-b66b492a3667",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "NoelDevelop",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "skinObjGuid": "Guid(5717748850362831913, 15895873872187139233)",
+    "currAuslVersion": "1.0.0"
+  }
+]

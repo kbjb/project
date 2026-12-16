@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "0aba84ba-43fb-b6ca-15d0-ab5dbbe06756",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "丰盈",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\PC\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\EHpackage\\7615547090747342899\\丰盈.algo",
+    "references": []
+  }
+]

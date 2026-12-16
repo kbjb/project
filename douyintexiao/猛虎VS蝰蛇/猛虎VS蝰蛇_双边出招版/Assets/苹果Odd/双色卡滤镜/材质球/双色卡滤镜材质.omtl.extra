@@ -1,0 +1,41 @@
+[
+  {
+    "guid": {
+      "a": "4e9118e8-dce0-3a62-511c-4ee7d0dfef17",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "双色卡滤镜材质",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7638920798878646282",
+    "resourceFilePath": "C:\\Users\\有鱼提灯\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7638920798878646282\\双色卡滤镜\\材质球\\双色卡滤镜材质.omtl",
+    "references": [
+      {
+        "propertyName": "_InputTexture",
+        "guid": "00000000-0000-0000-0000-000000000009"
+      },
+      {
+        "propertyName": "_BGFilterTex",
+        "guid": "50fa679f-0e92-43be-ed02-8692cd9d749e"
+      },
+      {
+        "propertyName": "_SkinFilterTex",
+        "guid": "32abd1e2-11a5-afa7-490c-79bde13163e9"
+      },
+      {
+        "propertyName": "_SegMask",
+        "guid": "ef7a98ab-3c01-5ea1-0b0b-fe230de1e965"
+      }
+    ],
+    "skinObjGuid": "Guid(5051290945079481456, 17129567076212850842)",
+    "currAuslVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "32f07813-2da4-a1ef-3f23-b887aedd26a8",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderGLES",
+    "expandInPanel": false,
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "objGuid": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "aae38e53-2e7e-4283-8a93-7061baea734e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "noel_v7_ring",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 1,
+    "compressQuality": 0,
+    "compressMaxResolution": 1024,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\Assets\\noel_v7_ring.png",
+    "references": []
+  }
+]

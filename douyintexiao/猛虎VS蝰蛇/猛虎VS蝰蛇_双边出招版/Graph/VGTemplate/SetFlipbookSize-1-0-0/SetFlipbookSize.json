@@ -1,0 +1,49 @@
+{
+	"name": "Set Flipbook Size",
+	"function": "SetFlipbookSize",
+	"id": "1f5671a8-6a06-8040-1479-b539778c3d0a",
+	"NodeType": "VFXGRAPHBLOCK",
+	"inputs": [
+		{
+			"name": "Flipbook Size",
+			"shaderName": "FlipbookSize",
+			"description": "The X and Y dimension of the flipbook texture (usually used with Set Texture and Flipbook Player)",
+			"type": "Vec2",
+			"allowedTypes": [],
+			"default": {
+				"x": 2,
+				"y": 2
+			},
+			"nameKey": "vfxgraph_set_flipbook_size_input_flipbooksize",
+			"descriptionKey": "vfxgraph_set_flipbook_size_input_flipbooksize_description",
+			"displayType": "Vec2",
+			"displayTypeKey": "graph_type_vec2"
+		}
+	],
+	"outputs": [],
+	"category": "Flipbook",
+	"description": "Sets the size of the flipbook texture",
+	"version": "1.0.0",
+	"compatibleContexts": [
+		"Output"
+	],
+	"builtinVars": [
+		{
+			"name": "flipbookSize",
+			"type": "vec2"
+		}
+	],
+	"methodBody": " flipbookSize = FlipbookSize.xy;",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"contentFeature": [
+		"VFX_Flipbook"
+	],
+	"nameKey": "vfxgraph_set_flipbook_size_name",
+	"categoryKey": "vfxgraph_category_flipbook",
+	"descriptionKey": "vfxgraph_set_flipbook_size_description"
+}

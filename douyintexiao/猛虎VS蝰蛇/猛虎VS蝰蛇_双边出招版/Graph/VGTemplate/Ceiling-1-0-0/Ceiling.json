@@ -1,0 +1,65 @@
+{
+	"id": "4cd83c23-717a-40f4-85be-5b1d51734310",
+	"name": "Ceil",
+	"category": "Math",
+	"function": "Ceiling",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [
+		{
+			"name": "A",
+			"shaderName": "A",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float"
+			],
+			"isShowColor": false,
+			"description": "The input value",
+			"nameKey": "vfxgraph_ceil_input_a",
+			"descriptionKey": "vfxgraph_ceil_input_a_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"shaderName": "CeilOutput",
+			"type": "Float",
+			"description": "The round-up value of the input value",
+			"nameKey": "vfxgraph_ceil_output_result",
+			"descriptionKey": "vfxgraph_ceil_output_result_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"genType"
+			],
+			"out": [
+				"genType"
+			]
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "ceil(%A%);",
+	"outputPortTypeUpdate": "HighestInput",
+	"externalVariables": [],
+	"description": "Rounds up the input value to the nearest whole number, unless the input value is already a whole number",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_ceil_name",
+	"categoryKey": "vfxgraph_category_math",
+	"descriptionKey": "vfxgraph_ceil_description"
+}

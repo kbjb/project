@@ -1,0 +1,9 @@
+{
+  "inhouse_extension": {
+    "effectLinkTypes": "",
+    "useOpenGL": false
+  },
+  "algorithm_extension": {
+    "modelsConfig": ""
+  }
+}

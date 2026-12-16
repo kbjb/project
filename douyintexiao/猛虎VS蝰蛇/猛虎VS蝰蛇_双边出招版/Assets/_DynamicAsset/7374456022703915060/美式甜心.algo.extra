@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "ec690ba9-8e9e-52be-5558-1abdc2a8d729",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "美式甜心",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

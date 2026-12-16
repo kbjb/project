@@ -1,0 +1,24 @@
+[
+  {
+    "guid": {
+      "a": "3d9632b3-87ee-301d-9a46-f985992ce8ec",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "柔光",
+    "version": "0.5.0",
+    "rttiType": "Material",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7390326098506317860",
+    "resourceFilePath": "C:\\Users\\ocho\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7390326098506317860\\材质\\柔光.omtl",
+    "references": [],
+    "skinObjGuid": "Guid(5427220692460639309, 11507025675573469370)",
+    "currAuslVersion": "1.0.0"
+  }
+]

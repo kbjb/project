@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "8e3ee974-2cac-cd7b-2f35-bdca061e3973",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "star",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\dream\\Downloads\\SnowNoelArt2026\\star.png",
+    "references": []
+  }
+]

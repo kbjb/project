@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "83832807-66a6-47b5-0c3f-49c305abea2c",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "santa_coat",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞变装双人版\\外部素材\\santa_coat.png",
+    "references": []
+  }
+]

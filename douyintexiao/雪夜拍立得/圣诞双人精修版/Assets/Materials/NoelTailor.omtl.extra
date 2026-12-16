@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "e9dd689e-680e-af99-7dc4-e36ebd177dc3",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "NoelTailor",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "skinObjGuid": "Guid(5053813558750415587, 8661511408306317442)",
+    "currAuslVersion": "1.0.0"
+  }
+]

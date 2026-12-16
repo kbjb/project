@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "254644b8-d751-ef93-4bc1-5854ed932438",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "张元英",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\PC\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\EHpackage\\7615550069198159918\\张元英.algo",
+    "references": []
+  }
+]

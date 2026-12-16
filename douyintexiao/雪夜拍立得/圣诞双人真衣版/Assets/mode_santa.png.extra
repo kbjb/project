@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "42bc8110-4f2a-5c2d-a46e-58528c9db004",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "mode_santa",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞变装双人版\\外部素材\\mode_santa.png",
+    "references": []
+  }
+]

@@ -1,0 +1,98 @@
+{
+	"name": "Subtract",
+	"id": "e8905f90-000f-e3d3-8338-62459e02ab44",
+	"inputs": [
+		{
+			"name": "Base",
+			"shaderName": "Base",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Color",
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The value to subtract from",
+			"nameKey": "vfxgraph_subtract_input_base",
+			"descriptionKey": "vfxgraph_subtract_input_base_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Subtractor",
+			"shaderName": "Subtractor",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Color",
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float",
+				"Int"
+			],
+			"isShowColor": false,
+			"description": "The value to subtract",
+			"nameKey": "vfxgraph_subtract_input_subtractor",
+			"descriptionKey": "vfxgraph_subtract_input_subtractor_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The result of A minus B",
+			"type": "Float",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_subtract_output_result",
+			"descriptionKey": "vfxgraph_subtract_output_result_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"genType",
+				"genType"
+			],
+			"out": [
+				"genType"
+			]
+		},
+		{
+			"in": [
+				"Int",
+				"Int"
+			],
+			"out": [
+				"Int"
+			]
+		}
+	],
+	"category": "Math",
+	"description": "Calculates the difference between two input values",
+	"version": "1.0.0",
+	"uniforms": [],
+	"parameters": [],
+	"externalVariables": [],
+	"TSPATH": "",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"outputPortTypeUpdate": "FirstInput",
+	"invokeString": "(%Base% - %Subtractor%);",
+	"deprecatedInvokeString": "(%% - %B%);",
+	"function": "GetSubtract",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_subtract_name",
+	"categoryKey": "vfxgraph_category_math",
+	"descriptionKey": "vfxgraph_subtract_description"
+}

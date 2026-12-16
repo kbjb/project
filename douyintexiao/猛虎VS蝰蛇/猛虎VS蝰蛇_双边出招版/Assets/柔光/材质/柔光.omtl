@@ -1,0 +1,352 @@
+{
+    "Shader": "asset_omtl_soft_light",
+    "RenderQueue": 3000,
+    "API": "",
+    "Pass": [
+        {
+            "Ausl": "gussianBlurX",
+            "Cull": "Back",
+            "DepthWriteEnable": "On",
+            "BlendMode": "FromShader",
+            "BlendEnable": "On",
+            "SrcAlphaBlend": "One",
+            "DstAlphaBlend": "OneMSrcAlpha",
+            "SrcColorBlend": "SrcAlpha",
+            "DstColorBlend": "OneMSrcAlpha",
+            "ZTest": "LessEqual",
+            "BlendModeOptions": [
+                "FromShader",
+                "Normal",
+                "Transparent",
+                "Glass"
+            ]
+        },
+        {
+            "Ausl": "gussianBlurY",
+            "Cull": "Back",
+            "DepthWriteEnable": "On",
+            "BlendMode": "FromShader",
+            "BlendEnable": "On",
+            "SrcAlphaBlend": "One",
+            "DstAlphaBlend": "OneMSrcAlpha",
+            "SrcColorBlend": "SrcAlpha",
+            "DstColorBlend": "OneMSrcAlpha",
+            "UseFBOFetch": "Off",
+            "UseFBOTexture": "On",
+            "ZTest": "LessEqual",
+            "BlendModeOptions": [
+                "FromShader",
+                "Normal",
+                "Transparent",
+                "Glass"
+            ]
+        },
+        {
+            "Ausl": "softLight",
+            "Cull": "Back",
+            "DepthWriteEnable": "On",
+            "BlendMode": "FromShader",
+            "BlendEnable": "On",
+            "SrcAlphaBlend": "One",
+            "DstAlphaBlend": "OneMSrcAlpha",
+            "SrcColorBlend": "SrcAlpha",
+            "DstColorBlend": "OneMSrcAlpha",
+            "UseFBOFetch": "Off",
+            "UseFBOTexture": "On",
+            "ZTest": "LessEqual",
+            "BlendModeOptions": [
+                "FromShader",
+                "Normal",
+                "Transparent",
+                "Glass"
+            ]
+        }
+    ]
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+    $Soft Light$
+    Brighten (omtl_brighten, Defs) = 0
+    _Radius (omtl_radius, Range(0.000000, 100.000000)) = 52.700000
+    _Intensity (omtl_intensity, Range(0.000000, 1.000000)) = 0.400000
+
+---END UIPROPERTY
+
+---BEGIN gussianBlurX
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    // Attributes: attributes in vertex shader
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    // Varyings: outputs of vertex shader, inputs for fragment shader
+    #pragma varying varyings
+        highp vec2 g_vary_uv0;
+    #pragma end
+
+    // Output: output targets in fragment shader
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    // Vertex stage section in vertex shader
+    #pragma vs attributes varyings
+        precision highp float;
+        uniform mat4 u_MVP;
+    #pragma end
+
+    // Fragment stage section in fragment shader
+    #pragma fs varyings targets
+        precision highp float;
+        uniform sampler2D _MainTex;
+
+        //uniform int blurRadius;
+        uniform float _Radius;
+        uniform vec4 u_ScreenParams;
+        vec4 gauss_blur(sampler2D inputTexture, vec2 uv, float angle, float blurSize, vec2 uRenderSize)
+        {
+            float half_gaussian_weight[9];
+        
+            float radian = 3.1415926 * angle / 180.0;
+            vec2 dir = vec2(cos(radian), sin(radian));
+            
+            half_gaussian_weight[0]= 0.2;   //0.2;//0.137401;
+            half_gaussian_weight[1]= 0.19;  //0.2;//0.125794;
+            half_gaussian_weight[2]= 0.17;  //0.2;//0.106483;
+            half_gaussian_weight[3]= 0.15;  //0.2;//0.080657;
+            half_gaussian_weight[4]= 0.13;  //0.2;//0.054670;
+            half_gaussian_weight[5]= 0.11;  //0.2;//0.033159;
+            half_gaussian_weight[6]= 0.08;  //0.2;//0.017997;
+            half_gaussian_weight[7]= 0.05;  //0.2;//0.008741;
+            half_gaussian_weight[8]= 0.02;  //0.2;//0.003799;
+        
+            vec4 sum            = vec4(0.0);
+            vec4 result         = vec4(0.0);
+            vec2 unit_uv        = vec2(blurSize / uRenderSize.x, blurSize / uRenderSize.y)*1.25;
+            vec4 mainColor    = texture(inputTexture, uv);
+            vec4 centerPixel    = vec4(mainColor.rgb * half_gaussian_weight[0], mainColor.a);
+            float sum_weight   = half_gaussian_weight[0];
+        
+            vec2 curPositiveCoordinate = uv;
+            vec2 curNegativeCoordinate = uv;
+        
+            for(int i=1; i<=3; i++)
+            {
+                curPositiveCoordinate    += dir * unit_uv;
+                curNegativeCoordinate    -= dir * unit_uv;
+                sum += texture(inputTexture, curPositiveCoordinate) * half_gaussian_weight[i];
+                sum += texture(inputTexture, curNegativeCoordinate) * half_gaussian_weight[i];
+                sum_weight += half_gaussian_weight[i] * 2.0;
+            }
+            
+            result = (sum + centerPixel) / sum_weight;
+            return vec4(result.rgb, mainColor.a);
+        }
+
+    #pragma end
+
+    // Entry function in vertex shader, must match "void vertex()"
+    void vertex() 
+    {
+        vec4 homogeneous_pos = vec4(attPosition, 1.0);
+        g_vary_uv0 = attTexcoord0;
+        gl_Position = u_MVP * homogeneous_pos;
+    }
+
+    // Entry function in fragment shader, must match "void fragment()"
+    void fragment() 
+    {
+        vec2 uv = g_vary_uv0;
+        
+        vec4 resColor = gauss_blur(_MainTex, uv, 0.0, _Radius*0.025,u_ScreenParams.xy);
+        o_fragColor = resColor;
+    }
+
+---END gussianBlurX
+
+---BEGIN gussianBlurY
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    // Attributes: attributes in vertex shader
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    // Varyings: outputs of vertex shader, inputs for fragment shader
+    #pragma varying varyings
+        highp vec2 g_vary_uv0;
+    #pragma end
+
+    // Output: output targets in fragment shader
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    // Vertex stage section in vertex shader
+    #pragma vs attributes varyings
+        precision highp float;
+        uniform mat4 u_MVP;
+    #pragma end
+
+    // Fragment stage section in fragment shader
+    #pragma fs varyings targets
+        precision highp float;
+        uniform sampler2D _MainTex;
+        uniform sampler2D u_FBOTexture;
+        uniform float _Radius;
+        uniform vec4 u_ScreenParams;
+
+        vec4 gauss_blur(sampler2D inputTexture, vec2 uv, float angle, float blurSize, vec2 uRenderSize)
+        {
+            float half_gaussian_weight[9];
+        
+            float radian = 3.1415926 * angle / 180.0;
+            vec2 dir = vec2(cos(radian), sin(radian));
+            
+            half_gaussian_weight[0]= 0.2;   //0.2;//0.137401;
+            half_gaussian_weight[1]= 0.19;  //0.2;//0.125794;
+            half_gaussian_weight[2]= 0.17;  //0.2;//0.106483;
+            half_gaussian_weight[3]= 0.15;  //0.2;//0.080657;
+            half_gaussian_weight[4]= 0.13;  //0.2;//0.054670;
+            half_gaussian_weight[5]= 0.11;  //0.2;//0.033159;
+            half_gaussian_weight[6]= 0.08;  //0.2;//0.017997;
+            half_gaussian_weight[7]= 0.05;  //0.2;//0.008741;
+            half_gaussian_weight[8]= 0.02;  //0.2;//0.003799;
+        
+            vec4 sum            = vec4(0.0);
+            vec4 result         = vec4(0.0);
+            vec2 unit_uv        = vec2(blurSize / uRenderSize.x, blurSize / uRenderSize.y)*1.25;
+            vec4 mainColor    = texture(inputTexture, uv);
+            vec4 centerPixel    = vec4(mainColor.rgb * half_gaussian_weight[0], mainColor.a);
+            float sum_weight   = half_gaussian_weight[0];
+        
+            vec2 curPositiveCoordinate = uv;
+            vec2 curNegativeCoordinate = uv;
+        
+            for(int i=1; i<=3; i++)
+            {
+                curPositiveCoordinate    += dir * unit_uv;
+                curNegativeCoordinate    -= dir * unit_uv;
+                sum += texture(inputTexture, curPositiveCoordinate) * half_gaussian_weight[i];
+                sum += texture(inputTexture, curNegativeCoordinate) * half_gaussian_weight[i];
+                sum_weight += half_gaussian_weight[i] * 2.0;
+            }
+            
+            result = (sum + centerPixel) / sum_weight;
+            return vec4(result.rgb, mainColor.a);
+        }
+
+    #pragma end
+
+    // Entry function in vertex shader, must match "void vertex()"
+    void vertex() 
+    {
+        vec4 homogeneous_pos = vec4(attPosition, 1.0);
+        g_vary_uv0 = attTexcoord0;
+        gl_Position = u_MVP * homogeneous_pos;
+    }
+
+    // Entry function in fragment shader, must match "void fragment()"
+    void fragment() 
+    {
+        vec2 uv = g_vary_uv0;
+        vec4 resColor = gauss_blur(u_FBOTexture, uv, 90.0, _Radius*0.025,u_ScreenParams.xy);
+        o_fragColor = resColor ;
+    }
+
+---END gussianBlurY
+
+---BEGIN softLight
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    // Attributes: attributes in vertex shader
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    // Varyings: outputs of vertex shader, inputs for fragment shader
+    #pragma varying varyings
+        highp vec2 g_vary_uv0;
+    #pragma end
+
+    // Output: output targets in fragment shader
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    // Vertex stage section in vertex shader
+    #pragma vs attributes varyings
+        precision highp float;
+        uniform mat4 u_MVP;
+    #pragma end
+
+    // Fragment stage section in fragment shader
+    #pragma fs varyings targets
+        precision highp float;
+        uniform sampler2D _MainTex;
+        uniform sampler2D u_FBOTexture;
+        uniform float _Intensity;
+
+        // screen
+        vec3 blendScreen(vec3 base, vec3 blend) {
+            return 1.0-((1.0-base)*(1.0-blend));
+        }
+
+
+        // soft light
+        float blendSoftLight(float base, float blend) {
+            return (blend<0.5)?(2.0*base*blend+base*base*(1.0-2.0*blend)):(sqrt(base)*(2.0*blend-1.0)+2.0*base*(1.0-blend));
+        }
+
+        vec3 blendSoftLight(vec3 base, vec3 blend) {
+            return vec3(blendSoftLight(base.r,blend.r),blendSoftLight(base.g,blend.g),blendSoftLight(base.b,blend.b));
+        }
+
+        
+        vec3 grayColor(vec3 base){
+            float grayValue= dot(base, vec3(0.3, 0.59, 0.11));
+            return vec3(grayValue);
+        }
+        
+    #pragma end
+
+    // Entry function in vertex shader, must match "void vertex()"
+    void vertex() 
+    {
+        vec4 homogeneous_pos = vec4(attPosition, 1.0);
+        g_vary_uv0 = attTexcoord0;
+        gl_Position = u_MVP * homogeneous_pos;
+    }
+
+    // Entry function in fragment shader, must match "void fragment()"
+    void fragment() 
+    {
+        vec2 uv = g_vary_uv0;
+        vec4 inputColor = texture(u_FBOTexture, uv);
+        vec4 oriColor = texture(_MainTex, uv);
+        vec3 resColor;
+        #ifdef Brighten
+            resColor.rgb = blendScreen(oriColor.rgb, inputColor.rgb);
+        #else
+            inputColor.rgb = grayColor(inputColor.rgb);
+            vec3 tempColor = 1.-grayColor(oriColor.rgb);
+            tempColor = blendSoftLight(oriColor.rgb, tempColor);
+            resColor = blendSoftLight(tempColor, inputColor.rgb);
+        #endif
+        o_fragColor.rgb = mix(oriColor.rgb, resColor, _Intensity);
+        o_fragColor.a = oriColor.a;
+    }
+
+---END softLight

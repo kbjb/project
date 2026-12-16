@@ -1,0 +1,25 @@
+{
+  "used": true,
+  "committed_import_ids": [],
+  "content_features": [
+    "MCP",
+    "MCP_Agent_chatgpt"
+  ],
+  "tools": {
+    "project_plan": 10,
+    "describe_project": 1,
+    "edit_by_dsl": 13,
+    "get_scene": 4,
+    "list_resources": 2,
+    "inspect": 14,
+    "query_knowledge": 2,
+    "get_current_preview_video": 10,
+    "list_preview_videos": 3,
+    "capture_preview": 2,
+    "interact_by_dsl": 13,
+    "get_script_logs": 12,
+    "save_project": 2,
+    "run_otsc_check": 2,
+    "set_preview_video": 7
+  }
+}

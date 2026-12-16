@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "scripts": [
+    "Assets/Scripts/Snowlight.ts"
+  ]
+}

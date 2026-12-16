@@ -1,0 +1,19 @@
+{
+  "contextId": "dyeh-mcp-e7523e58-3571-4cb9-bce9-02a4036167aa",
+  "projectId": "1b84fabb-8d2f-7f75-98d3-efa0bf57177f",
+  "projectPath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人短款版",
+  "instanceId": "1",
+  "client": {
+    "agentId": "external",
+    "mcpSessionId": "dyeh-mcp-e7523e58-3571-4cb9-bce9-02a4036167aa"
+  },
+  "sessionId": "139-abb1673b-b881-4c7d-9e7b-bf4fa2c28741",
+  "startedAt": "2026-12-13T15:55:09.416Z",
+  "status": "running",
+  "fornaxTraces": [
+    {
+      "traceId": "c43abed948349ba3052b329a8a3bc970",
+      "logId": "e0c1b98ff25477ecab3bdd98b5dd93c2"
+    }
+  ]
+}

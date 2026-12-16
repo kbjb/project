@@ -1,0 +1,39 @@
+{
+	"id": "3d9a8ce0-1bbd-46b3-8f87-ba76bd3cd79d",
+	"name": "Get Custom Attribute",
+	"category": "Get Attribute",
+	"function": "CustomAttribute",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Custom Attribute",
+			"shaderName": "CustomAttributeOutput",
+			"type": "Vector4f",
+			"description": "The custom attribute value of the particle",
+			"nameKey": "vfxgraph_get_custom_attribute_output_customattribute",
+			"descriptionKey": "vfxgraph_get_custom_attribute_output_customattribute_description",
+			"displayType": "Vec4",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "customAttribute;",
+	"outputPortTypeUpdate": "Default",
+	"externalVariables": [],
+	"description": "Retrieves the value of a custom attribute of a particle",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"attributes": [
+		"customAttribute"
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_get_custom_attribute_name",
+	"categoryKey": "vfxgraph_category_getattribute",
+	"descriptionKey": "vfxgraph_get_custom_attribute_description"
+}

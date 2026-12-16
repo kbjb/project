@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "cfafff8e-8df9-aa7a-e114-f64cbae21518",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "santa_beard_open",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞变装双人版\\外部素材\\santa_beard_open.png",
+    "references": []
+  }
+]

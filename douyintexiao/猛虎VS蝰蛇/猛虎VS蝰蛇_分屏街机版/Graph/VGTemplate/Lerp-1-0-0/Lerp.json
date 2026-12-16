@@ -1,0 +1,132 @@
+{
+	"id": "821f8a3e-0913-4883-a5de-0f6e50ddb34e",
+	"name": "Lerp",
+	"category": "Math",
+	"function": "Lerp",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [
+		{
+			"name": "Start",
+			"shaderName": "Start",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Color",
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The lower bound of the range",
+			"nameKey": "vfxgraph_lerp_input_start",
+			"descriptionKey": "vfxgraph_lerp_input_start_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Stop",
+			"shaderName": "Stop",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Color",
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float"
+			],
+			"isShowColor": false,
+			"targetType": "output",
+			"description": "The upper bound of the range",
+			"nameKey": "vfxgraph_lerp_input_stop",
+			"descriptionKey": "vfxgraph_lerp_input_stop_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Step",
+			"shaderName": "Step",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The value used to interpolate between Start and Stop values (Value range: 0 to 1)",
+			"nameKey": "vfxgraph_lerp_input_step",
+			"descriptionKey": "vfxgraph_lerp_input_step_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"shaderName": "AndOutput",
+			"type": "Float",
+			"description": "The linear interpolation of Step between Start and Stop values. When Step = 0, the result is Start, when Step = 1, the result is Stop.",
+			"nameKey": "vfxgraph_lerp_output_result",
+			"descriptionKey": "vfxgraph_lerp_output_result_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"genType",
+				"genType",
+				"genType"
+			],
+			"out": [
+				"genType"
+			]
+		},
+		{
+			"in": [
+				"genType",
+				"genType",
+				"Float"
+			],
+			"out": [
+				"genType"
+			]
+		},
+		{
+			"in": [
+				"Color",
+				"Color",
+				"Vector4f"
+			],
+			"out": [
+				"Color"
+			]
+		},
+		{
+			"in": [
+				"Color",
+				"Color",
+				"Float"
+			],
+			"out": [
+				"Color"
+			]
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "mix(%Start%, %Stop%, %Step%);",
+	"outputPortTypeUpdate": "HighestInput",
+	"externalVariables": [],
+	"description": "Calculates the linear interpolation between two values within a range",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_lerp_name",
+	"categoryKey": "vfxgraph_category_math",
+	"descriptionKey": "vfxgraph_lerp_description"
+}

@@ -1,0 +1,42 @@
+{
+	"name": "Get Texture Index",
+	"id": "da55eb8b-681c-8cc9-7cf4-93de5282571f",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Texture Index",
+			"description": "The texture index of particles",
+			"type": "Float",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_get_texture_index_output_textureindex",
+			"descriptionKey": "vfxgraph_get_texture_index_output_textureindex_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"category": "Get Attribute",
+	"description": "Retrieves the texture index to the particles",
+	"version": "1.0.0",
+	"uniforms": [],
+	"parameters": [],
+	"externalVariables": [],
+	"TSPATH": "",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"outputPortTypeUpdate": "Default",
+	"invokeString": "texIndex;",
+	"function": "GetTextureIndex",
+	"attributes": [
+		"texIndex"
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"prevAliases": [
+		"Get Attribute: texIndex"
+	],
+	"nameKey": "vfxgraph_get_texture_index_name",
+	"categoryKey": "vfxgraph_category_getattribute",
+	"descriptionKey": "vfxgraph_get_texture_index_description"
+}

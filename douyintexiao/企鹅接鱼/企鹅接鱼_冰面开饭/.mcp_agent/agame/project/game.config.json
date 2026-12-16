@@ -1,0 +1,74 @@
+{
+  "renderMode": "wk",
+  "gameDescription": {
+    "gameName": "企鹅接鱼_冰面开饭",
+    "gameIntro": "滑动企鹅冰台，将小鱼弹回冰筐。12 秒内收集 6 条就开饭！",
+    "orientation": "portrait",
+    "thirdPartyLibraries": []
+  },
+  "gamePlayConfig": {
+    "goalCount": {
+      "type": "int",
+      "updateMode": "live",
+      "value": 6,
+      "range": [
+        5,
+        10
+      ],
+      "displayName": "过关条数"
+    },
+    "paddleSpeed": {
+      "type": "float",
+      "updateMode": "live",
+      "value": 550,
+      "range": [
+        500,
+        860
+      ],
+      "displayName": "冰台速度"
+    },
+    "snowOn": {
+      "type": "bool",
+      "updateMode": "live",
+      "value": true,
+      "displayName": "飘雪"
+    },
+    "effectsOn": {
+      "type": "bool",
+      "updateMode": "live",
+      "value": true,
+      "displayName": "碰撞与结算音效"
+    }
+  },
+  "experienceContract": {
+    "sessionEndPolicy": "terminal_on_rule",
+    "progressionPolicy": "objective_progress",
+    "recoveryPolicy": "restart_round"
+  },
+  "openCamera": true,
+  "dependencyInput": {
+    "device": {
+      "capabilities": [
+        "touch"
+      ]
+    },
+    "algorithm": {
+      "capabilities": []
+    },
+    "audio": {
+      "capabilities": [],
+      "options": {},
+      "sources": {
+        "music": {
+          "options": {
+            "inner_recording": "true"
+          }
+        }
+      }
+    }
+  },
+  "preview": {
+    "width": 720,
+    "height": 1280
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "success": true,
+  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人终版\\.mcp_agent\\review\\SnowNoelOpaque.keyframes.json",
+  "pages": [
+    {
+      "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人终版\\.mcp_agent\\review\\SnowNoelOpaque.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 188463,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        0,
+        0.233333,
+        1.36667,
+        2.9,
+        4.53333,
+        6.36667
+      ]
+    },
+    {
+      "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人终版\\.mcp_agent\\review\\SnowNoelOpaque.keyframes-2.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 32126,
+      "width": 290,
+      "height": 524,
+      "frame_count": 1,
+      "timestamps_seconds": [
+        8.16667
+      ]
+    }
+  ],
+  "frame_count": 7,
+  "duration_seconds": 8.2,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 0,
+  "schema_version": 2,
+  "video_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人终版\\.mcp_agent\\review\\SnowNoelOpaque.mp4",
+  "timestamps_seconds": [
+    0,
+    0.233333,
+    1.36667,
+    2.9,
+    4.53333,
+    6.36667,
+    8.16667
+  ],
+  "frame_markers": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "1d8199c6-cfdf-4f98-8123-c9bcfd9bd46f",
+      "offset_ms": 1,
+      "end_offset_ms": 8,
+      "success": true,
+      "target_seconds": 0.2091221186856302,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 0.233333
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "247225fe-ca29-4b79-9c21-ce1f52b53198",
+      "offset_ms": 8,
+      "end_offset_ms": 2659,
+      "success": true,
+      "target_seconds": 1.3406939676311918,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 1.36667
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "64d71457-0e86-43fe-acb1-3d92f7ac1e1d",
+      "offset_ms": 2659,
+      "end_offset_ms": 2659,
+      "success": true,
+      "target_seconds": 2.874423737126042,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 2.9
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "22b57a28-8058-4e98-85a8-29796a81a7d5",
+      "offset_ms": 2659,
+      "end_offset_ms": 8149,
+      "success": true,
+      "target_seconds": 4.513217263364394,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 4.53333
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "22b57a28-8058-4e98-85a8-29796a81a7d5",
+      "offset_ms": 2659,
+      "end_offset_ms": 8149,
+      "success": true,
+      "target_seconds": 6.35308974987739,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 6.36667
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "22b57a28-8058-4e98-85a8-29796a81a7d5",
+      "offset_ms": 2659,
+      "end_offset_ms": 8149,
+      "success": true,
+      "target_seconds": 8.166666666666666,
+      "sample_reason": "wait_end",
+      "frame_timestamp_seconds": 8.16667
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "4179bd2f-d0bf-4f34-bfe1-d37ba5b04869",
+      "offset_ms": 8150,
+      "end_offset_ms": 8156,
+      "success": true,
+      "target_seconds": 8.166666666666666,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 8.16667
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "1d8199c6-cfdf-4f98-8123-c9bcfd9bd46f",
+      "offset_ms": 1,
+      "end_offset_ms": 8,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "247225fe-ca29-4b79-9c21-ce1f52b53198",
+      "offset_ms": 8,
+      "end_offset_ms": 2659,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "64d71457-0e86-43fe-acb1-3d92f7ac1e1d",
+      "offset_ms": 2659,
+      "end_offset_ms": 2659,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "22b57a28-8058-4e98-85a8-29796a81a7d5",
+      "offset_ms": 2659,
+      "end_offset_ms": 8149,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "4179bd2f-d0bf-4f34-bfe1-d37ba5b04869",
+      "offset_ms": 8150,
+      "end_offset_ms": 8156,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 8,
+  "omitted_node_count": 1
+}

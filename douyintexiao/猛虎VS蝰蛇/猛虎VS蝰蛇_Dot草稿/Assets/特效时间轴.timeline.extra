@@ -1,0 +1,77 @@
+[
+  {
+    "guid": {
+      "a": "7809112f-58e2-6e18-2827-77a6bbfb594f",
+      "b": ""
+    },
+    "extraType": "ResItemTimelineDY",
+    "name": "特效时间轴",
+    "timelineType": "EffectTimeline",
+    "isSelected": true,
+    "trackInfoArr": [
+      {
+        "type": 6,
+        "apjsGuid": "Guid(5742726726887226246, 4760538319722685373)",
+        "clipsInfo": [
+          {
+            "startTime": 0,
+            "endTime": 11.333333333333334,
+            "animationInDuration": 0,
+            "animationOutDuration": 0,
+            "animationLoopDuration": 0
+          }
+        ],
+        "keyFrameTrackInfo": [
+          {
+            "keyFrameTrackGuid": [
+              "Guid(5201647600553424215, 1276683017126146963)"
+            ],
+            "label": "text_text"
+          }
+        ]
+      },
+      {
+        "type": 0,
+        "apjsGuid": "Guid(5018269290268418350, 4689310523134119582)",
+        "clipsInfo": [
+          {
+            "startTime": 2.033333333333333,
+            "endTime": 6,
+            "apjsClipIdx": 0
+          }
+        ],
+        "keyFrameTrackInfo": []
+      },
+      {
+        "type": 0,
+        "apjsGuid": "Guid(4911012043299222237, 13877030271330105778)",
+        "clipsInfo": [
+          {
+            "startTime": 6.066666666666666,
+            "endTime": 9.333333333333332,
+            "apjsClipIdx": 0
+          }
+        ],
+        "keyFrameTrackInfo": []
+      }
+    ],
+    "trackHeaderWidth": 500,
+    "tracksExpandedArr": [
+      false,
+      false,
+      false
+    ],
+    "kFrameTrackHeaderLabels": [],
+    "version": "0.1.0",
+    "rttiType": "TimelineAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": true,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Resources\\BuiltinResource\\InternalPlugins\\TimelineDY\\PluginResource\\timeline.timeline",
+    "references": []
+  }
+]

@@ -1,0 +1,11 @@
+{
+    "version":"1.0",
+    "algorithm_name": "yunfu_fengying_liuchang",
+    "asset_path": "yunfu_fengying_liuchang/",
+    "script_path" : "yunfu_fengying_liuchang/yunfu_fengying_liuchang.js",
+    "min_sdk_version":{
+        "1128":"14.1.0",
+        "2329":"14.1.0",
+        "1180":"14.1.0"
+    }
+}

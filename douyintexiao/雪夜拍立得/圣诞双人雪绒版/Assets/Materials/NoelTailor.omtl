@@ -1,0 +1,141 @@
+{
+    "Shader": "NoelTailor",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        uniform sampler2D _MainTex;
+        uniform sampler2D u_Portrait;
+        uniform sampler2D u_Hair;
+        uniform sampler2D u_Cloth;
+        uniform sampler2D u_Cape;
+        uniform vec4 u_Bust;    // collar x,y from top-left px / shoulder span / screen-space slope
+        uniform vec4 u_Lines;   // waist x / face span / deer / mask live flag
+        uniform vec4 u_Peer;    // peer neck x,y / span / waist x
+        uniform vec4 u_Protect; // other face centre & radii
+        uniform vec4 u_Self;    // own face centre & radii
+        float safeFace(vec2 p,vec4 face){
+            if(face.z<1.0)return 1.0;
+            vec2 d=(p-face.xy)/max(face.zw,vec2(1.0));
+            return smoothstep(.90,1.075,dot(d,d));
+        }
+        float axisAt(vec2 p,vec2 neck,float waist,float span){
+            return mix(neck.x,waist,smoothstep(.08,1.05,(p.y-neck.y)/span));
+        }
+        vec4 applyClothes(highp vec2 uv){
+            vec2 p=vec2(uv.x*720.0,(1.0-uv.y)*1280.0);
+            float w=max(u_Bust.z,50.0);
+            float head=u_Lines.y;
+            float y0=p.y-u_Bust.y;
+            if(y0<-.27*w)return vec4(0.0);
+            float mid=axisAt(p,u_Bust.xy,u_Lines.x,w);
+            float dx=p.x-mid;
+            // The seam leans at the shoulders, straightening towards the waist.
+            float y=y0-dx*u_Bust.w*(1.0-smoothstep(.0,.62,y0/w));
+            float cut=.099609375+y/(1.5*w);
+            if(cut<-.07)return vec4(0.0);
+            float hem=.4231770833;
+            float reach=max(1.0,(.099609375+(1300.0-u_Bust.y)/(1.5*w)-hem)/(1.0-hem));
+            float v=cut<=hem?cut:hem+(cut-hem)/reach;
+            float weave=1.0+.072*smoothstep(.0,.32,v)-.082*smoothstep(.42,.70,v)+.083*smoothstep(.76,1.0,v);
+            float x=.5+dx/(w*weave);
+            float capY=.28125+2.0*y/w;
+            float garment=texture(u_Cloth,uv).r;
+            float body=texture(u_Portrait,uv).r;
+            float hair=texture(u_Hair,uv).r;
+            float maskActive=u_Lines.w;
+            float cloth=maskActive*smoothstep(.07,.65,garment);
+            float limit=mix(.515,.75,cloth);
+            if(abs(x-.5)>limit)return vec4(0.0);
+            // Edge extension lives only in *measured* original clothing, so a
+            // sleeve which is wider than the artwork cannot leave a black shirt seam.
+            float end=1.0-smoothstep(limit-.032,limit,abs(x-.5));
+            vec2 st=vec2(clamp(x,.005,.995),1.0-clamp(v,.002,.998));
+            vec4 fabric=texture(_MainTex,st);
+            vec4 fill=texture(_MainTex,vec2(clamp(x,.065,.935),1.0-clamp(v,.423,.998)));
+            float missing=cloth*smoothstep(-.19,-.045,y/w)*(1.0-fabric.a);
+            fabric.rgb=mix(fabric.rgb,fill.rgb,missing);
+            fabric.a=max(fabric.a,cloth*smoothstep(-.19,-.045,y/w));
+            // Collar and cape use the same transverse warp as the garment.
+            if(u_Lines.z>.5&&capY>=0.0&&capY<=1.0){
+                vec2 sc=vec2(.5+dx/(w*1.02),1.0-capY);
+                vec4 cape=texture(u_Cape,clamp(sc,vec2(.001),vec2(.999)));
+                cape.a*=1.0-smoothstep(.49,.50,abs(sc.x-.5));
+                fabric.rgb=mix(fabric.rgb,cape.rgb,cape.a);
+                fabric.a=max(fabric.a,cape.a);
+            }
+            float a=fabric.a*end;
+            // Reserve each person's own side of an overlapping two-person
+            // silhouette. A lower/nearer shoulder can occlude the upper one.
+            if(u_Peer.z>24.0){
+                float px=axisAt(p,u_Peer.xy,u_Peer.w,u_Peer.z);
+                float priority=clamp((u_Bust.y-u_Peer.y)/max(1.0,head),-1.0,1.0);
+                float ownD=abs(dx)/w;
+                float peerD=abs(p.x-px)/u_Peer.z;
+                float underShoulder=smoothstep(-.055,.055,(p.y-u_Peer.y)/u_Peer.z);
+                // Round near arm over far shoulder instead of splitting both
+                // torsos on a vertical halfway line. Underlap avoids pinholes.
+                float t=max((p.y-max(u_Bust.y,u_Peer.y))/min(w,u_Peer.z),0.0);
+                float bulge=.155*exp(-18.5*(t-.19)*(t-.19))+.049*smoothstep(.54,.79,t);
+                float favored=priority*(.105+bulge);
+                float cmp=peerD-ownD+favored;
+                float side=smoothstep(-.061,.020,cmp);
+                float cover=priority<-.1?.28:1.0;
+                a*=mix(1.0,side,underShoulder*cover);
+            }
+            // Preserve long hair and spatially reject both live faces. A
+            // shoulder may overhang the silhouette slightly where the fur lies.
+            float cap=smoothstep(.18,.38,y/w);
+            float person=smoothstep(.045,.64,max(body,garment));
+            // Give the new cape and collar their own coverage even where the
+            // old garment has a wide dark neckline. Retain arms at the hem.
+            float yoke=smoothstep(-.135,-.02,y/w)*(1.0-smoothstep(.135,.25,y/w));
+            float matte=max(mix(person,cloth,cap),cloth);
+            float insideSeam=1.0-smoothstep(.30,.52,abs(dx)/w);
+            matte=max(matte,.98*yoke*insideSeam*fabric.a);
+            a*=mix(1.0,matte,maskActive);
+            a*=1.0-.98*maskActive*smoothstep(.23,.89,hair);
+            a*=safeFace(p,u_Protect)*safeFace(p,u_Self);
+            return vec4(fabric.rgb,clamp(a,0.0,1.0));
+        }
+    #pragma end
+    void vertex() { gl_Position = vec4(attPosition.xy, 0.0, 1.0); v_uv = attTexcoord0; }
+    void fragment() { o_fragColor = applyClothes(v_uv); }
+---END a1

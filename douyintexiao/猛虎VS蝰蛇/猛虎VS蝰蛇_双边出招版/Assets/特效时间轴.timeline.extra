@@ -1,0 +1,91 @@
+[
+  {
+    "guid": {
+      "a": "5ad036f0-3674-0950-ac74-40d88e3ba4cb",
+      "b": ""
+    },
+    "extraType": "ResItemTimelineDY",
+    "name": "特效时间轴",
+    "timelineType": "EffectTimeline",
+    "isSelected": true,
+    "trackInfoArr": [
+      {
+        "type": 6,
+        "apjsGuid": "Guid(5341878500731878795, 15002505287276356773)",
+        "clipsInfo": [
+          {
+            "startTime": 0,
+            "endTime": 11.333333333333334,
+            "animationInDuration": 0,
+            "animationOutDuration": 0,
+            "animationLoopDuration": 0
+          }
+        ],
+        "keyFrameTrackInfo": [
+          {
+            "keyFrameTrackGuid": [
+              "Guid(5722630687548988528, 11009526668523586744)"
+            ],
+            "label": "text_text"
+          }
+        ]
+      },
+      {
+        "type": 0,
+        "apjsGuid": "Guid(4690364390750325619, 17485271575544187533)",
+        "clipsInfo": [
+          {
+            "startTime": 2.033333333333333,
+            "endTime": 6,
+            "apjsClipIdx": 0
+          }
+        ],
+        "keyFrameTrackInfo": [
+          {
+            "keyFrameTrackGuid": [
+              "Guid(5092904699292649614, 14672367732750207417)"
+            ],
+            "label": "image_opacity"
+          }
+        ]
+      },
+      {
+        "type": 0,
+        "apjsGuid": "Guid(5325108649113090065, 1352125789001891983)",
+        "clipsInfo": [
+          {
+            "startTime": 6.066666666666666,
+            "endTime": 9.333333333333332,
+            "apjsClipIdx": 0
+          }
+        ],
+        "keyFrameTrackInfo": [
+          {
+            "keyFrameTrackGuid": [
+              "Guid(5679974076440535146, 15921207315598006432)"
+            ],
+            "label": "image_opacity"
+          }
+        ]
+      }
+    ],
+    "trackHeaderWidth": 500,
+    "tracksExpandedArr": [
+      false,
+      false,
+      false
+    ],
+    "kFrameTrackHeaderLabels": [],
+    "version": "0.1.0",
+    "rttiType": "TimelineAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": true,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Resources\\BuiltinResource\\InternalPlugins\\TimelineDY\\PluginResource\\timeline.timeline",
+    "references": []
+  }
+]

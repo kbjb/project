@@ -1,0 +1,24 @@
+[
+  {
+    "guid": {
+      "a": "074c1fd8-f4dc-efee-f60e-7d115cbd0127",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "像素化",
+    "version": "0.5.0",
+    "rttiType": "Material",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7390350822476972095",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7390350822476972095\\材质\\像素化.omtl",
+    "references": [],
+    "skinObjGuid": "Guid(5480246875047413353, 4622230916269354636)",
+    "currAuslVersion": "1.0.0"
+  }
+]

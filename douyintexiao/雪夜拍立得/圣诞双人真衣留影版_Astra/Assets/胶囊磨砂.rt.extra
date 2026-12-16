@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "cf148e77-8765-4e35-abb6-0fe2804005dc",
+      "b": ""
+    },
+    "extraType": "ResItemRenderTexture",
+    "name": "胶囊磨砂",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Plugins\\BasicComponents@1.0.38\\resources\\assets\\rt\\Render Texture.rt",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000004b",
+        "propertyName": "inputTexture"
+      }
+    ]
+  }
+]

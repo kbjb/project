@@ -1,0 +1,21 @@
+[
+  {
+    "guid": {
+      "a": "e4a65813-f4dc-4fd2-9a0d-1f667ae95d08",
+      "b": ""
+    },
+    "extraType": "JSAssetCaptureFrame",
+    "name": "NoelWardrobeRaw",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版\\Assets\\NoelWardrobeRaw.oCaptureFrameJSA",
+    "references": []
+  }
+]

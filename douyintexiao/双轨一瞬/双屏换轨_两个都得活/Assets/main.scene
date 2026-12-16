@@ -1,0 +1,198 @@
+%YAML 1.1
+--- !Scene &1
+name: !<str> ""
+guid: {a: 7875085725817850609, b: 329766013828765107}
+editSceneGuid: {a: 0, b: 0}
+calibrateVer: !<str> V5
+entities:
+  - __class: Entity
+    name: !<str> Game
+    guid: {a: 4934680421397015561, b: 205197226143666354}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 2}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4771270474119045252, b: 11813781266224056977}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 8001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Other
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> 双屏换轨
+    guid: {a: 5685782363638484870, b: 10095160651688618172}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: DynamicComponent
+        name: !<str> GameComponent
+        guid: {a: 5134744996162089741, b: 9528910102964499898}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5316109915565755750, b: 9291996505441914292}
+          properties:
+            __class: Map
+            __gamePlayLiveKeys: !<str> "[\"standbyText\"]"
+            audio:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 5045527772782102099, b: 6707801341423697836}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 4624794531422949512, b: 14869858742027199620}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> GameAudio
+                  effectEnabled: false
+                  effectNodesJson: !<str> "[]"
+                  innerRecordingEnabled: true
+                  micBeat: false
+                  micEffectEnabled: false
+                  micEffectNodesJson: !<str> "[]"
+                  micKeyword: false
+                  micPitch: false
+                  micSoundEvent: false
+                  micVolume: false
+                  musicBeat: false
+                  musicOnset: false
+                  musicPitch: false
+                  musicSpectrum: false
+                  musicVolume: false
+            hostBusinessLine: !<str> DYEH
+            launchFile: !<str> agame-core.js
+            standbyText: !<str> 开拍后点屏，两人同时换轨
+        enabled: true
+        className: !<str> GameComponent
+    layer: 0
+  - __class: Entity
+    name: !<str> 摄像机
+    guid: {a: 4818484436514482573, b: 18267283526278558650}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5549659106404557323, b: 10294167264399261084}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: RENDERQUEUE_AND_DEPTH
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+visible: true
+config:
+  __class: Map
+  APJSSystemList: !<str> GameAPJSLifecycleSystem
+  RTInputDeferredCopy: true
+msaa:
+  __class: MSAAMode
+  value: _4X
+jsScriptSystems:
+  - !<str> js/AmazingProRuntime.js
+  - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/Graph/GraphSystem.js
+  - !<str> js/JSAssetSystem.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+enableMultiTouch: false
+enableLightMultiPass: false
+pixelLightCount: 4
+resourceRendererType:
+  __class: RendererType
+  value: Auto
+--- !Transform &2
+name: !<str> ""
+guid: {a: 5709426548711487996, b: 12506422050893526441}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 4706028711403793004, b: 14550769718410607794}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5431674457595531036, b: 16151897291650318474}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic

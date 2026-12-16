@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "848c266f-5549-77a7-782e-e999e17be63a",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderHLSL5",
+    "expandInPanel": false,
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "objGuid": ""
+  }
+]

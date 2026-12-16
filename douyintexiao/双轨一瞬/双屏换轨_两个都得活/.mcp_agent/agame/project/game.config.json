@@ -1,0 +1,88 @@
+{
+  "renderMode": "wk",
+  "gameDescription": {
+    "gameName": "双屏换轨",
+    "gameIntro": "一指换两轨，不要救了上屏撞了下屏。18秒逃离27道闸。",
+    "orientation": "portrait",
+    "thirdPartyLibraries": []
+  },
+  "presentation": {
+    "background": 15068660,
+    "cameraBackground": false,
+    "toneMapping": "pbr-neutral",
+    "exposure": 2.19,
+    "whitePoint": 1.13,
+    "pixelRatio": 1,
+    "shadows": false,
+    "shadowRadius": 6,
+    "shadow": {
+      "radius": 4.5,
+      "intensity": 0.71,
+      "opacity": 0.3
+    },
+    "lighting": {
+      "key": {
+        "intensity": 1.64,
+        "color": 16776954,
+        "position": [
+          -2.82,
+          15,
+          11.08
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "environment": {
+      "path": "assets/textures/equirectangular/default.pmrem.rgb9e5.agpm.bin",
+      "intensity": 1.36,
+      "rotationY": 0.40142572795869574
+    }
+  },
+  "gamePlayConfig": {
+    "standbyText": {
+      "updateMode": "live",
+      "type": "string",
+      "value": "开拍后点屏，两人同时换轨",
+      "displayName": "待机提示"
+    }
+  },
+  "experienceContract": {
+    "progressionPolicy": "objective_progress",
+    "recoveryPolicy": "restart_round",
+    "sessionEndPolicy": "terminal_on_rule"
+  },
+  "runtimeSmoke": {
+    "successOutcome": "clear",
+    "actions": []
+  },
+  "openCamera": false,
+  "dependencyInput": {
+    "device": {
+      "capabilities": [
+        "touch"
+      ]
+    },
+    "algorithm": {
+      "capabilities": []
+    },
+    "audio": {
+      "capabilities": [],
+      "options": {},
+      "sources": {
+        "music": {
+          "options": {
+            "inner_recording": "true"
+          }
+        }
+      }
+    }
+  },
+  "preview": {
+    "width": 720,
+    "height": 1280
+  }
+}

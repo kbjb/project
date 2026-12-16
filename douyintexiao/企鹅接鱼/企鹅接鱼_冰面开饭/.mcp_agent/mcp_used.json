@@ -1,0 +1,18 @@
+{
+  "used": true,
+  "committed_import_ids": [],
+  "content_features": [
+    "MCP",
+    "MCP_Agent_chatgpt",
+    "MCP_AGame"
+  ],
+  "tools": {
+    "agame_production": 6,
+    "project_plan": 7,
+    "save_project": 2,
+    "interact_by_dsl": 7,
+    "get_script_logs": 7,
+    "project_status": 4,
+    "describe_project": 2
+  }
+}

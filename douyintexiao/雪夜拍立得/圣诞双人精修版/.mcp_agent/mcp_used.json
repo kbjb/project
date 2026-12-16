@@ -1,0 +1,29 @@
+{
+  "used": true,
+  "committed_import_ids": [],
+  "content_features": [
+    "MCP",
+    "MCP_Agent_chatgpt",
+    "MCP_Agent_codex",
+    "MCP_Agent_dot"
+  ],
+  "tools": {
+    "project_plan": 32,
+    "describe_project": 2,
+    "edit_by_dsl": 66,
+    "get_scene": 9,
+    "list_resources": 19,
+    "inspect": 75,
+    "query_knowledge": 10,
+    "get_current_preview_video": 56,
+    "list_preview_videos": 9,
+    "capture_preview": 2,
+    "interact_by_dsl": 57,
+    "get_script_logs": 54,
+    "save_project": 8,
+    "run_otsc_check": 9,
+    "set_preview_video": 46,
+    "project_status": 17,
+    "validate_omtl": 10
+  }
+}

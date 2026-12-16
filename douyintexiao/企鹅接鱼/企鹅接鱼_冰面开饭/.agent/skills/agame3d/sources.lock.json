@@ -1,0 +1,95 @@
+{
+  "source": "agame-skills-core",
+  "commit": "f96d40a10314ff59b553f6d2a076fe5e6c59f5b0",
+  "integration": "agame3d/SKILL.md is the only 3D AGame entry and owns four-stage orchestration and host-specific overrides. agame-*-skill descriptions are rewritten to AGame scope because they are only read through the entry; bodies keep upstream text except adaptedFiles. Blender uses setupAGame probe_model/generate_model and additionally supports tested Blender 5.1.0.",
+  "runtimeOverrides": {
+    "source": "AGameRuntime 1275352824a1cb3e9e18132609fd3187eb9cf8d7; production legacy.dy core with JS RA factory loader, 2026-11-02",
+    "agame-core.js": "sha256:a4b33a9aa9b264b298e5b7ae56fe83556e131bda1a4b8469fa089cfad89bcc54",
+    "libs/agame-adapter.js": "sha256:b3b69e85ebe14d26e430e571d63411e00fa15b0b310d59769777b024d3d1d446",
+    "three": "Keep the existing host-adapted r186; RGB9E5 CubeUV uses height=4*faceSize.",
+    "pmrem": "Agent asset delivery uses an in-process TypeScript CPU baker matching shipped r186 CubeUV/GGX256 with implicit equirectangular mip sampling; UltraHDR JPEG decoding reuses existing sharp, Radiance RGBE is decoded in TypeScript. Source bytes, baker version and sharp versions key the validated cache. PrecomputedPMREMLoader validates packets and loads through the host filesystem.",
+    "jsRa": {
+      "schemaVersion": 1,
+      "groups": [
+        {
+          "group": "common",
+          "fingerprint": "ccadc3a93e1e01e00f03216384ae878d03ccd9a407124f0256a6e0b496a2c06f",
+          "resourceId": "7706457404023504959",
+          "scripts": [
+            {
+              "file": "agame-adapter.js",
+              "logicalName": "agame-adapter.js",
+              "sourceSha256": "b3b69e85ebe14d26e430e571d63411e00fa15b0b310d59769777b024d3d1d446"
+            },
+            {
+              "file": "agame-core.js",
+              "logicalName": "sdk.js",
+              "sourceSha256": "705b159e85c8897706aafc369d7f763ff5e4287237dbdd3845dfdc5899b7067a"
+            }
+          ]
+        },
+        {
+          "group": "three",
+          "fingerprint": "4b65ddbd92a8f753efc8767d9a337ab4d57a4a56339fb5b8c5ed6d9a526ab270",
+          "resourceId": "7701309047030415379",
+          "scripts": [
+            {
+              "file": "cannon.js",
+              "logicalName": "cannon.js",
+              "sourceSha256": "194a814fb00c200e2b45013c0cf3cd0c2a20cd780619171e243c3ca8910ddac1"
+            },
+            {
+              "file": "three.js",
+              "logicalName": "three.js",
+              "sourceSha256": "21b26ef6dc275f4d3e5407b24e7fd50e22859a7aadf16eefc7e31b6ac6e884d9"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "packages": {
+    "skills/development/agame-design-skill": "agame-design-skill",
+    "skills/development/agame-reference-analysis-skill": "agame-reference-analysis-skill",
+    "skills/development/agame-input-control-skill": "agame-input-control-skill",
+    "skills/development/agame-game-ui-skill": "agame-game-ui-skill",
+    "skills/development/agame-visual-concept-skill": "agame-visual-concept-skill",
+    "skills/asset/agame-asset-blender-skill": "agame-asset-blender-skill"
+  },
+  "referenceCopies": {
+    "skills/engine/agame-engine-threejs-skill/references": "engine/threejs-reference"
+  },
+  "adaptedFiles": [
+    "agame-asset-blender-skill/package.json",
+    "agame-asset-blender-skill/references/environment.md",
+    "agame-asset-blender-skill/references/materials.md",
+    "agame-asset-blender-skill/references/request-contract.md",
+    "agame-asset-blender-skill/scripts/blender-runtime.cjs",
+    "agame-asset-blender-skill/scripts/build_asset.py",
+    "agame-asset-blender-skill/skill.json",
+    "agame-asset-blender-skill/SKILL.md",
+    "agame-design-skill/references/asset-composition.md",
+    "agame-design-skill/references/design-contract.md",
+    "agame-design-skill/references/iteration-impact.md",
+    "agame-design-skill/SKILL.md",
+    "agame-game-ui-skill/SKILL.md",
+    "agame-input-control-skill/SKILL.md",
+    "agame-reference-analysis-skill/references/temporal-evidence.md",
+    "agame-reference-analysis-skill/SKILL.md",
+    "agame-visual-concept-skill/SKILL.md",
+    "engine/threejs-reference/animation-and-simulation.md",
+    "engine/threejs-reference/development-sources.md",
+    "engine/threejs-reference/official-index.md",
+    "engine/threejs-reference/ui.md"
+  ],
+  "omittedFiles": [
+    "agame-game-ui-skill/agents/openai.yaml",
+    "agame-game-ui-skill/assets/fonts/",
+    "agame-asset-blender-skill/test/",
+    "engine/threejs-reference/project-template.md",
+    "engine/threejs-reference/rapier-integration-starter.md",
+    "engine/threejs-reference/react-three-fiber-starter.md",
+    "engine/threejs-reference/react-three-fiber.md",
+    "engine/threejs-reference/threejs-vanilla-starter.md"
+  ]
+}

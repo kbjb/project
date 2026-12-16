@@ -1,0 +1,82 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 4661766711962617230, b: 10343035925005324975}
+entities:
+  - __class: Entity
+    name: !<str> 像素化
+    guid: {a: 5615018390557640562, b: 13849628338276882096}
+    selfvisible: true
+    components:
+      - {localId: 47}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 4938240854111143586, b: 2519218811834904251}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+      - __class: DynamicComponent
+        name: !<str> PostProcess
+        guid: {a: 5388988442787562249, b: 3689652052409596325}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5066693516176652894, b: 246065645464529339}
+          properties:
+            __class: Map
+            custom:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 4861164313706285283, b: 16427980818324143280}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 5747513813028557257, b: 15530902603025649311}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> Custom
+                  _material: {localId: 1, path: 074c1fd8-f4dc-efee-f60e-7d115cbd0127--074c1fd8-f4dc-efee-f60e-7d115cbd0127.material}
+                  enabled: true
+                  pCustomMesh: {localId: 1, path: 00000000-0000-0000-0000-0000001234ff}
+        enabled: true
+        className: !<str> PostProcess
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &47
+name: !<str> ""
+guid: {a: 5071689732660628419, b: 4729009317590673052}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+mobility:
+  __class: Mobility
+  value: Dynamic

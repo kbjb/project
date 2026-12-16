@@ -1,0 +1,259 @@
+{
+    "Shader": "NoelFallback",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+
+        uniform float u_Mode;
+        uniform float u_FlipV;
+        float sdEllipse(vec2 p,vec2 c,vec2 r){
+            return (length((p-c)/r)-1.0)*min(r.x,r.y);
+        }
+        float sdLine(vec2 p,vec2 a,vec2 b,float r){
+            vec2 d=b-a;float t=clamp(dot(p-a,d)/max(dot(d,d),1e-5),0.0,1.0);
+            return length(p-a-t*d)-r;
+        }
+        float hash21(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453123);}
+        float n2(vec2 v){
+            vec2 i=floor(v),f=fract(v);f=f*f*(3.0-2.0*f);
+            return mix(mix(hash21(i),hash21(i+vec2(1,0)),f.x),
+                       mix(hash21(i+vec2(0,1)),hash21(i+1.0),f.x),f.y);
+        }
+        float mask(float d,float k){return 1.0-smoothstep(-k,k,d);}
+        vec4 over(vec4 base,vec3 rgb,float opacity){
+            float op=clamp(opacity,0.0,1.0),a=op+base.a*(1.0-op);
+            return vec4((rgb*op+base.rgb*base.a*(1.0-op))/max(a,0.0001),a);
+        }
+        vec3 velvet(vec2 p,float female){
+            float phi=2.0*3.14159*(3.1*p.x+0.10*sin(12.0*p.x+1.2*p.y)+0.1*p.y);
+            float folds=.48+.33*cos(phi)+.10*sin(phi*1.89+1.1*p.y);
+            float fiber=.54*n2(p*vec2(330,150))+.46*n2(p*vec2(75,49));
+            float edge=1.0-.45*pow(abs(p.x-.50)*2.0,1.55);
+            vec3 c=mix(vec3(.155,.022,.059),vec3(.55,.080,.178),female*.34+.37);
+            vec3 glow=mix(vec3(.58,.089,.158),vec3(.69,.145,.302),female);
+            return mix(c,glow,clamp(folds*edge+.067*(fiber-.5),0.0,1.0));
+        }
+        vec3 fur(vec2 p,float shade){
+            float a=n2(p*vec2(164,145)),b=n2(p*vec2(37,37));
+            float snow=clamp(.50+.40*b+.18*a-.27*shade,0.0,1.0);
+            return mix(vec3(.63,.49,.38),vec3(.99,.935,.835),snow);
+        }
+        vec3 gold(float u){return mix(vec3(.32,.162,.067),vec3(.92,.737,.394),clamp(u,0.0,1.0));}
+        vec4 starField(vec2 p){
+            vec4 a=vec4(0);
+            for(int i=0;i<3;i++){
+                float f=float(i);vec2 c=vec2(.24+.25*f,.60-.155*sin(f*1.35));
+                vec2 q=abs((p-c)*vec2(1.0,.58));float r=.080-.015*f;
+                float d=pow(q.x/r,.56)+pow(q.y/r,.56)-1.0;
+                a=over(a,vec3(.99,.78,.46),(1.0-smoothstep(-.1,.12,d))*(.78-.14*f));
+                a=over(a,vec3(.99,.87,.64),exp(-dot(q,q)*720.0)*.22);
+            }
+            return a;
+        }
+        vec4 antlers(vec2 p){
+            vec4 a=vec4(0);
+            vec2 q=vec2(p.x<.5?p.x:1.0-p.x,p.y);
+            float d=sdLine(q,vec2(.24,.75),vec2(.28,.51),.047);
+            d=min(d,sdLine(q,vec2(.28,.51),vec2(.22,.36),.041));
+            d=min(d,sdLine(q,vec2(.22,.36),vec2(.19,.17),.032));
+            d=min(d,sdLine(q,vec2(.22,.38),vec2(.13,.30),.034));
+            d=min(d,sdLine(q,vec2(.24,.44),vec2(.31,.27),.032));
+            d=min(d,sdLine(q,vec2(.27,.52),vec2(.36,.38),.025));
+            float f=n2(q*vec2(148,177))-.5;
+            a=over(a,mix(vec3(.43,.234,.114),vec3(.93,.698,.444),clamp(.60+.15*sin(p.y*25.0)+f*.30,0.0,1.0)),mask(d+f*.004,.007));
+            float ear=sdEllipse(q,vec2(.163,.665),vec2(.106,.133));
+            a=over(a,mix(vec3(.32,.040,.107),vec3(.76,.26,.34),n2(p*75.0)),mask(ear+f*.007,.008));
+            float bead=min(sdEllipse(q,vec2(.24,.72),vec2(.030,.038)),
+                           sdEllipse(q,vec2(.28,.678),vec2(.024,.033)));
+            a=over(a,mix(vec3(.48,.030,.069),vec3(.94,.24,.25),n2(q*46.0)),mask(bead,.006));
+            float band=abs(p.y-(.828+.115*pow(abs(p.x-.5)*2.0,1.65)))-.035;
+            float bandX=abs(p.x-.5)-.373;
+            a=over(a,velvet(p,.9),mask(max(band,bandX),.009));
+            a=over(a,gold(.77),mask(max(abs(band+.006)-.004,bandX),.003)*.74);
+            float frost=mask(d+.01,.005)*smoothstep(.81,.98,n2(q*110.0))*(1.0-smoothstep(.20,.48,p.y));
+            return over(a,vec3(.85,.912,1.0),frost*.46);
+        }
+        vec4 bell(vec2 p){
+            vec4 a=vec4(0);
+            float d=min(sdEllipse(p,vec2(.50,.59),vec2(.245,.31)),sdEllipse(p,vec2(.50,.33),vec2(.09,.109)));
+            float shade=.48+.32*sin(12.0*p.x-2.9)+.07*sin(42.0*p.y);
+            a=over(a,gold(shade),mask(d,.018));
+            a=over(a,vec3(.32,.156,.065),mask(max(abs(p.y-.665)-.019,abs(p.x-.5)-.215),.012)*.7);
+            a=over(a,gold(.92),mask(sdEllipse(p,vec2(.414,.49),vec2(.032,.102)),.012)*.51);
+            return a;
+        }
+        vec4 garment(vec2 p,float female,float cape){
+            vec4 a=vec4(0);
+            float x=abs(p.x-.5),y=p.y;
+            float shoulder= .091+.135*smoothstep(.083,.47,x);
+            if(cape<.5) shoulder=.102-.052*smoothstep(.013,.272,x)+.204*smoothstep(.263,.529,x);
+            float span=.485-.018*smoothstep(.38,1.0,y);
+            float n=n2(p*vec2(130,170))-.5;
+            float base=max(x-span,shoulder-y);
+            if(cape>.5) base=max(base,y-(.78+.153*smoothstep(.025,.45,x)));
+            a=over(a,velvet(p,female),mask(base+n*.003,.013));
+            float neckCurve=.115+.188*(1.0-smoothstep(.086,.458,x));
+            float collar=abs(y-neckCurve)-mix(.103,.073,female);
+            float inner=sdEllipse(p,vec2(.50,.029),vec2(.183,.097));
+            collar=max(max(collar,-inner),x-.454);
+            if(cape<.5){
+                // Full-length screen mesh: use collar at 153/1536, and let
+                // the separate cape own the white trim on the deer garment.
+                float edge=.137-.084*smoothstep(.012,.277,x);
+                collar=max(abs(y-edge)-.039,x-.311);
+                if(female>.5)collar=1.0;
+            }
+            if(cape>.5){
+                float hem=abs(y-(.765+.157*smoothstep(.025,.45,x)))-.033;
+                collar=min(collar,max(hem,x-.455));
+            }
+            a=over(a,vec3(.21,.099,.085),mask(collar-.019+n*.008,.02)*.38);
+            a=over(a,fur(p,smoothstep(-.10,.06,collar)),mask(collar+n*.007,.006));
+            float placketW=mix(.065,.043,female);
+            float placket=max(x-placketW,.139-y);
+            if(cape<.5) a=over(a,fur(p,0.25+x*.92),mask(placket+n*.007,.006));
+            if(cape>.5){
+                float d=min(sdEllipse(p,vec2(.402,.492),vec2(.109,.083)),sdEllipse(p,vec2(.598,.492),vec2(.109,.083)));
+                d=min(d,min(sdLine(p,vec2(.475,.515),vec2(.386,.708),.036),sdLine(p,vec2(.525,.515),vec2(.593,.708),.037)));
+                a=over(a,gold(.71+.24*sin(p.y*51.0)*sin(p.x*67.0)),mask(d,.007));
+                a=over(a,gold(.94),mask(sdEllipse(p,vec2(.5,.493),vec2(.055,.065)),.008));
+            }else {
+                for(int i=0;i<5;i++){
+                    vec2 c=vec2(.5,.238+.164*float(i));
+                    float d=sdEllipse(p,c,vec2(.030,.020));
+                    a=over(a,gold(.72+.17*sin(75.0*p.x-62.0*p.y)),mask(d,.004));
+                    a=over(a,vec3(.35,.23,.107),mask(abs(d+.004)-.0016,.0017)*.77);
+                }
+            }
+            return a;
+        }
+        vec4 hat(vec2 p){
+            vec4 a=vec4(0);
+            float bump=sdEllipse(p,vec2(.433,.573),vec2(.359,.431));
+            float d=min(bump,sdLine(p,vec2(.621,.302),vec2(.829,.540),.101));
+            d=min(d,sdLine(p,vec2(.834,.539),vec2(.917,.727),.046));
+            float wave=n2(p*vec2(151,190))-.5;
+            float top=.28+.03*sin((p.x-.21)*5.2);
+            a=over(a,velvet(vec2(p.x+sin(p.y*3.14)*.08,p.y),.48),mask(max(d,p.y-.81)+wave*.004,.008));
+            float y=.839+.101*pow(abs(p.x-.465)*1.8,1.7);
+            float brim=max(abs(p.x-.459)-.378,abs(p.y-y)-.079);
+            a=over(a,vec3(.26,.163,.131),mask(brim-.009,.029)*.28);
+            a=over(a,fur(p,smoothstep(top,1.0,p.y)),mask(brim+wave*.009,.008));
+            float t=mask(abs(p.y-(y-.074))-.016,.006)*smoothstep(.79,.98,n2(p*vec2(148,92)));
+            return over(a,vec3(.92,.960,1.0),t*mask(abs(p.x-.459)-.39,.008)*.42);
+        }
+        vec4 glasses(vec2 p){
+            vec2 q=vec2(p.x<.5?p.x:1.0-p.x,p.y);
+            float d=sdEllipse(q,vec2(.269,.49),vec2(.158,.356));
+            vec4 a=over(vec4(0),vec3(.93,.89,.80),mask(d,.011)*.074);
+            float glint=mask(sdLine(q,vec2(.155,.43),vec2(.273,.285),.007),.013)*mask(d,.015);
+            a=over(a,vec3(1,.96,.83),glint*.14);
+            float bridge=sdLine(p,vec2(.423,.465),vec2(.577,.465),.0065);
+            float arms=sdLine(q,vec2(.111,.51),vec2(.016,.445),.005);
+            float g=min(min(abs(d)-.0046,bridge),arms);
+            return over(a,gold(.64+.15*cos(p.y*19.0)),mask(g,.0032)*.94);
+        }
+        vec4 brow(vec2 p,float solid){
+            float y=.505-.17*sin(clamp(p.x,0.0,1.0)*3.14159);
+            float taper=smoothstep(.06,.29,p.x)*(1.0-smoothstep(.88,1.0,p.x));
+            float fog=exp(-pow((p.y-y)*5.35,2.0))*taper;
+            if(solid<.5)return vec4(.72,.837,.976,fog*.22);
+            vec4 a=vec4(0);
+            for(int i=0;i<23;i++){
+                float f=float(i);float r=hash21(vec2(f,6.1));
+                float x=.13+.78*pow(hash21(vec2(f,1.03)),.68);
+                float k=.010+.013*hash21(vec2(f,2.31));
+                vec2 q=abs((p-vec2(x,.505-.17*sin(x*3.14159)+(r-.5)*.40))*vec2(1.0,.42));
+                float d=max(q.x*.80+q.y*.52,q.y+(q.x-.38*q.y)*.33)-k;
+                float m=mask(d,k*.35)*smoothstep(.125,.58,x)*(.29+.44*r)*(1.0-smoothstep(.91,.985,x));
+                a=over(a,mix(vec3(.57,.72,.89),vec3(.95,.98,1.0),r),m);
+            }
+            return a;
+        }
+        vec4 tree(vec2 p){
+            vec4 a=vec4(0);
+            float edge=.48-abs(p.x-.5);
+            float l=0.0;
+            for(int i=0;i<24;i++){
+                float f=float(i),side=i<12?0.0:1.0;
+                float y=.12+.82*hash21(vec2(f,16.5));
+                float x=.08+.17*hash21(vec2(f,22.6))*(.35+.65*y);
+                vec2 q=(p-vec2(mix(x,1.0-x,side),y))*vec2(1.0,1.55);
+                float r=.012+.047*hash21(vec2(f,17.8));
+                float t=exp(-dot(q,q)/(r*r))*(.24+.50*hash21(vec2(f,23.8)));
+                a=over(a,mix(vec3(.99,.49,.17),vec3(1.0,.83,.49),hash21(vec2(f,38.5))),t);
+            }
+            return a;
+        }
+        vec4 ApplyPostFX(highp vec2 uv){
+            vec2 p=vec2(uv.x,mix(1.0-uv.y,uv.y,step(.5,u_FlipV)));
+            float mode=floor(u_Mode+.25);
+            if(mode<.5){
+                vec2 q=(p-.5)*vec2(1.0,1.21);
+                return vec4(.82,.284,.357, .73*exp(-19.0*dot(q,q))*(1.0-smoothstep(.42,.49,length(q))));
+            }
+            if(mode<1.5)return starField(p);
+            if(mode<2.5)return antlers(p);
+            if(mode<3.5)return bell(p);
+            if(mode<4.5)return garment(p,1.0,1.0);
+            if(mode<5.5)return hat(p);
+            if(mode<6.5){
+                float d=sdEllipse(p,vec2(.50,.50),vec2(.400,.399));
+                return vec4(fur(p,.54*p.y),mask(d+(n2(p*125.0)-.5)*.023,.018));
+            }
+            if(mode<7.5)return glasses(p);
+            if(mode<8.5)return garment(p,1.0,0.0);
+            if(mode<9.5)return garment(p,0.0,0.0);
+            if(mode<10.5)return brow(p,0.0);
+            if(mode<11.5)return brow(p,1.0);
+            if(mode<12.5){
+                vec2 q=(p-.5)*vec2(.85,1.32);
+                return vec4(.16,.089,.078,.47*exp(-19.0*dot(q,q))*(1.0-smoothstep(.40,.51,length(q))));
+            }
+            if(mode<13.5)return tree(p);
+            vec2 v=abs(p-.5)-vec2(.398,.425);float d=length(max(v,0.0))+min(max(v.x,v.y),0.0);
+            return vec4(.02,.027,.068,.56*(1.0-smoothstep(-.008,.062,d)));
+        }
+
+    #pragma end
+    void vertex() { gl_Position = vec4(attPosition.xy, 0.0, 1.0); v_uv = attTexcoord0; }
+    void fragment() { o_fragColor = ApplyPostFX(v_uv); }
+---END a1

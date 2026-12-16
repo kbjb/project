@@ -1,0 +1,89 @@
+{
+    "Shader": "DoubleFilters",
+    "RenderQueue": 2000,
+    "API": "",
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthWriteEnable": "On",
+            "BlendMode": "Normal",
+            "ZTest": "LessEqual",
+            "BlendModeOptions": [
+                "Normal"
+            ]
+        }
+    ]
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+    $双色卡滤镜$
+    _InputTexture (纹理, 2D) = "Default_Final_Render_Output"
+    _BGFilterTex (背景滤镜, 2D) = "苹果Odd/filter_bg (1).png"
+    _BGFilterIntensity (背景滤镜强度, Range(0.000000, 1.000000)) = 0.700000
+    _SkinFilterTex (皮肤滤镜, 2D) = "苹果Odd/filter_skin (1).png"
+    _SkinFilterIntensity (皮肤滤镜强度, Range(0.000000, 1.000000)) = 0.800000
+    _SegMask (分割遮罩, 2D) = "苹果Odd/双色卡滤镜/纹理/皮肤抠图纹理.OSegmentationJSA"
+
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    // ======== Attributes: attributes in vertex shader ========
+    #pragma input attributes
+        in highp vec3 attPosition;
+        in highp vec2 attTexcoord0;
+    #pragma end
+
+
+    // ======== Varyings: outputs of vertex shader, inputs for fragment shader ========
+    #pragma varying varyings
+        highp vec2 uv0;
+    #pragma end
+
+    // ======== Output: output targets in fragment shader ========
+    #pragma output targets
+        out mediump vec4 o_fragColor;
+    #pragma end
+
+    // ======== Vertex stage section in vertex shader ========
+    #pragma vs attributes varyings
+        precision mediump float;
+    #pragma end
+
+    // Fragment stage section in fragment shader
+    #pragma fs varyings targets
+    #include "Packages/IEShader/Inc/IEIncHeader.glsl"
+        precision mediump float;
+        uniform sampler2D _InputTexture;
+        uniform sampler2D _BGFilterTex; 
+        uniform sampler2D _SkinFilterTex;
+        uniform sampler2D _SegMask;
+        uniform float _BGFilterIntensity;
+        uniform float _SkinFilterIntensity;
+    #pragma end
+
+    // Entry function in vertex shader, must match "void vertex()"
+    void vertex() 
+    {
+        vec4 homogeneousPos = vec4(attPosition.xy, 0.0, 1.0);
+        uv0 = attTexcoord0;
+        gl_Position = homogeneousPos;
+    }
+
+    // Entry function in fragment shader, must match "void fragment()"
+    void fragment() 
+    {       
+        vec4 inputCol = texture(_InputTexture, uv0);
+        vec4 filterCol1 = applyLut512(_BGFilterTex, inputCol, _BGFilterIntensity);
+        vec4 filterCol2 = applyLut512(_SkinFilterTex, inputCol, _SkinFilterIntensity);
+        float segMask = texture(_SegMask, uv0).r;
+        o_fragColor = mix(filterCol1, filterCol2, segMask);
+    }
+
+---END a1

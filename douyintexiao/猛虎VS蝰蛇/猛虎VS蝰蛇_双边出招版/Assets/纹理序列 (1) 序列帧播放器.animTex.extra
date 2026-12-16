@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "b0d2b6ed-a4d6-2ea0-cd9f-ddb62e91a2a9",
+      "b": ""
+    },
+    "extraType": "ResItemAnimatedTexture",
+    "name": "纹理序列 (1) 序列帧播放器",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\CacheDir\\CrossProjCopy\\copy (1)\\Assets\\纹理序列 (1) 序列帧播放器.animTex",
+    "references": [
+      {
+        "guid": "d37f98ca-a9b6-37ec-57f9-1a9c2833b439",
+        "propertyName": "textureSequence"
+      }
+    ]
+  }
+]

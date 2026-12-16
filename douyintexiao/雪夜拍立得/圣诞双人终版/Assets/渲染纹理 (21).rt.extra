@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "0e1ffbc9-d5c0-344b-f445-83a599cfcf1b",
+      "b": ""
+    },
+    "extraType": "ResItemRenderTexture",
+    "name": "渲染纹理 (21)",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Plugins\\BasicComponents@1.0.38\\resources\\assets\\rt\\Render Texture.rt",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000004b",
+        "propertyName": "inputTexture"
+      }
+    ]
+  }
+]

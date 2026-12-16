@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "39d0a6c5-a2e3-57c7-6259-a63b130dc78f",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "眼头高光",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7504723839012831241",
+    "resourceFilePath": "C:\\Users\\PC\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7504723839012831241\\纹理\\眼头高光.png",
+    "references": []
+  }
+]

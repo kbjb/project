@@ -1,0 +1,9 @@
+{
+  "taskId": "45e73d9e-8ad4-44fe-b955-4bff5337ca70",
+  "compiled": true,
+  "packagePath": "C:\\Users\\dream\\Downloads\\企鹅接鱼_冰面开饭\\.mcp_agent\\agame\\project\\dist\\agame.gamebundle",
+  "digest": "ae5961038913aa82c95b7efdbbc38930459a8f1ca5c8d59d92d23cde3d068f10",
+  "compilerVersion": "5.9.3",
+  "acceptance": "not_run",
+  "next": "用本次 taskId 和 digest 导入或更新。预览重载后，按需用 interact_by_dsl 截图或验证交互。"
+}

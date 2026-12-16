@@ -1,0 +1,77 @@
+{
+  "success": true,
+  "manifest_path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Gray-1213-202850\\Gray.keyframes.json",
+  "pages": [
+    {
+      "path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Gray-1213-202850\\Gray.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 31264,
+      "width": 572,
+      "height": 524,
+      "frame_count": 2,
+      "timestamps_seconds": [
+        0,
+        0.233333
+      ]
+    }
+  ],
+  "frame_count": 2,
+  "duration_seconds": 1.966992,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 2,
+  "schema_version": 2,
+  "video_path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Gray-1213-202850\\Gray.mp4",
+  "timestamps_seconds": [
+    0,
+    0.233333
+  ],
+  "frame_markers": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "560b1d10-43b0-4b8e-97f9-12240b64af3d",
+      "offset_ms": 0,
+      "end_offset_ms": 8,
+      "success": true,
+      "target_seconds": 0.2059055541016608,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 0.233333
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "560b1d10-43b0-4b8e-97f9-12240b64af3d",
+      "offset_ms": 0,
+      "end_offset_ms": 8,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "5cfe1098-8653-4b7e-8a75-e19b785c1692",
+      "offset_ms": 8,
+      "end_offset_ms": 1962,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "14a6b517-2cc5-4142-861a-90da52c53d20",
+      "offset_ms": 1978,
+      "end_offset_ms": 1987,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 3,
+  "omitted_node_count": 0
+}

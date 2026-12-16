@@ -1,0 +1,1338 @@
+%YAML 1.1
+--- !Scene &1
+name: !<str> ""
+guid: {a: 7875085725817850609, b: 329766013828765107}
+editSceneGuid: {a: 0, b: 0}
+calibrateVer: !<str> V5
+entities:
+  - __class: Entity
+    name: !<str> 面部拉伸
+    guid: {a: 5339228481498223059, b: 7781815005613248145}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 14}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4661315037225142674, b: 5742649291802023040}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 3006
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: FaceDeformation
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> 通用
+    guid: {a: 5736167554873104067, b: 13428779845194690975}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 2}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4831146501187507849, b: 5593501170283974831}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 8001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Other
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> 文字
+    guid: {a: 5742726726887226246, b: 4760538319722685373}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: Text
+        name: !<str> ""
+        guid: {a: 5580640749602782592, b: 345061518887874211}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5096468246423125359, b: 6857833684418454675}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 2
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> 猛虎 VS 蝰蛇
+            _lineBreakType: 1
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 50
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 11.33333333333333
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 0
+        enabled: true
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        activeTextStyle: {localId: 5}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5717595564157280952, b: 6041555662262301071}
+            utf8: !<str> 猛
+            initialPosition: {x: -3364.56, y: 0.7200317}
+            position: {x: -3364.56, y: 0.7200317}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5123419677985469307, b: 9900669989237793421}
+            utf8: !<str> 虎
+            initialPosition: {x: -1918.8, y: 0}
+            position: {x: -1918.8, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5697076016397774644, b: 14648526118327105933}
+            utf8: !<str> " "
+            initialPosition: {x: -1020.24, y: 0}
+            position: {x: -1020.24, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4872800591609591403, b: 17072185725198621375}
+            utf8: !<str> V
+            initialPosition: {x: -410.4, y: 0}
+            position: {x: -410.4, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4839086148329869836, b: 5203945578401972618}
+            utf8: !<str> S
+            initialPosition: {x: 424.08, y: 0}
+            position: {x: 424.08, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4793425646335615782, b: 15607220970240373890}
+            utf8: !<str> " "
+            initialPosition: {x: 1020.24, y: 0}
+            position: {x: 1020.24, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5472904803254146522, b: 10200584477893702025}
+            utf8: !<str> 蝰
+            initialPosition: {x: 1936.801, y: 14.40002}
+            position: {x: 1936.801, y: 14.40002}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4956255299938257505, b: 7292586636152071555}
+            utf8: !<str> 蛇
+            initialPosition: {x: 3355.2, y: 7.920044}
+            position: {x: 3355.2, y: 7.920044}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 5}
+        str: !<str> 猛虎 VS 蝰蛇
+        richStr: !<str> 猛虎 VS 蝰蛇
+        typeSettingParam: {localId: 8}
+        canvas: {localId: 9}
+        globalBackground: {localId: 10}
+        textLocale:
+          __class: TextLocale
+          value: LTRLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
+          __class: Map
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: false
+    layer: 0
+  - __class: Entity
+    name: !<str> 摄像机
+    guid: {a: 5594079287918428855, b: 14694160773041246885}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5637821012525876258, b: 4480389845587228290}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: RENDERQUEUE_AND_DEPTH
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> 特效时间轴
+    guid: {a: 5551725581513001597, b: 16991065882544120960}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 11}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 5397488845730561243, b: 13275013631155983800}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 8201
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Other
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> 特效时间轴
+    guid: {a: 5289666699259236745, b: 7080449442635640225}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 13}
+      - __class: DynamicComponent
+        name: !<str> TimelinePlayer
+        guid: {a: 5486029088629503872, b: 4033946510748414382}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5653102968750335244, b: 13474237181099121030}
+          properties:
+            __class: Map
+            autoPlay: true
+            initialValues:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 5426755450632730695, b: 14917278172864184199}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 5151644607011014998, b: 15619209522001535630}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> TimelineInitialValues
+                  values:
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 4943031689235796686, b: 1939131906948405136}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 5283629610726417048, b: 7455918682462098108}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> TimelineInitialValue
+                          bindType: 3
+                          objectInfo: !<str> Text
+                          objectType: 1
+                          propertyName: !<str> input
+                          transform: {localId: 4}
+                          value: !<str> 猛虎 VS 蝰蛇
+            isAudioMobilePreview: false
+            m_playMode: 1
+            sceneBindings:
+              __class: ScriptCustomObject
+              name: !<str> ""
+              guid: {a: 5016379485082682781, b: 5750359742907505044}
+              serializedProperty:
+                __class: ScriptSerializedProperty
+                name: !<str> ""
+                guid: {a: 4670455970375127770, b: 4464330015353088147}
+                properties:
+                  __class: Map
+                  __scriptClassName: !<str> SceneBindings
+                  m_bindings:
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 5118039583920321025, b: 16678998505018816682}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 5349065555955154163, b: 5837634402573931428}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> SceneBindingElement
+                          timelineAsset: {localId: 1, path: 7809112f-58e2-6e18-2827-77a6bbfb594f}
+                          trackAssetGuid: !<str> Guid(4660011944723320150, 11045322118716787134)
+                          transform: {localId: 4}
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 5605178835825314816, b: 206846424091296931}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 4708272097413086352, b: 15096816491890696113}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> SceneBindingElement
+                          timelineAsset: {localId: 1, path: 7809112f-58e2-6e18-2827-77a6bbfb594f}
+                          trackAssetGuid: !<str> Guid(5189655462562179941, 5019208400428992150)
+                          transform: {localId: 16}
+                    - __class: ScriptCustomObject
+                      name: !<str> ""
+                      guid: {a: 5009796037967231871, b: 14590601259696339630}
+                      serializedProperty:
+                        __class: ScriptSerializedProperty
+                        name: !<str> ""
+                        guid: {a: 4882395798795536660, b: 14524663595397683586}
+                        properties:
+                          __class: Map
+                          __scriptClassName: !<str> SceneBindingElement
+                          timelineAsset: {localId: 1, path: 7809112f-58e2-6e18-2827-77a6bbfb594f}
+                          trackAssetGuid: !<str> Guid(5189131610509771506, 16803285674965926582)
+                          transform: {localId: 17}
+            timelineAsset: {localId: 1, path: 7809112f-58e2-6e18-2827-77a6bbfb594f}
+        enabled: true
+        className: !<str> TimelinePlayer
+      - __class: Animator
+        name: !<str> ""
+        guid: {a: 5105321202324642844, b: 15366155015127345322}
+        enabled: true
+        runningWrapModes:
+          __class: Map
+          Guid(4851606326512829713, 7924574087417035672): 0
+        cullingMode:
+          __class: AnimatorCullingMode
+          value: CULL_UPDATE_PROPERTY
+        seekModeEnabled: true
+        version: 2
+        skipUpdateInSeekMode: true
+    layer: 0
+  - __class: Entity
+    name: !<str> 特效时间轴摄像机
+    guid: {a: 5433779824527760681, b: 6810498224275217834}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 12}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5031721406942535191, b: 18287611911321931445}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> 拉伸形变
+    guid: {a: 5018269290268418350, b: 4689310523134119582}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 16}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4881681636381557931, b: 6376115538103544710}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-00000000003c--00000000-0000-0000-0000-00000000003c.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-00000000003d}
+        castShadow: false
+      - __class: FaceStretchComponent
+        name: !<str> ""
+        guid: {a: 5173912711432932045, b: 5968226658394267070}
+        enabled: true
+        T_P:
+          - {x: 268, y: 409}
+          - {x: 452, y: 409}
+          - {x: 360, y: 520}
+          - {x: 360, y: 688}
+          - {x: 185, y: 644}
+          - {x: 535, y: 644}
+          - {x: 207, y: 784}
+          - {x: 513, y: 784}
+          - {x: 264, y: 888}
+          - {x: 456, y: 888}
+        T_Q:
+          - {x: 268, y: 409}
+          - {x: 452, y: 409}
+          - {x: 360, y: 520}
+          - {x: 360, y: 688}
+          - {x: 185, y: 644}
+          - {x: 535, y: 644}
+          - {x: 207, y: 784}
+          - {x: 513, y: 784}
+          - {x: 133.6296, y: 941.3334}
+          - {x: 586.3704, y: 941.3334}
+        FaceId: 0
+        Intensity: 0.5
+        Type:
+          __class: FaceStretchType
+          value: HUMAN
+        T_fpts:
+          - {x: 109.345, y: 626.94}
+          - {x: 110.362, y: 659.982}
+          - {x: 112.811, y: 693.306}
+          - {x: 117.114, y: 726.506}
+          - {x: 123.032, y: 759.57}
+          - {x: 130.237, y: 792.239}
+          - {x: 138.167, y: 824.631}
+          - {x: 147.645, y: 856.774}
+          - {x: 160.09, y: 887.602}
+          - {x: 176.348, y: 916.753}
+          - {x: 195.922, y: 943.721}
+          - {x: 218.21, y: 968.55}
+          - {x: 242.806, y: 991.503}
+          - {x: 268.762, y: 1012.94}
+          - {x: 296.57, y: 1031.1}
+          - {x: 327.944, y: 1042.78}
+          - {x: 361.55, y: 1046.66}
+          - {x: 395.55, y: 1043.02}
+          - {x: 427.329, y: 1031.15}
+          - {x: 455.255, y: 1012.7}
+          - {x: 481.298, y: 990.816}
+          - {x: 505.871, y: 967.303}
+          - {x: 528.037, y: 941.742}
+          - {x: 547.509, y: 914.174}
+          - {x: 563.537, y: 884.963}
+          - {x: 575.695, y: 854.127}
+          - {x: 584.999, y: 821.035}
+          - {x: 592.911, y: 787.719}
+          - {x: 600.075, y: 754.687}
+          - {x: 605.858, y: 721.463}
+          - {x: 609.755, y: 688.134}
+          - {x: 611.483, y: 654.608}
+          - {x: 611.659, y: 621.259}
+          - {x: 133.516, y: 590.275}
+          - {x: 166.828, y: 562.87}
+          - {x: 211.741, y: 560.621}
+          - {x: 255.978, y: 572.438}
+          - {x: 298.381, y: 589.552}
+          - {x: 419.454, y: 589.174}
+          - {x: 461.343, y: 571.731}
+          - {x: 504.916, y: 559.314}
+          - {x: 549.598, y: 560.329}
+          - {x: 583.823, y: 586.463}
+          - {x: 359.464, y: 648.494}
+          - {x: 360.122, y: 694.344}
+          - {x: 360.694, y: 740.825}
+          - {x: 361.23, y: 786.497}
+          - {x: 312.514, y: 817.556}
+          - {x: 335.547, y: 822.065}
+          - {x: 361.343, y: 826.083}
+          - {x: 386.883, y: 821.965}
+          - {x: 409.639, y: 817.66}
+          - {x: 182.936, y: 647.614}
+          - {x: 206.992, y: 632.966}
+          - {x: 265.576, y: 639.248}
+          - {x: 285.877, y: 659.617}
+          - {x: 259.332, y: 666.641}
+          - {x: 204.875, y: 663.387}
+          - {x: 430.997, y: 659.874}
+          - {x: 450.587, y: 639.644}
+          - {x: 509.087, y: 632.409}
+          - {x: 533.922, y: 646.729}
+          - {x: 512.358, y: 663.056}
+          - {x: 457.722, y: 667.07}
+          - {x: 173.159, y: 585.996}
+          - {x: 214.958, y: 588.825}
+          - {x: 256.022, y: 598.687}
+          - {x: 295.928, y: 610.709}
+          - {x: 422.095, y: 610.3}
+          - {x: 461.744, y: 597.818}
+          - {x: 502.484, y: 587.503}
+          - {x: 544.107, y: 583.567}
+          - {x: 236.779, y: 630.616}
+          - {x: 231.771, y: 669.106}
+          - {x: 235.817, y: 648.195}
+          - {x: 479.101, y: 630.631}
+          - {x: 485.475, y: 669.265}
+          - {x: 479.333, y: 648.284}
+          - {x: 322.591, y: 654.098}
+          - {x: 395.305, y: 654.218}
+          - {x: 308.106, y: 759.317}
+          - {x: 413.68, y: 759.161}
+          - {x: 293.036, y: 793.854}
+          - {x: 428.937, y: 793.726}
+          - {x: 273.149, y: 891.994}
+          - {x: 305.215, y: 878.034}
+          - {x: 339.696, y: 868.541}
+          - {x: 360.735, y: 873.596}
+          - {x: 382.329, y: 868.754}
+          - {x: 416.213, y: 878.79}
+          - {x: 447.737, y: 892.709}
+          - {x: 426.626, y: 923.379}
+          - {x: 396.692, y: 945.326}
+          - {x: 360.407, y: 951.992}
+          - {x: 323.762, y: 945.041}
+          - {x: 293.941, y: 922.83}
+          - {x: 282.591, y: 893.827}
+          - {x: 321.12, y: 892.485}
+          - {x: 360.77, y: 895.474}
+          - {x: 399.9, y: 892.947}
+          - {x: 438.22, y: 894.508}
+          - {x: 400.119, y: 905.971}
+          - {x: 360.156, y: 911.773}
+          - {x: 320.051, y: 905.765}
+          - {x: 235.818, y: 648.195}
+          - {x: 479.334, y: 648.285}
+        T_w: 720
+        T_h: 1280
+        indexSetValid:
+          - 104
+          - 105
+          - 52
+          - 55
+          - 58
+          - 61
+          - 16
+          - 33
+          - 34
+          - 35
+          - 36
+          - 37
+          - 38
+          - 39
+          - 40
+          - 41
+          - 42
+          - 43
+          - 44
+          - 45
+          - 46
+          - 47
+          - 48
+          - 49
+          - 50
+          - 51
+          - 64
+          - 65
+          - 66
+          - 67
+          - 68
+          - 69
+          - 70
+          - 71
+          - 78
+          - 79
+          - 80
+          - 81
+          - 82
+          - 83
+          - 84
+          - 85
+          - 86
+          - 87
+          - 88
+          - 89
+          - 90
+          - 91
+          - 92
+          - 93
+          - 94
+          - 95
+          - 96
+          - 97
+          - 98
+          - 99
+          - 100
+          - 101
+          - 102
+          - 103
+    layer: 0
+  - __class: Entity
+    name: !<str> 面部拉伸摄像机
+    guid: {a: 5641392534980761295, b: 9166396582374992287}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 15}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5608024371129758604, b: 4376853770178534567}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> 拉伸形变 (1)
+    guid: {a: 4911012043299222237, b: 13877030271330105778}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 17}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5234522374941963792, b: 7571162372006989720}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-00000000003c--00000000-0000-0000-0000-00000000003c.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-00000000003d}
+        castShadow: false
+      - __class: FaceStretchComponent
+        name: !<str> ""
+        guid: {a: 5004091865150160913, b: 17591435632563814532}
+        enabled: true
+        T_P:
+          - {x: 268, y: 409}
+          - {x: 452, y: 409}
+          - {x: 360, y: 520}
+          - {x: 360, y: 688}
+          - {x: 185, y: 644}
+          - {x: 535, y: 644}
+          - {x: 207, y: 784}
+          - {x: 513, y: 784}
+          - {x: 264, y: 888}
+          - {x: 456, y: 888}
+        T_Q:
+          - {x: 268, y: 409}
+          - {x: 452, y: 409}
+          - {x: 360, y: 520}
+          - {x: 360, y: 688}
+          - {x: 185, y: 644}
+          - {x: 535, y: 644}
+          - {x: 207, y: 784}
+          - {x: 513, y: 784}
+          - {x: 329.1852, y: 941.3334}
+          - {x: 390.8148, y: 941.3334}
+        FaceId: 0
+        Intensity: 0.5
+        Type:
+          __class: FaceStretchType
+          value: HUMAN
+        T_fpts:
+          - {x: 109.345, y: 626.94}
+          - {x: 110.362, y: 659.982}
+          - {x: 112.811, y: 693.306}
+          - {x: 117.114, y: 726.506}
+          - {x: 123.032, y: 759.57}
+          - {x: 130.237, y: 792.239}
+          - {x: 138.167, y: 824.631}
+          - {x: 147.645, y: 856.774}
+          - {x: 160.09, y: 887.602}
+          - {x: 176.348, y: 916.753}
+          - {x: 195.922, y: 943.721}
+          - {x: 218.21, y: 968.55}
+          - {x: 242.806, y: 991.503}
+          - {x: 268.762, y: 1012.94}
+          - {x: 296.57, y: 1031.1}
+          - {x: 327.944, y: 1042.78}
+          - {x: 361.55, y: 1046.66}
+          - {x: 395.55, y: 1043.02}
+          - {x: 427.329, y: 1031.15}
+          - {x: 455.255, y: 1012.7}
+          - {x: 481.298, y: 990.816}
+          - {x: 505.871, y: 967.303}
+          - {x: 528.037, y: 941.742}
+          - {x: 547.509, y: 914.174}
+          - {x: 563.537, y: 884.963}
+          - {x: 575.695, y: 854.127}
+          - {x: 584.999, y: 821.035}
+          - {x: 592.911, y: 787.719}
+          - {x: 600.075, y: 754.687}
+          - {x: 605.858, y: 721.463}
+          - {x: 609.755, y: 688.134}
+          - {x: 611.483, y: 654.608}
+          - {x: 611.659, y: 621.259}
+          - {x: 133.516, y: 590.275}
+          - {x: 166.828, y: 562.87}
+          - {x: 211.741, y: 560.621}
+          - {x: 255.978, y: 572.438}
+          - {x: 298.381, y: 589.552}
+          - {x: 419.454, y: 589.174}
+          - {x: 461.343, y: 571.731}
+          - {x: 504.916, y: 559.314}
+          - {x: 549.598, y: 560.329}
+          - {x: 583.823, y: 586.463}
+          - {x: 359.464, y: 648.494}
+          - {x: 360.122, y: 694.344}
+          - {x: 360.694, y: 740.825}
+          - {x: 361.23, y: 786.497}
+          - {x: 312.514, y: 817.556}
+          - {x: 335.547, y: 822.065}
+          - {x: 361.343, y: 826.083}
+          - {x: 386.883, y: 821.965}
+          - {x: 409.639, y: 817.66}
+          - {x: 182.936, y: 647.614}
+          - {x: 206.992, y: 632.966}
+          - {x: 265.576, y: 639.248}
+          - {x: 285.877, y: 659.617}
+          - {x: 259.332, y: 666.641}
+          - {x: 204.875, y: 663.387}
+          - {x: 430.997, y: 659.874}
+          - {x: 450.587, y: 639.644}
+          - {x: 509.087, y: 632.409}
+          - {x: 533.922, y: 646.729}
+          - {x: 512.358, y: 663.056}
+          - {x: 457.722, y: 667.07}
+          - {x: 173.159, y: 585.996}
+          - {x: 214.958, y: 588.825}
+          - {x: 256.022, y: 598.687}
+          - {x: 295.928, y: 610.709}
+          - {x: 422.095, y: 610.3}
+          - {x: 461.744, y: 597.818}
+          - {x: 502.484, y: 587.503}
+          - {x: 544.107, y: 583.567}
+          - {x: 236.779, y: 630.616}
+          - {x: 231.771, y: 669.106}
+          - {x: 235.817, y: 648.195}
+          - {x: 479.101, y: 630.631}
+          - {x: 485.475, y: 669.265}
+          - {x: 479.333, y: 648.284}
+          - {x: 322.591, y: 654.098}
+          - {x: 395.305, y: 654.218}
+          - {x: 308.106, y: 759.317}
+          - {x: 413.68, y: 759.161}
+          - {x: 293.036, y: 793.854}
+          - {x: 428.937, y: 793.726}
+          - {x: 273.149, y: 891.994}
+          - {x: 305.215, y: 878.034}
+          - {x: 339.696, y: 868.541}
+          - {x: 360.735, y: 873.596}
+          - {x: 382.329, y: 868.754}
+          - {x: 416.213, y: 878.79}
+          - {x: 447.737, y: 892.709}
+          - {x: 426.626, y: 923.379}
+          - {x: 396.692, y: 945.326}
+          - {x: 360.407, y: 951.992}
+          - {x: 323.762, y: 945.041}
+          - {x: 293.941, y: 922.83}
+          - {x: 282.591, y: 893.827}
+          - {x: 321.12, y: 892.485}
+          - {x: 360.77, y: 895.474}
+          - {x: 399.9, y: 892.947}
+          - {x: 438.22, y: 894.508}
+          - {x: 400.119, y: 905.971}
+          - {x: 360.156, y: 911.773}
+          - {x: 320.051, y: 905.765}
+          - {x: 235.818, y: 648.195}
+          - {x: 479.334, y: 648.285}
+        T_w: 720
+        T_h: 1280
+        indexSetValid:
+          - 104
+          - 105
+          - 52
+          - 55
+          - 58
+          - 61
+          - 16
+          - 33
+          - 34
+          - 35
+          - 36
+          - 37
+          - 38
+          - 39
+          - 40
+          - 41
+          - 42
+          - 43
+          - 44
+          - 45
+          - 46
+          - 47
+          - 48
+          - 49
+          - 50
+          - 51
+          - 64
+          - 65
+          - 66
+          - 67
+          - 68
+          - 69
+          - 70
+          - 71
+          - 78
+          - 79
+          - 80
+          - 81
+          - 82
+          - 83
+          - 84
+          - 85
+          - 86
+          - 87
+          - 88
+          - 89
+          - 90
+          - 91
+          - 92
+          - 93
+          - 94
+          - 95
+          - 96
+          - 97
+          - 98
+          - 99
+          - 100
+          - 101
+          - 102
+          - 103
+    layer: 0
+visible: true
+config:
+  __class: Map
+  RTInputDeferredCopy: true
+msaa:
+  __class: MSAAMode
+  value: _4X
+jsScriptSystems:
+  - !<str> js/AmazingProRuntime.js
+  - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/Graph/GraphSystem.js
+  - !<str> js/JSAssetSystem.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/IEJsEntrySystemScript.js
+enableMultiTouch: false
+enableLightMultiPass: false
+pixelLightCount: 4
+resourceRendererType:
+  __class: RendererType
+  value: Auto
+--- !Transform &2
+name: !<str> ""
+guid: {a: 5253412159364123973, b: 8692453085478344347}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &3
+name: !<str> ""
+guid: {a: 5172491179223813173, b: 679232109079125950}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> ""
+guid: {a: 5134754700070581991, b: 9547328827222751115}
+enabled: true
+localPosition: {x: 0, y: 16.24851, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 2}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !LetterStyle &5
+name: !<str> ""
+guid: {a: 4704310665663654524, b: 2404784026449736874}
+version: 101
+fontId: !<str> ""
+fontfamily: !<str> font/douyinti.otf
+fontSize: 48
+fontPixelSize: 72
+fontStyle:
+  __class: FontStyle
+  value: NORMAL
+italicAngle: 10
+boldValue: 0.00800000037997961
+fontDecoration:
+  __class: FontDecorationType
+  value: NONE
+decorationWidth: 0.03999999910593033
+decorationOffset: 0.1500000059604645
+fill: {localId: 6}
+effectStyleId: !<str> ""
+effectStylePath: !<str> ""
+effectStyleParams: !<str> ""
+innerShadows:
+  - {localId: 7}
+letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
+letterBgAlpha: 0
+selected: false
+--- !LetterStyleLayer &6
+name: !<str> ""
+guid: {a: 5350945419604125673, b: 602090865655685032}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5035605411260451232, b: 347126542178412460}
+  properties:
+    __class: Map
+    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
+    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: FILL
+enable: true
+alpha: 1
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 1, g: 1, b: 1, a: 1}
+gradientColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0
+shadowAngle: -45
+shadowFeather: -1
+shadowDiffuse: -1
+--- !LetterStyleLayer &7
+name: !<str> ""
+guid: {a: 5643630020691591997, b: 9244605961122919556}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 5496418327608572860, b: 8449343051144264614}
+  properties:
+    __class: Map
+    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
+    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
+type:
+  __class: LetterStyleLayerType
+  value: INNER_SHADOW
+enable: false
+alpha: 0.8999999761581421
+renderType:
+  __class: LetterStyleLayerRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientMode:
+  __class: LetterStyleLayerGradientMode
+  value: ALL
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureRange: -1
+textureBlend:
+  __class: LetterStyleLayerTextureBlend
+  value: NONE
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureNoPremultiply: true
+strokeWidth: 0.2000000029802322
+shadowDistance: 0.05000000074505806
+shadowAngle: -30
+shadowFeather: 0
+shadowDiffuse: -1
+--- !TextTypeSettingParam &8
+name: !<str> ""
+guid: {a: 5654795525959301187, b: 15794208094747984776}
+textAdaptiveCanvasEnabled: false
+autoAdaptDpiEnabled: false
+horizontalPadding: 0
+verticalPadding: 0
+letterSpacing: 0
+lineSpacing: 0
+paragraphSpacing: 0
+paragraphIndent: 0
+isFirstParaIndentEnabled: true
+wordWrapWidth: 15000
+wordWrapHeight: 15000
+canvasWHFixed: {x: 14400, y: 25600}
+typeSettingKind:
+  __class: TypesettingKind
+  value: HORIZONTAL
+typeSettingDirect:
+  __class: TypesettingDirect
+  value: LEFT2RIGHT
+typeSettingAlign:
+  __class: TypesettingAlign
+  value: CENTER
+typeSettingAlignVertical:
+  __class: TypesettingAlignVertical
+  value: CENTER
+lineBreakType:
+  __class: LineBreakType
+  value: AUTO_LINEBREAK
+enablePathTypeSetting: false
+mergingIntoOneLine: true
+arcCurveAngle: 0
+closestLineSpacing: false
+isWordWrappingEnabled: true
+autoWrapByWord: false
+wrappingEnabled: true
+autoFontSizeMax: 1000
+autoFontSizeMin: -1
+numberOfLines: 0
+containerSize: {x: 14400, y: 25600}
+wrapMode:
+  __class: WrappingMode
+  value: Wrap
+subWrapMode:
+  __class: WrappingMode
+  value: Wrap
+targetFontSize: inf
+widthFitMinFontSize: -1
+layoutMode:
+  __class: LayoutMode
+  value: AutoSize
+autoLayoutMaxHeight: -1
+--- !TextCanvas &9
+name: !<str> ""
+guid: {a: 4733654983437408041, b: 13320611807210755727}
+textRect: {x: -7200, y: -720, w: 14400, h: 1440}
+canvasEnabled: false
+canvasColor: {x: 0, y: 0, z: 0, w: 1}
+canvasRoundCornerEnabled: false
+canvasWrappText: false
+canvasRoundRadius: 0
+canvasRoundRadiusScale: 0
+canvasCustomizedEnabled: false
+canvasWHCustomized: {x: 0, y: 0}
+canvasOffsetCustomized: {x: 0, y: 0}
+renderToRT: false
+renderToRTSizeMode: 0
+RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
+targetRTExtraSize: {x: 0, y: 0}
+canvasStyle:
+  __class: CanvasStyle
+  value: BoundingBox
+pixelTextRect: {x: -7200, y: -720, w: 14400, h: 1440}
+--- !TextBackground &10
+name: !<str> ""
+guid: {a: 5533840307633555983, b: 15006306464011378367}
+enabled: true
+startIndex: 0
+endIndex: 0
+loop: false
+loopGap: 0
+renderType:
+  __class: TextBackgroundRenderType
+  value: SOLID
+color: {r: 0, g: 0, b: 0, a: 1}
+alpha: 1
+scale: 1
+rotation: 0
+expandX: 0
+expandY: 0
+offsetX: 0
+offsetY: 0
+roundness: 0
+texturePath: !<str> ""
+textureFlipX: false
+textureFlipY: false
+texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
+textureScale: 1
+textureAlpha: 1
+textureAngle: 0
+textureStretchMode:
+  __class: ImageStretchMode
+  value: Fit
+textureOffsetX: 0
+textureOffsetY: 0
+extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+gradientColors:
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+gradientPoints: [0, 1]
+gradientAngle: 90
+gradientStyle:
+  __class: GradientStyle
+  value: Linear
+--- !Transform &11
+name: !<str> ""
+guid: {a: 5140487082383783826, b: 741507441735341966}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 12}
+  - {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> ""
+guid: {a: 5707887819504297633, b: 14186056809839688382}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 11}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> ""
+guid: {a: 5246128938106625708, b: 3132679120229729671}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 11}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &14
+name: !<str> ""
+guid: {a: 5496592356049379810, b: 5029783758416626578}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 15}
+  - {localId: 16}
+  - {localId: 17}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &15
+name: !<str> ""
+guid: {a: 5004956769926539122, b: 8729073136572413836}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &16
+name: !<str> ""
+guid: {a: 5617704909464077052, b: 11241118112046406322}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &17
+name: !<str> ""
+guid: {a: 5629701388946724740, b: 4698662662203539123}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic

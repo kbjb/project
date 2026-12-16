@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "50fa679f-0e92-43be-ed02-8692cd9d749e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "filter_bg (1)",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7638920798878646282",
+    "resourceFilePath": "C:\\Users\\有鱼提灯\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7638920798878646282\\filter_bg (1).png",
+    "references": []
+  }
+]

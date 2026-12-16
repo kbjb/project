@@ -1,0 +1,75 @@
+{
+    "Shader": "NoelBackdrop",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        uniform sampler2D _MainTex;
+
+        uniform vec2 u_Direction;
+        uniform float u_Shade;
+        uniform float u_Haze;
+        vec3 sampleClamp(highp vec2 uv)
+        {
+            return texture(_MainTex, clamp(uv, vec2(0.001), vec2(0.999))).rgb;
+        }
+        vec4 ApplyPostFX(highp vec2 uv)
+        {
+            // Symmetric approximate Gaussian, 9 base taps packed into 5
+            // bilinear fetches. Run once horizontally and once vertically.
+            highp vec2 stepUV = u_Direction;
+            vec3 c = sampleClamp(uv) * 0.2270270270;
+            c += (sampleClamp(uv + stepUV * 1.3846153846)
+                + sampleClamp(uv - stepUV * 1.3846153846)) * 0.3162162162;
+            c += (sampleClamp(uv + stepUV * 3.2307692308)
+                + sampleClamp(uv - stepUV * 3.2307692308)) * 0.0702702703;
+            // During the first pass both are zero. At the final pass permit
+            // slight navy atmosphere while keeping the black level bounded.
+            float shade = clamp(u_Shade, 0.0, 0.48);
+            float haze = clamp(u_Haze, 0.0, 0.24);
+            vec3 noir = vec3(0.026, 0.039, 0.075);
+            return vec4(mix(c * (1.0-shade), noir, haze), 1.0);
+        }
+
+    #pragma end
+    void vertex() { gl_Position = vec4(attPosition.xy, 0.0, 1.0); v_uv = attTexcoord0; }
+    void fragment() { o_fragColor = ApplyPostFX(v_uv); }
+---END a1

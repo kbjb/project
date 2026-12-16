@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\短款版验收\\DuoPhotoFinal.keyframes.json",
+  "pages": [
+    {
+      "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\短款版验收\\DuoPhotoFinal.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 164148,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        0,
+        0.2,
+        1.23333,
+        2.66667,
+        3.86667,
+        5.26667
+      ]
+    }
+  ],
+  "frame_count": 6,
+  "duration_seconds": 6.666992,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 1,
+  "schema_version": 2,
+  "video_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\短款版验收\\DuoPhotoFinal.mp4",
+  "timestamps_seconds": [
+    0,
+    0.2,
+    1.23333,
+    2.66667,
+    3.86667,
+    5.26667
+  ],
+  "frame_markers": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "379bdc7b-49b1-494a-b8be-9b633576cf2f",
+      "offset_ms": 2,
+      "end_offset_ms": 5,
+      "success": true,
+      "target_seconds": 0.19949399503722084,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 0.2
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "1c83d022-4836-4919-824d-919484e77338",
+      "offset_ms": 5,
+      "end_offset_ms": 2526,
+      "success": true,
+      "target_seconds": 1.2315104913151365,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 1.23333
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "1caf81e3-df9f-4a65-81c5-bd7157c81747",
+      "offset_ms": 2526,
+      "end_offset_ms": 2526,
+      "success": true,
+      "target_seconds": 2.652783563275434,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 2.66667
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "b5b3dba5-ebb7-41f4-b1ee-a95e829143f7",
+      "offset_ms": 2526,
+      "end_offset_ms": 6846,
+      "success": true,
+      "target_seconds": 3.8594789478908185,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 3.86667
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "b5b3dba5-ebb7-41f4-b1ee-a95e829143f7",
+      "offset_ms": 2526,
+      "end_offset_ms": 6846,
+      "success": true,
+      "target_seconds": 5.260802620347394,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 5.26667
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "379bdc7b-49b1-494a-b8be-9b633576cf2f",
+      "offset_ms": 2,
+      "end_offset_ms": 5,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "1c83d022-4836-4919-824d-919484e77338",
+      "offset_ms": 5,
+      "end_offset_ms": 2526,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "1caf81e3-df9f-4a65-81c5-bd7157c81747",
+      "offset_ms": 2526,
+      "end_offset_ms": 2526,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "b5b3dba5-ebb7-41f4-b1ee-a95e829143f7",
+      "offset_ms": 2526,
+      "end_offset_ms": 6846,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "7a87e096-f6a8-471d-91fe-9dc76a09aa85",
+      "offset_ms": 6846,
+      "end_offset_ms": 6851,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 8,
+  "omitted_node_count": 1
+}

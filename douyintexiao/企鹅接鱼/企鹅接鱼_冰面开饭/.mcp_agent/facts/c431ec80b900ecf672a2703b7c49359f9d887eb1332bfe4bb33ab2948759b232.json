@@ -1,0 +1,1 @@
+{"executed":1,"failed":0,"skipped":0,"success":true,"status":"success","results":[{"command_type":"screenshot","status":"success","result":{"base64_ref":{"source":"log","sha256":"1b73bac2e0adba9dcedbf40373a86d0989807ccb4e716983e011535d474cb4fb","pending":true},"mime_type":"image/jpeg"}}]}

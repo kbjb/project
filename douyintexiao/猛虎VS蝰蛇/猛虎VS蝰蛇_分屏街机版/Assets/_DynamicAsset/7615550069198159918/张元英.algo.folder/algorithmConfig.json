@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "mode": 2,
+  "model_names": [
+    "algo_ggl1pqh",
+    "zyy_script_eh_eh",
+    "zyy_eh",
+    "tt_face_attribute_age"
+  ],
+  "nodes": [
+    {
+      "name": "blit_0",
+      "type": "blit",
+      "config": {
+        "size": {
+          "width": 360,
+          "height": 640
+        }
+      },
+      "enable": true
+    },
+    {
+      "name": "face_0",
+      "type": "face",
+      "config": {
+        "keyMaps": {
+          "intParam": {},
+          "floatParam": {},
+          "stringParam": {}
+        }
+      }
+    },
+    {
+      "name": "expression_detect_0",
+      "type": "expression_detect",
+      "config": {
+        "keyMaps": {
+          "intParam": {
+            "face_attr_detect_ability": 2
+          },
+          "floatParam": {},
+          "stringParam": {}
+        }
+      }
+    },
+    {
+      "name": "FaceAlign",
+      "type": "nh_face_align",
+      "config": {
+        "keyMaps": {
+          "intParam": {
+            "affine_mode": 2,
+            "num_faces": 2
+          },
+          "floatParam": {},
+          "stringParam": {
+            "packed_model_group_key": "face_align",
+            "model_name": "zyy_eh"
+          },
+          "pathParam": {}
+        }
+      }
+    },
+    {
+      "name": "script_0",
+      "type": "script",
+      "config": {
+        "keyMaps": {
+          "intParam": {
+            "face_count": 2,
+            "async_load": 0
+          },
+          "floatParam": {},
+          "stringParam": {
+            "blit_node": "blit_0",
+            "input_texture_node": "src_data_0",
+            "face_align_node": "FaceAlign",
+            "packed_model_group_key": "script",
+            "model_name": "zyy_script_eh_eh",
+            "model_key": "zyy_eh"
+          },
+          "pathParam": {}
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "fromNode": "blit_0",
+      "fromIndex": 0,
+      "toNode": "face_0",
+      "toIndex": 0
+    },
+    {
+      "fromNode": "blit_0",
+      "fromIndex": 0,
+      "toNode": "expression_detect_0",
+      "toIndex": 0
+    },
+    {
+      "fromNode": "face_0",
+      "fromIndex": 0,
+      "toNode": "expression_detect_0",
+      "toIndex": 1
+    },
+    {
+      "fromNode": "blit_0",
+      "fromIndex": 0,
+      "toNode": "FaceAlign",
+      "toIndex": 0
+    },
+    {
+      "fromNode": "face_0",
+      "fromIndex": 0,
+      "toNode": "FaceAlign",
+      "toIndex": 2
+    },
+    {
+      "fromNode": "blit_0",
+      "fromIndex": 0,
+      "toNode": "script_0",
+      "toIndex": 0
+    },
+    {
+      "fromNode": "FaceAlign",
+      "fromIndex": 1,
+      "toNode": "script_0",
+      "toIndex": 1
+    }
+  ]
+}

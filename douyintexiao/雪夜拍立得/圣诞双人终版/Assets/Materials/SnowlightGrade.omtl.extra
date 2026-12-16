@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "0e021e5e-fdbb-561e-a2b3-91a91071dede",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "SnowlightGrade",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "3ab66088-b0c7-2159-2b52-7eea4438319a",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "C04CD628924A1D62405AB77817A038EE",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\Desktop\\C04CD628924A1D62405AB77817A038EE.jpg",
+    "references": []
+  }
+]

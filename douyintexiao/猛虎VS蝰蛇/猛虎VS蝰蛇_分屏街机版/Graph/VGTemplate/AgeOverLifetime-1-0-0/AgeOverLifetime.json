@@ -1,0 +1,40 @@
+{
+	"id": "f9f93553-ceb8-4b79-aafb-75a1420342d5",
+	"name": "Get Age Over Lifetime",
+	"category": "Get Attribute",
+	"function": "AgeOverLifetime",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Result (0..1)",
+			"shaderName": "ageOverLifetime",
+			"type": "Float",
+			"description": "The result of a particle's age divided by its lifetime",
+			"nameKey": "vfxgraph_get_age_over_lifetime_output_result01",
+			"descriptionKey": "vfxgraph_get_age_over_lifetime_output_result01_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "age/lifetime;",
+	"outputPortTypeUpdate": "Default",
+	"externalVariables": [],
+	"description": "Calculates the age of a particle relative to its lifetime",
+	"version": "1.0.0",
+	"attributes": [
+		"age",
+		"lifetime"
+	],
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_get_age_over_lifetime_name",
+	"categoryKey": "vfxgraph_category_getattribute",
+	"descriptionKey": "vfxgraph_get_age_over_lifetime_description"
+}

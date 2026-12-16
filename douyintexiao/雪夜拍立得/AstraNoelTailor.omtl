@@ -1,0 +1,405 @@
+{
+    "Shader": "NoelTailor",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+        highp vec2 v_fit;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform sampler2D u_Portrait;
+        uniform vec4 u_Bust;
+        uniform vec4 u_Lines;
+        uniform vec4 u_Peer;
+        // A cropped shoulder or a neighbour can terminate a scan for reasons
+        // other than a physical edge. Give these sides less influence on fit.
+        vec2 scanSide(float cy,float dir,float w,float h){
+            float cx=u_Bust.x;
+            float dmax=.69*w;
+            float gap=(u_Peer.x-cx)*dir;
+            if(u_Peer.z>24.&&gap>0.&&abs(u_Peer.y-u_Bust.y)<.92*h)
+                dmax=min(dmax,max(.31*w,.52*gap));
+            float prev=1.;
+            float last=0.;
+            for(int i=1;i<=16;i++){
+                float d=min(.044*float(i)*w,dmax);
+                float xx=cx+dir*d;
+                if(xx<1.||xx>719.)break;
+                float m=textureLod(u_Portrait,vec2(xx/720.,1.-cy/1280.),0.).r;
+                if(m<.47){
+                    float dist=mix(last,d,clamp((prev-.47)/max(.001,prev-m),0.,1.));
+                    return vec2(dist,smoothstep(.14,.31,dist/w));
+                }
+                prev=m;
+                last=d;
+                if(d>=dmax-.01)break;
+            }
+            return vec2(.5*w,0.);
+        }
+        vec2 shoulders(){
+            float span=max(24.,u_Bust.z),h=max(12.,u_Lines.x);
+            vec2 base=vec2(u_Lines.y,span);
+            if(u_Lines.w<.5||u_Bust.x<1.||u_Bust.x>719.)return base;
+            vec2 sides=vec2(0.);
+            vec2 votes=vec2(0.);
+            for(int i=0;i<3;i++){
+                float cy=u_Bust.y+h*(.28+.162*float(i));
+                if(cy<1.||cy>1279.)continue;
+                if(textureLod(u_Portrait,vec2(u_Bust.x/720.,1.-cy/1280.),0.).r<.5)continue;
+                vec2 a=scanSide(cy,-1.,span,h),b=scanSide(cy,1.,span,h);
+                sides+=vec2(a.x*a.y,b.x*b.y);
+                votes+=vec2(a.y,b.y);
+            }
+            vec2 est=vec2(.5*span+u_Bust.x-base.x,.5*span+base.x-u_Bust.x);
+            vec2 r=mix(est,sides/max(votes,vec2(.001)),.8*smoothstep(vec2(.1),vec2(2.5),votes));
+            float mx=u_Bust.x+.5*(r.y-r.x);
+            return vec2(base.x+clamp(mx-base.x,-.18*span,.18*span),clamp(r.x+r.y,.68*span,1.15*span));
+        }
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform sampler2D u_Cape;
+        uniform sampler2D u_Hair;
+        uniform sampler2D u_Portrait;
+        uniform sampler2D u_Cloth;
+        uniform sampler2D u_Raw;
+        uniform sampler2D u_Last;
+        uniform float u_HasLast;
+        uniform sampler2D u_Hands;
+        uniform float u_HasHands;
+        uniform vec4 u_Bust;
+        uniform vec4 u_Lines;
+        uniform vec4 u_Peer;
+        uniform vec4 u_Protect;
+        uniform vec4 u_Self;
+        uniform vec4 u_Hand0;
+        uniform vec4 u_Hand1;
+        uniform vec4 u_Fabric;
+        uniform float u_Acc;
+
+        // Positive distance is outside. All ornament dimensions are measured
+        // in face heights, never fractions of the remaining screen height.
+        float coverage(float d,float feather){return 1.-smoothstep(-feather,feather,d);}
+        float outsideOval(vec2 p,vec4 e){
+            if(e.z<1.||e.w<1.)return 1.;
+            vec2 d=(p-e.xy)/e.zw;
+            return smoothstep(.77,1.25,dot(d,d));
+        }
+        vec4 atop(vec4 f,vec4 b){
+            float back=b.a*(1.-f.a);
+            float a=f.a+back;
+            return vec4((f.rgb*f.a+b.rgb*back)/max(.0001,a),a);
+        }
+        float hash21(vec2 p){
+            vec3 z=fract(p.xyx*vec3(.1099,.1031,.1113));
+            z+=dot(z,z.yxz+31.32);
+            return fract((z.x+z.z)*z.y);
+        }
+        float fleece(vec2 p){
+            vec2 cell=floor(p),t=fract(p);
+            t=t*t*(3.-2.*t);
+            return mix(mix(hash21(cell),hash21(cell+vec2(1.,0.)),t.x),
+                       mix(hash21(cell+vec2(0.,1.)),hash21(cell+vec2(1.)),t.x),t.y);
+        }
+        float lum(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
+        float foldTap(vec2 uv,float y){
+            float v=lum(texture(u_Raw,clamp(uv,vec2(.001),vec2(.999))).rgb);
+            float d=y-v;
+            // A shoulder/hand boundary is not a fold; suppress haloing there.
+            return d*(1.-smoothstep(.052,.14,abs(d)));
+        }
+        vec3 merlot(vec2 uv,vec3 c,float y,float h){
+            vec2 tap=clamp(.024*h,1.4,7.)/vec2(720.,1280.);
+            float d=.25*(foldTap(uv+vec2(tap.x,0.),y)+foldTap(uv-vec2(tap.x,0.),y)
+                         +foldTap(uv+vec2(0.,tap.y),y)+foldTap(uv-vec2(0.,tap.y),y));
+            // The original image supplies all relief; no painted folds,
+            // central stripe, jacket texture, buttons, outline or lower fill.
+            float tone=clamp(y+(.48-.18*y)*d*smoothstep(.002,.010,abs(d)),0.,1.);
+            float lift=sqrt(tone+.003)-.05477226;
+            vec3 velvet=vec3(.150+.694*lift+.058*tone+.082*tone/(tone+.087),
+                             .025+.072*lift+.337*tone+.066*tone*tone,
+                             .063+.138*lift+.362*tone+.031*tone*tone);
+            // Keep a little original thread colour without allowing a blue
+            // or green shirt to overwhelm the new hue in deep shadows.
+            return clamp(velvet+clamp(c-vec3(y),vec3(-.23),vec3(.23))*(.068+.084*y),0.,1.);
+        }
+        float skinHint(vec3 c){
+            return smoothstep(.037,.111,c.r-c.b)*smoothstep(.010,.084,c.r-c.g)
+                *smoothstep(-.06,.021,c.g-c.b)*smoothstep(.116,.30,c.r)
+                *(1.-smoothstep(.29,.50,c.r-c.g));
+        }
+        float ownership(vec2 p,float h){
+            if(u_Peer.z<24.)return 1.;
+            float mine=abs(p.x-u_Lines.y)/max(24.,u_Bust.z);
+            float other=abs(p.x-u_Peer.x)/max(24.,u_Peer.z);
+            float nearBias=clamp((u_Bust.y-u_Peer.y)/max(24.,u_Bust.z+u_Peer.z),-.18,.18);
+            float sharedBand=smoothstep(-.09,.22,(p.y-u_Peer.y)/h);
+            return mix(1.,smoothstep(-.087,.025,other-mine+nearBias),sharedBand);
+        }
+        vec3 pile(float n,float relief,float shade){
+            float a=clamp(.18+.38*relief+.44*n,0.,1.);
+            return mix(vec3(.65,.535,.472),vec3(1.,.976,.919),a)*shade;
+        }
+        vec4 bib(vec2 q,float h,float aa){
+            // Inward curved neckline, not a straight strip. Narrow wispy tips
+            // blend away over the shoulders and disappear under real hair.
+            float span=clamp(.346*v_fit.y/h,.508,.902);
+            float x=q.x/span;
+            if(abs(x)>1.06||q.y<-.12||q.y>.637)return vec4(0.);
+            float ax=min(1.,abs(x)),t=ax*ax;
+            float line=.292-.231*smoothstep(.01,.88,ax)+.085*t*t+.008*x;
+            float radius=.080+.019*sin(4.4*ax)-.034*t;
+            float across=(q.y-line)/radius;
+            float n=fleece(vec2(q.x*86.,q.y*63.));
+            float fine=fleece(vec2(127.*q.x+23.*q.y,173.*q.y));
+            float nap=.62*n+.38*fine;
+            float edgeNoise=.036*(nap-.5)+.008*sin(195.*q.x+3.2*across);
+            float taper=1.-smoothstep(.71,1.018,abs(x));
+            float sd=abs(q.y-line)-radius+edgeNoise;
+            float glow=1.-smoothstep(-.24,1.10,abs(across+.22));
+            float a=coverage(sd,aa+.005)*taper;
+            float contact=.24*coverage(abs(q.y-line-.036)-radius-.003,.028+aa)*taper;
+            vec3 cream=pile(nap,glow,1.-.12*smoothstep(.5,1.15,across));
+            vec4 tuft=atop(vec4(cream,a),vec4(.103,.039,.042,contact));
+            // Isolate the original final project's petite champagne ribbon
+            // and central jewel only; never sample its red shoulder panels.
+            vec2 src=(q-vec2(0.,.309))/1.48+vec2(.5,228./1024.);
+            if(abs(src.x-.5)<.148&&src.y>.149&&src.y<.38){
+                vec4 bow=texture(u_Cape,vec2(src.x,1.-2.*src.y));
+                float golden=smoothstep(.057,.141,bow.g-bow.b)*smoothstep(.089,.235,bow.g);
+                float jewel=coverage(length(src-vec2(.5,228./1024.))-.027,.0035);
+                bow.a*=max(golden,jewel);
+                bow.rgb=mix(bow.rgb,vec3(lum(bow.rgb)),.12)*vec3(1.,.997,.985);
+                tuft=atop(bow,tuft);
+            }
+            for(int i=0;i<4;i++){
+                float idx=float(i%2),sg=i<2?-1.:1.;
+                float tx=.436+.231*idx+(sg>0.?.034:0.);
+                float ty=.292-.231*smoothstep(.01,.88,tx)+.085*tx*tx*tx*tx+.008*sg*tx;
+                vec2 z=abs(vec2((x-sg*tx)*span,q.y-ty-.051+.062*idx));
+                float crossD=min(3.7*z.x+z.y,z.x+3.7*z.y);
+                float gleam=.83*coverage(crossD-.022+.005*idx,aa);
+                tuft=atop(vec4(1.,.77,.354,gleam),tuft);
+            }
+            return tuft;
+        }
+        vec3 ribbed(vec2 weave,float light,float n,float aa){
+            // Each row of loops turns in the local direction of the fabric.
+            float threads=.50+.50*cos(weave.x*202.+1.83*sin(weave.y*127.));
+            float detail=(1.-smoothstep(.009,.022,aa))*(threads-.5);
+            float tone=clamp(.091+.748*light+.121*n+.183*detail,0.,1.);
+            return mix(vec3(.183,.029,.073),vec3(.653,.215,.278),tone);
+        }
+        vec4 muffler(vec2 q,float aa){
+            if(q.x<-.59||q.x>.635||q.y<-.09||q.y>1.39)return vec4(0.);
+            float y=q.y,x=q.x;
+            float n=.68*fleece(q*vec2(88.,72.))+.32*fleece(q*154.);
+            float fuzz=.018*(n-.5);
+            // A single curved end falls from the tucked side. Its own local
+            // centre line bends the ribs, paired ivory bands and tassels.
+            float flow=clamp(y-.17,0.,1.12);
+            float dx=x-(.212+.192*flow+.039*sin(4.8*flow));
+            float w=.151+.019*cos(5.1*flow)-.011*flow;
+            float rx=dx/w;
+            float hem=1.098+.245*dx+.010*cos(5.6*rx);
+            float fromHem=hem-y;
+            float sdf=max(abs(dx)-w,max(.203-y,-fromHem));
+            float rows=fromHem+.014*rx;
+            float band=coverage(abs(rows-.156)-.043,aa)+coverage(abs(rows-.070)-.010,aa);
+            float rib=clamp(.24+.66*(1.-smoothstep(.0,1.06,abs(rx+.166)))+.15*sin(7.*rx+flow),0.,1.);
+            float loose=.39*sin(11.*y+1.8*rx)*smoothstep(0.,.119,-fromHem);
+            float cord=(dx+.169)*53.+loose;
+            float endLength=.083+.058*hash21(vec2(floor(cord),3.6));
+            float tassel=coverage(abs(fract(cord)-.5)-.29,clamp(aa*26.,.07,.48))
+                       *coverage(-fromHem-endLength,aa)*coverage(fromHem-.004,aa)
+                       *coverage(abs(dx)-w+.001,aa);
+            vec3 soft=pile(n,rib,.983);
+            vec3 wine=ribbed(vec2(dx,y),rib,n,aa);
+            vec4 endPiece=vec4(mix(wine,soft,clamp(max(band,.85*tassel),0.,1.)),
+                                max(coverage(sdf+fuzz,aa),tassel));
+            float drop=.19*coverage(max(abs(dx-.015)-w,max(.21-y,-fromHem-.013)),aa+.020);
+            vec4 layers=atop(endPiece,vec4(.091,.044,.060,drop));
+            if(y>.566)return layers;
+
+            // Two diagonally overlapping turns around the neck: warm wool
+            // behind, burgundy knit over it. Broad ends round off softly.
+            float u=(x+.015)/.462;
+            float backY=.098+.081*(1.-min(1.,u*u))+.042*u;
+            float vb=(y-backY)/.120;
+            float backDist=(u*u*u*u+vb*vb-1.)*.060;
+            vec3 sheepskin=pile(n,1.-smoothstep(-.31,1.,abs(vb+.20)),1.-.14*smoothstep(-.1,.92,vb));
+            float st=(x-.011)/.505;
+            float frontY=.196+.097*(1.-min(1.,st*st))-.082*st-.018*sin(4.1*st);
+            float thick=.120+.023*st;
+            float v=(y-frontY)/thick;
+            float frontDist=(st*st*st*st+v*v-1.)*.055;
+            float contact=.265*coverage(min(frontDist-.041,backDist-.027),aa+.039);
+            layers=atop(vec4(.096,.026,.038,contact),layers);
+            layers=atop(vec4(sheepskin,coverage(backDist+1.4*fuzz,aa+.005)),layers);
+            float rolled=.30+.60*(1.-smoothstep(.0,1.09,abs(v+.14)))
+                        -.27*exp(-31.*(v-.37+.14*st)*(v-.37+.14*st))+.072*cos(10.*st);
+            vec3 wrapped=ribbed(vec2(y-frontY+.021*st,x),rolled,n,aa);
+            float woven=coverage(abs(st-.593+.19*v)-.077,aa*2.8);
+            float fineBand=coverage(abs(st-.427+.19*v)-.020,aa*2.2);
+            wrapped=mix(wrapped,pile(n,rolled,.94),.84*max(woven,fineBand));
+            return atop(vec4(wrapped,coverage(frontDist+fuzz,aa+.002)),layers);
+        }
+
+        vec4 tailor(vec2 uv){
+            vec2 p=vec2(uv.x*720.,(1.-uv.y)*1280.);
+            float h=max(12.,u_Lines.x),span=max(24.,v_fit.y);
+            float y=(p.y-u_Bust.y)/h;
+            float side=abs(p.x-v_fit.x)/span;
+            if(y<-.25||y>3.29||side>1.43)return vec4(0.);
+            float protect=outsideOval(p,u_Self)*outsideOval(p,u_Protect)*ownership(p,h);
+            if(u_Lines.w>.5&&u_Fabric.w>.5)
+                protect*=1.-smoothstep(.064,.507,texture(u_Hair,uv).r);
+            if(protect<.001)return vec4(0.);
+            float freeHand=outsideOval(p,u_Hand0)*outsideOval(p,u_Hand1);
+            // Ignore a stale or all-white hand texture away from live
+            // tracked hands. Near them, even definite cloth cannot overpaint
+            // a positive hand matte. The geometric fallback remains active.
+            float handMatte=0.;
+            if(u_HasHands>.5){
+                vec4 extra=vec4(1.,1.,1.24,1.24);
+                float area=1.-outsideOval(p,u_Hand0*extra)*outsideOval(p,u_Hand1*extra);
+                if(area>.001)handMatte=area*smoothstep(.10,.64,texture(u_Hands,uv).r);
+            }
+            float accHand=freeHand*(1.-handMatte);
+            vec4 dye=vec4(0.);
+            // No valid cloth matte or camera? Leave the original clothes as
+            // they are. Only the lightweight accessories can remain visible.
+            if(u_Lines.w>.5&&u_Fabric.x>.5&&u_Fabric.y>.5){
+                float silhouette=texture(u_Portrait,uv).r;
+                float person=smoothstep(.35,.79,silhouette);
+                float mask=texture(u_Cloth,uv).r;
+                vec3 c=texture(u_Raw,uv).rgb;
+                float l=lum(c),skin=skinHint(c);
+                float core=1.-smoothstep(.158,.374,abs(p.x-u_Bust.x)/h);
+                float neck=smoothstep(-.107+.256*core,.064+.211*core,y);
+                float hem=1.-smoothstep(2.23,3.29,y);
+                float sleeve=1.-smoothstep(.81,1.43,side);
+                float high=smoothstep(.74,.985,mask);
+                float textile=smoothstep(.197,.746,mask);
+                // The clothing matte sometimes trails the shoulder by several
+                // pixels during arm movement. Only recover dark, similar real
+                // fabric inside the silhouette and adjacent to both mattes.
+                float dark=1.-smoothstep(.126,.257,l);
+                if((textile<.999||person<.999)&&side>.148&&y>-.035&&y<1.94&&
+                   dark>.01&&skin<.31&&silhouette>.035){
+                    float dir=sign(v_fit.x-p.x);
+                    float reach=clamp(.185*h,4.,43.);
+                    vec2 probe=clamp(uv+vec2(dir*reach/720.,.18*reach/1280.),vec2(.001),vec2(.999));
+                    float inner=min(texture(u_Cloth,probe).r,texture(u_Portrait,probe).r);
+                    vec3 thread=texture(u_Raw,probe).rgb;
+                    float similar=1.-smoothstep(.077,.227,length(c-thread));
+                    float narrow=smoothstep(.148,.259,side)*(1.-smoothstep(.77,.99,side));
+                    float support=smoothstep(.57,.916,inner)*similar*narrow*(1.-skin)*dark
+                                *(1.-smoothstep(1.49,1.94,y))*(1.-smoothstep(.13,.26,lum(thread)));
+                    textile=max(textile,.971*support);
+                    person=max(person,.984*support*smoothstep(.035,.456,silhouette));
+                }
+                // Optional temporal alignment: the detector can describe
+                // the preceding frame. A changing pixel is not a garment
+                // until a stable inward sample confirms its colour, portrait
+                // and clothing membership. No motion / no prior = R2 exactly.
+                float reject=0.;
+                if(u_HasLast>.5&&side>.149&&side<1.04&&y>-.01&&y<2.18){
+                    vec3 prior=texture(u_Last,uv).rgb;
+                    float motion=smoothstep(.113,.315,length(c-prior));
+                    if(motion>.002){
+                        float dir=sign(v_fit.x-p.x);
+                        float reach=clamp(.219*h,4.,54.);
+                        float restore=0.;
+                        // Prefer a horizontal witness. A lifting sleeve also
+                        // has a top and bottom contour: on low confidence try
+                        // the two inward diagonals, never an outward probe.
+                        for(int ray=0;ray<3;ray++){
+                            vec2 slope=vec2(dir,.151);
+                            if(ray==1)slope=vec2(.594*dir,.927);
+                            if(ray==2)slope=vec2(.594*dir,-.927);
+                            vec2 stepIn=slope*reach/vec2(720.,1280.);
+                            vec2 innerUV=clamp(uv+stepIn,vec2(.001),vec2(.999));
+                            float confirm=min(texture(u_Portrait,innerUV).r,texture(u_Cloth,innerUV).r);
+                            if(confirm<.59)continue;
+                            vec3 shirt=texture(u_Raw,innerUV).rgb;
+                            vec3 former=texture(u_Last,innerUV).rgb;
+                            float still=1.-smoothstep(.094,.279,length(shirt-former));
+                            float support=motion*still*smoothstep(.59,.92,confirm);
+                            float now=1.-smoothstep(.069,.222,length(c-shirt));
+                            float then=1.-smoothstep(.076,.242,length(prior-former));
+                            reject=max(reject,support*then*(1.-now));
+                            if(now>.01&&dark>.01&&skin<.12&&side>.19&&side<.88&&y<1.96){
+                                vec3 mid=texture(u_Raw,clamp(uv+.50*stepIn,vec2(.001),vec2(.999))).rgb;
+                                float continuous=1.-smoothstep(.081,.227,length(mid-c));
+                                float verified=support*now*(1.-then)*continuous*dark
+                                             *(1.-smoothstep(.13,.255,lum(shirt)));
+                                restore=max(restore,verified);
+                            }
+                            if(max(reject,restore)>.976)break;
+                        }
+                        restore*=smoothstep(.19,.32,side)*(1.-smoothstep(.70,.88,side))
+                                *(1.-smoothstep(1.64,1.96,y));
+                        textile=max(textile,.984*restore);
+                        person=max(person,.965*restore);
+                    }
+                }
+                float fabric=textile*neck*hem*sleeve*person*protect*(1.-reject);
+                // In a fast sweep the newest image can show a bare wrist
+                // where the delayed clothing mask still sees the previous sleeve.
+                float arm=smoothstep(.174,.321,side)*(1.-smoothstep(1.58,2.22,y));
+                float armTone=smoothstep(.023,.092,c.r-c.b)*smoothstep(.002,.057,c.r-c.g)
+                    *smoothstep(-.043,.016,c.g-c.b)*smoothstep(.17,.422,c.r)
+                    *(1.-smoothstep(.24,.415,c.r-c.g));
+                fabric*=1.-max(skin*(1.-.72*high),arm*armTone);
+                fabric*=1.-skin*core*(1.-smoothstep(.27,.49,y));
+                // A V hand box includes space *between* the fingers. Reopen
+                // only independently confirmed dark textile in that gap.
+                float recover=high*dark*(1.-skin)*(1.-smoothstep(.029,.099,c.r-c.g));
+                accHand=mix(freeHand,1.,recover)*(1.-handMatte);
+                fabric*=accHand;
+                if(fabric>.001)dye=vec4(merlot(uv,c,l,h),fabric*.915*clamp(u_Fabric.z,0.,1.));
+            }
+            if(u_Acc<.002||side>.79||y>1.54)return dye;
+            float aa=clamp(1.03/h,.0049,.032);
+            vec2 q=(p-u_Bust.xy)/h;
+            q.x-=(v_fit.x-u_Bust.x)/h*(.164+.247*smoothstep(.16,.73,abs(q.x)));
+            q.y-=clamp(u_Bust.w,-.32,.32)*q.x*.74;
+            vec4 ornament=u_Lines.z>.5?bib(q,h,aa):muffler(q,aa);
+            ornament.a*=protect*accHand*clamp(u_Acc,0.,1.);
+            return atop(ornament,dye);
+        }
+    #pragma end
+    void vertex() { gl_Position=vec4(attPosition.xy,0.,1.); v_uv=attTexcoord0; v_fit=shoulders(); }
+    void fragment() { o_fragColor=tailor(v_uv); }
+---END a1

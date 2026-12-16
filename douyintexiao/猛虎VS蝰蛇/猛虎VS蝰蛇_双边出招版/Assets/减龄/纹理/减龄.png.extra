@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "960c1dab-d1a2-a37b-d9a6-dc69e071559b",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "减龄",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7389989461582708799",
+    "resourceFilePath": "C:\\Users\\有鱼提灯\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7389989461582708799\\纹理\\减龄.png",
+    "references": []
+  }
+]

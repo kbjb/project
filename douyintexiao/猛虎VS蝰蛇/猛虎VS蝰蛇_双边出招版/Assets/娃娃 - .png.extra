@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "1fdc38ce-64b6-a8dc-7015-5f6f46806439",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "娃娃 - 副本",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:eb97c24a9562c56731716c692e02a7984b1de32f26a69b67ef919ee5ef196761",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\PC\\Desktop\\工程素材\\白开水纯妆\\Assets\\娃娃\\纹理\\娃娃 - 副本.png",
+    "references": []
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "contextId": "dyeh-mcp-5618ac33-5329-400f-b595-09c497635819",
+  "projectId": "1b84fabb-8d2f-7f75-98d3-efa0bf57177f",
+  "projectPath": "C:\\Users\\dream\\Downloads\\雪夜拍立得",
+  "instanceId": "1",
+  "client": {
+    "agentId": "external",
+    "mcpSessionId": "dyeh-mcp-5618ac33-5329-400f-b595-09c497635819"
+  },
+  "sessionId": "19-2d4ea4c4-265f-4454-a7a3-53751da61432",
+  "startedAt": "2026-12-13T13:35:11.380Z",
+  "status": "running",
+  "fornaxTraces": [
+    {
+      "traceId": "f26248e8e03218da8b7f59a17b96c54e",
+      "logId": "b52afc313e87ebfb962e9ba025acfd21"
+    }
+  ]
+}

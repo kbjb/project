@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人精修版\\.mcp_agent\\review\\SnowLuxeFinal.keyframes.json",
+  "pages": [
+    {
+      "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人精修版\\.mcp_agent\\review\\SnowLuxeFinal.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 184113,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        0,
+        0.233333,
+        1.36667,
+        2.9,
+        4.5,
+        6.33333
+      ]
+    }
+  ],
+  "frame_count": 6,
+  "duration_seconds": 8.133984,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 1,
+  "schema_version": 2,
+  "video_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人精修版\\.mcp_agent\\review\\SnowLuxeFinal.mp4",
+  "timestamps_seconds": [
+    0,
+    0.233333,
+    1.36667,
+    2.9,
+    4.5,
+    6.33333
+  ],
+  "frame_markers": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "36e0a4ce-9be1-484f-bd1a-025f09c514dc",
+      "offset_ms": 1,
+      "end_offset_ms": 3,
+      "success": true,
+      "target_seconds": 0.2044321842268169,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 0.233333
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "835ca849-711b-4ecd-9280-ab93c1095cbc",
+      "offset_ms": 3,
+      "end_offset_ms": 2653,
+      "success": true,
+      "target_seconds": 1.3373691657793736,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 1.36667
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "5f23cb12-0486-4105-b14b-026ff3b78146",
+      "offset_ms": 2654,
+      "end_offset_ms": 2654,
+      "success": true,
+      "target_seconds": 2.8741352403119973,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 2.9
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "14d52066-98ba-4304-b381-e78427b40992",
+      "offset_ms": 2654,
+      "end_offset_ms": 8074,
+      "success": true,
+      "target_seconds": 4.492137092484834,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 4.5
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "14d52066-98ba-4304-b381-e78427b40992",
+      "offset_ms": 2654,
+      "end_offset_ms": 8074,
+      "success": true,
+      "target_seconds": 6.311549963600347,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 6.33333
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "36e0a4ce-9be1-484f-bd1a-025f09c514dc",
+      "offset_ms": 1,
+      "end_offset_ms": 3,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "835ca849-711b-4ecd-9280-ab93c1095cbc",
+      "offset_ms": 3,
+      "end_offset_ms": 2653,
+      "success": true
+    },
+    {
+      "command": "touch",
+      "kind": "command_start",
+      "marker_id": "5f23cb12-0486-4105-b14b-026ff3b78146",
+      "offset_ms": 2654,
+      "end_offset_ms": 2654,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "14d52066-98ba-4304-b381-e78427b40992",
+      "offset_ms": 2654,
+      "end_offset_ms": 8074,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "cac55c72-efb9-42b6-ab99-e1bd59a8d578",
+      "offset_ms": 8074,
+      "end_offset_ms": 8077,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 8,
+  "omitted_node_count": 1
+}

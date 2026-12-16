@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "820890b5-8562-6b4b-4ef4-ce713f311722",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "NoelBackdrop",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "skinObjGuid": "Guid(5111827004758306031, 11957301449413991096)",
+    "currAuslVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "0fc0c1f6-2872-e10d-3d17-07cac2b60f67",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "deer_snow_luxe",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\Assets\\deer_snow_luxe.png",
+    "references": []
+  }
+]

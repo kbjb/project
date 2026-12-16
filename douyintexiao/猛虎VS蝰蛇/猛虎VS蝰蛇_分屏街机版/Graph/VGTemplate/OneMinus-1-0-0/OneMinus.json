@@ -1,0 +1,66 @@
+{
+	"name": "One Minus",
+	"id": "0e77d185-287e-0350-7931-1957030311a2",
+	"inputs": [
+		{
+			"name": "A",
+			"shaderName": "A",
+			"description": "The input value",
+			"type": "Float",
+			"default": 0.5,
+			"allowedTypes": [
+				"Color",
+				"Vector4f",
+				"Vector3f",
+				"Vector2f",
+				"Float"
+			],
+			"isShowColor": false,
+			"nameKey": "vfxgraph_one_minus_input_a",
+			"descriptionKey": "vfxgraph_one_minus_input_a_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"description": "The difference between 1 minus A",
+			"type": "Float",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_one_minus_output_result",
+			"descriptionKey": "vfxgraph_one_minus_output_result_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"supportedInputs": [
+		{
+			"in": [
+				"genType"
+			],
+			"out": [
+				"genType"
+			]
+		}
+	],
+	"category": "Math",
+	"description": "Calculates the difference between 1 and the input value",
+	"version": "1.0.0",
+	"uniforms": [],
+	"parameters": [],
+	"externalVariables": [],
+	"TSPATH": "",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"outputPortTypeUpdate": "HighestInput",
+	"invokeString": "1.0 - %A%;",
+	"function": "GetOneMinus",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_one_minus_name",
+	"categoryKey": "vfxgraph_category_math",
+	"descriptionKey": "vfxgraph_one_minus_description"
+}

@@ -1,0 +1,42 @@
+{
+	"name": "Get Position",
+	"id": "ba93de72-de22-188c-eada-a333b7ca9ea3",
+	"inputs": [],
+	"outputs": [
+		{
+			"name": "Position",
+			"description": "The origin position of the particles",
+			"type": "Vector3f",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_get_position_output_position",
+			"descriptionKey": "vfxgraph_get_position_output_position_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"category": "Get Attribute",
+	"description": "Retrieves the origin position of the particles",
+	"version": "1.0.0",
+	"uniforms": [],
+	"parameters": [],
+	"externalVariables": [],
+	"TSPATH": "",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"outputPortTypeUpdate": "Default",
+	"invokeString": "position;",
+	"function": "GetPosition",
+	"attributes": [
+		"position"
+	],
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"prevAliases": [
+		"Get Attribute: position"
+	],
+	"nameKey": "vfxgraph_get_position_name",
+	"categoryKey": "vfxgraph_category_getattribute",
+	"descriptionKey": "vfxgraph_get_position_description"
+}

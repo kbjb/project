@@ -1,0 +1,25 @@
+[
+  {
+    "guid": {
+      "a": "f614b8ed-f9e7-be02-b113-99cfede0673d",
+      "b": ""
+    },
+    "extraType": "JSAssetFaceOcclusion",
+    "name": "脸部遮罩纹理",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-000000000224",
+        "propertyName": "JSAssetBaseReference_0"
+      }
+    ]
+  }
+]

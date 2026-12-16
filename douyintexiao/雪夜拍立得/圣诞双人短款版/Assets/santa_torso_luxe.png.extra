@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "bf5abde5-7582-e90b-6311-38fb3fea5d4d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "santa_torso_luxe",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\精修素材暂存\\santa_torso_luxe.png",
+    "references": []
+  }
+]

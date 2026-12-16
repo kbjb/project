@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "bf091946-f2f5-0fa9-cf7c-d50cb99adf79",
+      "b": ""
+    },
+    "extraType": "ResItemAlgorithmAsset",
+    "name": "脸蛋天才",
+    "version": "0.1.0",
+    "rttiType": "AlgorithmAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

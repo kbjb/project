@@ -1,0 +1,47 @@
+{
+	"name": "Set Texture Index",
+	"function": "SetTextureIndex",
+	"id": "c8fe0a05-3205-4f01-3b9a-bf377a116bf5",
+	"NodeType": "VFXGRAPHBLOCK",
+	"inputs": [
+		{
+			"name": "Texture Index",
+			"shaderName": "TextureIndex",
+			"description": "The texture index of particles",
+			"type": "Float",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_set_texture_index_input_textureindex",
+			"descriptionKey": "vfxgraph_set_texture_index_input_textureindex_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		}
+	],
+	"outputs": [],
+	"category": "Attribute Set",
+	"description": "Sets a texture index to the particles",
+	"version": "1.0.0",
+	"compatibleContexts": [
+		"Init",
+		"Update",
+		"Output",
+		"MeshOutput",
+		"AnimatedMeshOutput"
+	],
+	"attributes": [
+		"texIndex"
+	],
+	"methodBody": "texIndex = TextureIndex;",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"prevAliases": [
+		"SetTexIndex"
+	],
+	"limitedDraggable": true,
+	"nameKey": "vfxgraph_set_texture_index_name",
+	"categoryKey": "vfxgraph_category_attributeset",
+	"descriptionKey": "vfxgraph_set_texture_index_description"
+}

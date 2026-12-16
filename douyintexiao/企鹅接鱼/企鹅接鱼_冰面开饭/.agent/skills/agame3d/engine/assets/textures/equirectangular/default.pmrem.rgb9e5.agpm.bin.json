@@ -1,0 +1,35 @@
+{
+  "source": "14-Hamarikyu_Bridge_B_3k.hdr",
+  "sourceWorkspacePath": "environment-sources/14-Hamarikyu_Bridge_B_3k.hdr",
+  "inputSha256": "4997d1ed37c45284e2b910707bc99e870c737bcc61cfa9646fc2a5b17035cb4b",
+  "outputSha256": "e6b7f565e61f14b02f416eb52e74a7512b85502a2b3d7e28f174204576f4d75c",
+  "producer": "three-r186-ggx256-cpu-v2",
+  "bakeOptions": {
+    "grayscale": true,
+    "cubeSize": 128
+  },
+  "producerSourceSha256": "fd8c1b4557e78d86fe281501001729c54cd95f51bcc9eef5702ff6b28aa68b92",
+  "colorMode": "grayscale",
+  "colorSpace": "linear-sRGB",
+  "sourceResolution": [
+    3200,
+    1600
+  ],
+  "grayscaleMethod": "Rec.709 luminance before mipmaps and PMREM filtering",
+  "luminanceWeights": [
+    0.2126,
+    0.7152,
+    0.0722
+  ],
+  "width": 384,
+  "height": 512,
+  "cubeSize": 128,
+  "bytes": 786456,
+  "validation": {
+    "equalRGB": true,
+    "pixels": 196608,
+    "nonzero": 139776,
+    "brightest": 20.0625
+  },
+  "elapsedMs": 2554.22775
+}

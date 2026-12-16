@@ -1,0 +1,2162 @@
+{
+  "schema_version": 1,
+  "project_id": "b108fb70-d38b-4689-983e-edbdabc61a81",
+  "current_plan_id": null,
+  "plans": {},
+  "project_facts": {
+    "bindings": [],
+    "observations": [],
+    "evidence": [
+      {
+        "kind": "script",
+        "status": "passed",
+        "summary": "The latest run_otsc_check call completed without compilation errors.",
+        "result": {
+          "project_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra",
+          "tsconfig_path": "tsconfig.json",
+          "tsconfig_abs": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\tsconfig.json",
+          "command": "E:\\tool\\douyin ar\\Douyin AR\\otsc.exe",
+          "args": [
+            "-b",
+            "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\MCP\\temp\\otsc\\check-0esVc3\\tsconfig.noemit.json",
+            "--incremental",
+            "false",
+            "--pretty",
+            "false"
+          ],
+          "exit_code": 0,
+          "duration_ms": 420,
+          "stdout": "",
+          "stderr": "",
+          "timed_out": false,
+          "truncated": false,
+          "success": true
+        },
+        "coverage": "script",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\d77328479ae631ca5288ceaf93f393fe832fe9b10f6979399afb06a67a95cf5e.json",
+          "workspace_path": "facts/d77328479ae631ca5288ceaf93f393fe832fe9b10f6979399afb06a67a95cf5e.json",
+          "sha256": "d77328479ae631ca5288ceaf93f393fe832fe9b10f6979399afb06a67a95cf5e",
+          "size_bytes": 585,
+          "format": "json"
+        },
+        "id": "evidence.ab51b13c-a40f-4b75-b1e9-74c260dc6ef1",
+        "source": "tool",
+        "at": "2026-12-14T14:32:13.546Z",
+        "log_event_id": "gateway-731db3a3-96bd-4e16-978e-fc101820ee2b",
+        "session_id": "1-193e6ea4-7f29-4bcf-9300-88c027fae9ce",
+        "media_refs": []
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, … (executed=19, failed=0, skipped=0).",
+        "result": {
+          "executed": 19,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 730
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.3972,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 780
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.5639,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 790
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.2306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 795
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.7306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "omitted_count": 7
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\89d95a560cbee2784a5c6bbbdee27a05916c8637c8ee3ba8a837f3e20bd45693.json",
+          "workspace_path": "facts/89d95a560cbee2784a5c6bbbdee27a05916c8637c8ee3ba8a837f3e20bd45693.json",
+          "sha256": "89d95a560cbee2784a5c6bbbdee27a05916c8637c8ee3ba8a837f3e20bd45693",
+          "size_bytes": 2295,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "d30003ba097a8f268a7fb52b320d33f5628a0497290419ae14a9780d31ff7ee8.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe1.keyframes-1.jpg",
+            "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+          },
+          {
+            "source": "log",
+            "log_image_id": "8c96754a541dc4fbd419c09deac2000c7d1151ea15576fcaed995e09600a76c4.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe1.keyframes-2.jpg",
+            "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+          }
+        ],
+        "id": "evidence.98da5ca3-fa2d-42db-9881-458d4855d4d2",
+        "source": "tool",
+        "at": "2026-12-14T14:32:55.003Z",
+        "log_event_id": "gateway-7a1dba06-334a-43b3-99e8-b58c8a5be060",
+        "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7800
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.mp4",
+                "size_bytes": 12283606,
+                "duration_seconds": 7.866992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\1884cffb56ec8cc90d5d812d71ecb196b2e7cc3c189ed6994617b7d49d15ff4d.json",
+          "workspace_path": "facts/1884cffb56ec8cc90d5d812d71ecb196b2e7cc3c189ed6994617b7d49d15ff4d.json",
+          "sha256": "1884cffb56ec8cc90d5d812d71ecb196b2e7cc3c189ed6994617b7d49d15ff4d",
+          "size_bytes": 1130,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "fae265bd53e5451bf8d59389afb887cb615b18cc18f2aa5324fe4c156c1ba6d9.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory1.keyframes-1.jpg",
+            "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+          }
+        ],
+        "id": "evidence.e36a59d0-e681-412f-985c-d84a74d2f714",
+        "source": "tool",
+        "at": "2026-12-14T14:33:06.060Z",
+        "log_event_id": "gateway-2a2a9fc0-6e4a-4bf0-a8b8-05d54fbe15ac",
+        "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 3900
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.mp4",
+                "size_bytes": 6268302,
+                "duration_seconds": 3.933984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\38e12de215d3ccc4a1483d923db65302b6e781c8d4d5dc47b5869f0a82269ce5.json",
+          "workspace_path": "facts/38e12de215d3ccc4a1483d923db65302b6e781c8d4d5dc47b5869f0a82269ce5.json",
+          "sha256": "38e12de215d3ccc4a1483d923db65302b6e781c8d4d5dc47b5869f0a82269ce5",
+          "size_bytes": 1117,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "4d9ea0322fc6dac00d803c8f03b9da2605e91e6119966e0497076a967c8e272b.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full1.keyframes-1.jpg",
+            "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+          }
+        ],
+        "id": "evidence.62cbbfbe-6a50-4892-8a8d-92097a2a2810",
+        "source": "tool",
+        "at": "2026-12-14T14:33:12.715Z",
+        "log_event_id": "gateway-502d131a-84bd-4da6-ac6e-f9d41b1aa6bd",
+        "session_id": "2-433e7c6f-f3fa-44ef-ace2-321384a7c1e8"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 8900
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.mp4",
+                "size_bytes": 13889716,
+                "duration_seconds": 8.866992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\9518bf17b356e7545e9071b0ee6600ab59f6b06f2fe4048028db591dc8b832c2.json",
+          "workspace_path": "facts/9518bf17b356e7545e9071b0ee6600ab59f6b06f2fe4048028db591dc8b832c2.json",
+          "sha256": "9518bf17b356e7545e9071b0ee6600ab59f6b06f2fe4048028db591dc8b832c2",
+          "size_bytes": 1134,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "6df692c8e4857d9e75d53c4fcd5715a1fd7fe94b80408f9c8c4432e0ebea7f72.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF1.keyframes-1.jpg",
+            "session_id": "3-03aa9599-fafe-44e5-8e00-0900b08801e0"
+          }
+        ],
+        "id": "evidence.c978333e-8752-4d5e-afda-3e0ecec24263",
+        "source": "tool",
+        "at": "2026-12-14T14:33:50.217Z",
+        "log_event_id": "gateway-378c5f0f-0592-4248-baf3-e177ba1af5b1",
+        "session_id": "3-03aa9599-fafe-44e5-8e00-0900b08801e0"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 6600
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.mp4",
+                "size_bytes": 10155392,
+                "duration_seconds": 6.666992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\cbb815a33dd052a7d899111f2692fc2405e0c4242be0dab99625934ada472fc6.json",
+          "workspace_path": "facts/cbb815a33dd052a7d899111f2692fc2405e0c4242be0dab99625934ada472fc6.json",
+          "sha256": "cbb815a33dd052a7d899111f2692fc2405e0c4242be0dab99625934ada472fc6",
+          "size_bytes": 1118,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "b57afb8c38cead78364a1a537810b99736d1d0cf9e280eea8fef50758aeabe8e.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm1.keyframes-1.jpg",
+            "session_id": "3-03aa9599-fafe-44e5-8e00-0900b08801e0"
+          }
+        ],
+        "id": "evidence.c27185b9-5698-4051-b139-11e53bf715a8",
+        "source": "tool",
+        "at": "2026-12-14T14:33:59.961Z",
+        "log_event_id": "gateway-c60c21fc-ae77-4d4a-be73-fd5d5e348ed5",
+        "session_id": "3-03aa9599-fafe-44e5-8e00-0900b08801e0"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7540
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.mp4",
+                "size_bytes": 12022344,
+                "duration_seconds": 7.533984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\59385daa1f7a2b9138098eed9fefb38475f2de87fe68fa27b4df1ad01fd61e9c.json",
+          "workspace_path": "facts/59385daa1f7a2b9138098eed9fefb38475f2de87fe68fa27b4df1ad01fd61e9c.json",
+          "sha256": "59385daa1f7a2b9138098eed9fefb38475f2de87fe68fa27b4df1ad01fd61e9c",
+          "size_bytes": 1134,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "19174266887895713c06dda5ecefe3981312df88d16e1e92a47e959fdb51f633.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF2.keyframes-1.jpg",
+            "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+          }
+        ],
+        "id": "evidence.397f3acb-3969-4686-9277-6b3ddc89d2de",
+        "source": "tool",
+        "at": "2026-12-14T14:36:31.304Z",
+        "log_event_id": "gateway-2873306c-c6f1-47e2-b512-8e1dc6b40b58",
+        "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7850
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.mp4",
+                "size_bytes": 12323593,
+                "duration_seconds": 7.833984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\0b3f270beb58e8a866f0ab4526de18781d8b616ba009fc85c0b5ef47c72b0554.json",
+          "workspace_path": "facts/0b3f270beb58e8a866f0ab4526de18781d8b616ba009fc85c0b5ef47c72b0554.json",
+          "sha256": "0b3f270beb58e8a866f0ab4526de18781d8b616ba009fc85c0b5ef47c72b0554",
+          "size_bytes": 1130,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "eab01cce62bbd60c5072781bcb24e41788cd4e36b67fea7d5199854c493bd8d8.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory2.keyframes-1.jpg",
+            "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+          }
+        ],
+        "id": "evidence.4c5e575b-3e93-4296-ab99-17b628fbb633",
+        "source": "tool",
+        "at": "2026-12-14T14:36:42.659Z",
+        "log_event_id": "gateway-f11bc5d6-d52b-4f13-a169-3753b585aef8",
+        "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 6950
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.mp4",
+                "size_bytes": 11040034,
+                "duration_seconds": 6.933984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\9e902ced0d03352e2af4857acf5eea7cc0c1c1024259b7f6d8eb47d2c36f5893.json",
+          "workspace_path": "facts/9e902ced0d03352e2af4857acf5eea7cc0c1c1024259b7f6d8eb47d2c36f5893.json",
+          "sha256": "9e902ced0d03352e2af4857acf5eea7cc0c1c1024259b7f6d8eb47d2c36f5893",
+          "size_bytes": 1118,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "529ad6b16d83b3e2de2d25a123a7ca8883b7a6e73263cfb69f7763f4661f40cc.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Tilt2.keyframes-1.jpg",
+            "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+          }
+        ],
+        "id": "evidence.4e31e1fc-e8d5-42b0-9543-50201ebc66ce",
+        "source": "tool",
+        "at": "2026-12-14T14:36:52.986Z",
+        "log_event_id": "gateway-00c9f11c-c0d3-4c09-8230-f678229d452b",
+        "session_id": "4-a82cf635-6db7-4e62-97ae-7f0542319611"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7650
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.mp4",
+                "size_bytes": 12321828,
+                "duration_seconds": 7.733984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\833e1795ac94755885316e692c2a175de7a8998e9b381c13dbf28c1e810adc0a.json",
+          "workspace_path": "facts/833e1795ac94755885316e692c2a175de7a8998e9b381c13dbf28c1e810adc0a.json",
+          "sha256": "833e1795ac94755885316e692c2a175de7a8998e9b381c13dbf28c1e810adc0a",
+          "size_bytes": 1130,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "3a6d3e265d4fd6530e0608c3806414cb54c827a6aa0eecdcb847aa6d3515f788.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory3.keyframes-1.jpg",
+            "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+          }
+        ],
+        "id": "evidence.aa892282-e556-49b5-ab6b-c85086ee2b45",
+        "source": "tool",
+        "at": "2026-12-14T14:37:45.143Z",
+        "log_event_id": "gateway-3bd520a6-4c4a-4f8d-9fa1-69066640df42",
+        "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 4100
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.mp4",
+                "size_bytes": 6898292,
+                "duration_seconds": 4.133984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\ce57b429c17a4d4cc5b4efd34b1205d0415e2a74dc8bb485edd93b6f53807ef6.json",
+          "workspace_path": "facts/ce57b429c17a4d4cc5b4efd34b1205d0415e2a74dc8bb485edd93b6f53807ef6.json",
+          "sha256": "ce57b429c17a4d4cc5b4efd34b1205d0415e2a74dc8bb485edd93b6f53807ef6",
+          "size_bytes": 1117,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "06fd72e89662847c8f578bef311ddefdaccd5ce352904cd336f773fba24df4d4.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full3.keyframes-1.jpg",
+            "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+          }
+        ],
+        "id": "evidence.91a311cb-c2b8-423f-9b57-d347019681d1",
+        "source": "tool",
+        "at": "2026-12-14T14:37:52.063Z",
+        "log_event_id": "gateway-42fcfb2d-973d-46e0-875f-29f201de9f0b",
+        "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7550
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.mp4",
+                "size_bytes": 11724923,
+                "duration_seconds": 7.466992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\5e86fb1082194ced8eeb87574b5de47bc59f4d489c8c6ebfa74c168fd3c48ab8.json",
+          "workspace_path": "facts/5e86fb1082194ced8eeb87574b5de47bc59f4d489c8c6ebfa74c168fd3c48ab8.json",
+          "sha256": "5e86fb1082194ced8eeb87574b5de47bc59f4d489c8c6ebfa74c168fd3c48ab8",
+          "size_bytes": 1134,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "f80c34433762738a747abc03ce7018a4dee7c42588f1f3054c0d7d514359fabe.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF3.keyframes-1.jpg",
+            "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+          }
+        ],
+        "id": "evidence.0e92da15-5503-4d31-a8d6-aa5bfda95faa",
+        "source": "tool",
+        "at": "2026-12-14T14:38:02.711Z",
+        "log_event_id": "gateway-82d12e28-1040-48c9-a7c0-32985db4fa0a",
+        "session_id": "5-b196705d-f545-4dc1-82ea-dc9504a1ec36"
+      },
+      {
+        "kind": "script",
+        "status": "passed",
+        "summary": "The latest run_otsc_check call completed without compilation errors.",
+        "result": {
+          "project_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra",
+          "tsconfig_path": "tsconfig.json",
+          "tsconfig_abs": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\tsconfig.json",
+          "command": "E:\\tool\\douyin ar\\Douyin AR\\otsc.exe",
+          "args": [
+            "-b",
+            "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Instances\\Instance2\\MCP\\temp\\otsc\\check-ghsQKx\\tsconfig.noemit.json",
+            "--incremental",
+            "false",
+            "--pretty",
+            "false"
+          ],
+          "exit_code": 0,
+          "duration_ms": 431,
+          "stdout": "",
+          "stderr": "",
+          "timed_out": false,
+          "truncated": false,
+          "success": true
+        },
+        "coverage": "script",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\f5a7171aac2f218ee8bbf0d3a177188df6db49d496946998e27c2707b49d295b.json",
+          "workspace_path": "facts/f5a7171aac2f218ee8bbf0d3a177188df6db49d496946998e27c2707b49d295b.json",
+          "sha256": "f5a7171aac2f218ee8bbf0d3a177188df6db49d496946998e27c2707b49d295b",
+          "size_bytes": 585,
+          "format": "json"
+        },
+        "id": "evidence.e33afa5f-43d9-4039-9ebf-041e5d729fca",
+        "source": "tool",
+        "at": "2026-12-14T14:38:57.535Z",
+        "log_event_id": "gateway-08119c46-7756-4106-80fb-343aca11b07e",
+        "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4",
+        "media_refs": []
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7600
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.mp4",
+                "size_bytes": 11352087,
+                "duration_seconds": 7.566992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\0fee635bb6bef27a88c40fd793c497c7fa62a7c9111037d10130db126c84de8b.json",
+          "workspace_path": "facts/0fee635bb6bef27a88c40fd793c497c7fa62a7c9111037d10130db126c84de8b.json",
+          "sha256": "0fee635bb6bef27a88c40fd793c497c7fa62a7c9111037d10130db126c84de8b",
+          "size_bytes": 1130,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "bc8252bfed97bfba800b2479cf5657082374e3c2e4dab3d2db04647fe36f0e19.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4.keyframes-1.jpg",
+            "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+          }
+        ],
+        "id": "evidence.517edd34-cc88-4618-b6be-367e79c772b6",
+        "source": "tool",
+        "at": "2026-12-14T14:39:08.480Z",
+        "log_event_id": "gateway-c10df655-45d3-4359-94eb-ab5a0d5849dc",
+        "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7700
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.mp4",
+                "size_bytes": 11502053,
+                "duration_seconds": 7.666992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\942c621c31b90ba51130a30b5edf4c27b85dc1e87b732e98be0cd18de7c6fb46.json",
+          "workspace_path": "facts/942c621c31b90ba51130a30b5edf4c27b85dc1e87b732e98be0cd18de7c6fb46.json",
+          "sha256": "942c621c31b90ba51130a30b5edf4c27b85dc1e87b732e98be0cd18de7c6fb46",
+          "size_bytes": 1134,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "69a7b0543abedbc280f4c0b0d655f10d83fb22c708a8920a765625201ed493eb.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\VictoryF4.keyframes-1.jpg",
+            "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+          }
+        ],
+        "id": "evidence.570c8b12-23c5-48e5-909a-94724e11ef6f",
+        "source": "tool",
+        "at": "2026-12-14T14:39:19.611Z",
+        "log_event_id": "gateway-d490930a-91ba-4c68-b674-b80e60dc3647",
+        "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 4100
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.mp4",
+                "size_bytes": 6982913,
+                "duration_seconds": 4.133984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\c84c50eadf678bc671dfe62b8c7506fb78db5692635540ac4df42f2ed074edcb.json",
+          "workspace_path": "facts/c84c50eadf678bc671dfe62b8c7506fb78db5692635540ac4df42f2ed074edcb.json",
+          "sha256": "c84c50eadf678bc671dfe62b8c7506fb78db5692635540ac4df42f2ed074edcb",
+          "size_bytes": 1117,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "58ea0f5387e1e38ce0a2ead71580fc3206a79f994bcd96bb4efdebc7da7133d2.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Full4.keyframes-1.jpg",
+            "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+          }
+        ],
+        "id": "evidence.5465b562-6da5-4221-999b-34d2164ad183",
+        "source": "tool",
+        "at": "2026-12-14T14:39:26.660Z",
+        "log_event_id": "gateway-b50ac544-a201-4bf4-8aef-a24548737fe4",
+        "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, wait:success, touch:success, … (executed=21, failed=0, skipped=0).",
+        "result": {
+          "executed": 21,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 820
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.3972,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 875
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.5639,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 860
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.2306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 830
+              }
+            },
+            {
+              "command_type": "touch",
+              "status": "success",
+              "result": {
+                "x": 0.7306,
+                "y": 0.8984,
+                "action": "touch"
+              }
+            },
+            {
+              "omitted_count": 9
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\39a2a76dd4175b54e8b9541f1890f093864cb84585bb4431af2ef619364186cd.json",
+          "workspace_path": "facts/39a2a76dd4175b54e8b9541f1890f093864cb84585bb4431af2ef619364186cd.json",
+          "sha256": "39a2a76dd4175b54e8b9541f1890f093864cb84585bb4431af2ef619364186cd",
+          "size_bytes": 2466,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "ebc7356ff8c50305e55f3f83de367540116104afd675f5f34d7567fa7d85a2e4.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe4.keyframes-1.jpg",
+            "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "02876a35603dbd98b8e3af2b36a08fa2cc217eeffc366c1df2587f53bf4073d6.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Wardrobe4.keyframes-2.jpg",
+            "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+          }
+        ],
+        "id": "evidence.7cfdcb46-65a8-4d1f-9c82-155349e256f6",
+        "source": "tool",
+        "at": "2026-12-14T14:39:40.094Z",
+        "log_event_id": "gateway-4a35c6f4-c349-4a29-9ee0-97bf545928da",
+        "session_id": "6-427cd949-251e-47cd-a2a1-1c89250bf9e4"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 7950
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.mp4",
+                "size_bytes": 12502161,
+                "duration_seconds": 7.933984,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\08b3871f711d388b04d1b01af4de3a382c52510168935a152beb66e525f79555.json",
+          "workspace_path": "facts/08b3871f711d388b04d1b01af4de3a382c52510168935a152beb66e525f79555.json",
+          "sha256": "08b3871f711d388b04d1b01af4de3a382c52510168935a152beb66e525f79555",
+          "size_bytes": 1134,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "e0d64286f9a4c5ec1ba91bedf02b3a7f16d2e1e15ba3ede5ffe615939f7f9d70.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Victory4b.keyframes-1.jpg",
+            "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+          }
+        ],
+        "id": "evidence.822c9f2f-c834-4c03-b467-420d739105e5",
+        "source": "tool",
+        "at": "2026-12-14T14:40:04.433Z",
+        "log_event_id": "gateway-00b40e12-adaa-46ed-89be-c64b1c26b779",
+        "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 8900
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.mp4",
+                "size_bytes": 14093839,
+                "duration_seconds": 9,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.keyframes-1.jpg",
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.keyframes-2.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\ebb92522df0255595b347f439cef73ce31a17676ff65ab803a5a0086fe759d8b.json",
+          "workspace_path": "facts/ebb92522df0255595b347f439cef73ce31a17676ff65ab803a5a0086fe759d8b.json",
+          "sha256": "ebb92522df0255595b347f439cef73ce31a17676ff65ab803a5a0086fe759d8b",
+          "size_bytes": 1202,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "db5bde671d4fe387c70d360b7f9b0a6621122ed80d6d6da1f21aa72f694f8b19.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.keyframes-1.jpg",
+            "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+          },
+          {
+            "source": "log",
+            "log_image_id": "7753188dcdf5dee380406d2a4978c9355604fe64bbed0da58c962bd2d625db5d.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Pitch4.keyframes-2.jpg",
+            "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+          }
+        ],
+        "id": "evidence.7cf88055-9c56-438c-8d05-7d0a2debdf85",
+        "source": "tool",
+        "at": "2026-12-14T14:40:17.048Z",
+        "log_event_id": "gateway-5d3d0188-00bc-451b-9bdb-f553904d118a",
+        "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+      },
+      {
+        "tool": "interact_by_dsl",
+        "status": "success",
+        "summary": "interact_by_dsl: reset_preview:success, wait:success, start_record_video:success, start_preview_shot:success, wait:success, stop_preview_shot:success, stop_record_video:success (executed=7, failed=0, skipped=0).",
+        "result": {
+          "executed": 7,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 700
+              }
+            },
+            {
+              "command_type": "start_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.mp4",
+                "max_duration_seconds": 120
+              }
+            },
+            {
+              "command_type": "start_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 6820
+              }
+            },
+            {
+              "command_type": "stop_preview_shot",
+              "status": "success",
+              "result": {
+                "success": true,
+                "simulated": false
+              }
+            },
+            {
+              "command_type": "stop_record_video",
+              "status": "success",
+              "result": {
+                "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.mp4",
+                "size_bytes": 10801700,
+                "duration_seconds": 6.866992,
+                "keyframes": {
+                  "images": [
+                    "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.keyframes-1.jpg"
+                  ],
+                  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.keyframes.json"
+                }
+              }
+            }
+          ]
+        },
+        "intention": "仅在本机录制项目验收",
+        "coverage": "capture_or_execution_only",
+        "valid": true,
+        "result_ref": {
+          "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\.mcp_agent\\facts\\f979956eae30cb8fdebcbd919095e6468267eacb5fa0c65b61ee963599d5593e.json",
+          "workspace_path": "facts/f979956eae30cb8fdebcbd919095e6468267eacb5fa0c65b61ee963599d5593e.json",
+          "sha256": "f979956eae30cb8fdebcbd919095e6468267eacb5fa0c65b61ee963599d5593e",
+          "size_bytes": 1118,
+          "format": "json"
+        },
+        "preview_capture": {
+          "screenshot": false,
+          "recording": true,
+          "recording_requested": true
+        },
+        "media_refs": [
+          {
+            "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.mp4"
+          },
+          {
+            "source": "log",
+            "log_image_id": "89cbed4fa8a103a3c702eee6ed5a1bc3b0668c75385fd67c7f3ee8c5146bdd4b.jpg",
+            "mime_type": "image/jpeg",
+            "role": "recording_keyframes",
+            "source_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\Palm4.keyframes-1.jpg",
+            "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+          }
+        ],
+        "id": "evidence.783fa921-d15a-471b-bf8c-e4bf9c54119a",
+        "source": "tool",
+        "at": "2026-12-14T14:40:27.043Z",
+        "log_event_id": "gateway-3d4f9d42-fd25-40a5-b9db-23b34574afad",
+        "session_id": "7-d57ac9ad-4c12-496f-9dea-1237f2442d1e"
+      }
+    ],
+    "knowledge": []
+  }
+}

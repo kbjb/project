@@ -1,0 +1,109 @@
+[
+  {
+    "guid": {
+      "a": "32ca823b-f039-7245-6268-c0c15e780dd3",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "像素化",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "074c1fd8-f4dc-efee-f60e-7d115cbd0127"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7390350822476972095\\预置体\\像素化.prefab",
+    "references": [
+      {
+        "guid": "074c1fd8-f4dc-efee-f60e-7d115cbd0127",
+        "propertyName": "0"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "12c92602-d368-d727-ac42-c24057f38aa9",
+          "b": ""
+        },
+        "objGuid": "Guid(5615018390557640562, 13849628338276882096)",
+        "extraType": "Entity",
+        "name": "像素化",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_post_effect"
+      },
+      {
+        "guid": {
+          "a": "d17aca0c-5dca-5b65-ea79-f531b8e7e3ba",
+          "b": ""
+        },
+        "objGuid": "Guid(5071689732660628419, 4729009317590673052)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "bbc6a5aa-9fd8-1b56-1d55-873955a881ea",
+          "b": ""
+        },
+        "objGuid": "Guid(4938240854111143586, 2519218811834904251)",
+        "extraType": "Camera",
+        "name": "Camera",
+        "rttiType": "Camera",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "maskTexture": {
+          "_copiedToProj": false,
+          "_guid": "00000000-0000-0000-0000-000000000802",
+          "_isVector": false,
+          "_isResItem": false
+        }
+      },
+      {
+        "guid": {
+          "a": "cfdd1cc4-08f4-97ed-31ad-b0c0c41e8913",
+          "b": ""
+        },
+        "objGuid": "Guid(5388988442787562249, 3689652052409596325)",
+        "extraType": "PostProcess",
+        "name": "PostProcess",
+        "rttiType": "PostProcess",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "postProcessList": [
+          13
+        ]
+      }
+    ],
+    "effectNodeType": 7,
+    "dependencyData": []
+  }
+]

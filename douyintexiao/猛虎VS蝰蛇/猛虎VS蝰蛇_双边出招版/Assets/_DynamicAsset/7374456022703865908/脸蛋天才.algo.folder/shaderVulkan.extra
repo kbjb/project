@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "cdf9ed78-04f0-cacb-5670-a64f08f42635",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "shaderVulkan",
+    "expandInPanel": false,
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "objGuid": ""
+  }
+]

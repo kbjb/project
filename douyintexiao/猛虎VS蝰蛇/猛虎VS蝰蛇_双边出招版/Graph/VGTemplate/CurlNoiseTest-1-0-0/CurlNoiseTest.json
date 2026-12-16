@@ -1,0 +1,93 @@
+{
+	"id": "8571ee34-f709-0887-ca0d-78d0ef037b7c",
+	"name": "Curl Noise",
+	"category": "Sample",
+	"function": "CurlNoiseTest",
+	"NodeType": "VFXGRAPHOPERATOR",
+	"inputs": [
+		{
+			"name": "Coordinate",
+			"shaderName": "Coordinate",
+			"type": "Vec2",
+			"default": {
+				"x": 0.001,
+				"y": 0.001,
+				"z": 0.001
+			},
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The coordinate in the noise field",
+			"nameKey": "vfxgraph_curl_noise_input_coordinate",
+			"descriptionKey": "vfxgraph_curl_noise_input_coordinate_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		},
+		{
+			"name": "Noise Scale",
+			"shaderName": "NoiseScale",
+			"type": "Float",
+			"default": 1.002,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The scaling factor that is applied to each octave. Noise Scale is used only when Octaves is set to a value greather than 1.",
+			"nameKey": "vfxgraph_curl_noise_input_noisescale",
+			"descriptionKey": "vfxgraph_curl_noise_input_noisescale_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Frequency",
+			"shaderName": "Frequency",
+			"type": "Float",
+			"default": 1.002,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The period in which the noise is sampled. A higher frequency results in more frequent noise change.",
+			"nameKey": "vfxgraph_curl_noise_input_frequency",
+			"descriptionKey": "vfxgraph_curl_noise_input_frequency_description",
+			"displayType": "Float",
+			"displayTypeKey": "graph_type_float"
+		},
+		{
+			"name": "Octave",
+			"shaderName": "Octave",
+			"type": "Int",
+			"default": 4,
+			"allowedTypes": [],
+			"isShowColor": false,
+			"description": "The number of layers of noise. More octaves create a more varied look, but require more resources to calculate.",
+			"nameKey": "vfxgraph_curl_noise_input_octave",
+			"descriptionKey": "vfxgraph_curl_noise_input_octave_description",
+			"displayType": "Int",
+			"displayTypeKey": "graph_type_int"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Result",
+			"shaderName": "CurlNoiseOutput",
+			"type": "Vector3f",
+			"description": "The noise value at the specified coordinate",
+			"nameKey": "vfxgraph_curl_noise_output_result",
+			"descriptionKey": "vfxgraph_curl_noise_output_result_description",
+			"displayType": "Vec3",
+			"displayTypeKey": "graph_type_vec3"
+		}
+	],
+	"uniforms": [],
+	"parameters": [],
+	"invokeString": "curlNoise(%Coordinate%, %NoiseScale%, %Frequency%, %Octave%);",
+	"outputPortTypeUpdate": "Default",
+	"externalVariables": [],
+	"description": "Samples a noise value within a specified range in two dimensions and generates a turbulent noise",
+	"version": "1.0.0",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_curl_noise_name",
+	"categoryKey": "vfxgraph_category_sample",
+	"descriptionKey": "vfxgraph_curl_noise_description"
+}

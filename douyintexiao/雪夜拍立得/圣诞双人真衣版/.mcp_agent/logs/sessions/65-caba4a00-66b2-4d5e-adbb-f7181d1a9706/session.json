@@ -1,0 +1,19 @@
+{
+  "contextId": "dyeh-mcp-12b1aed0-2e4d-4e22-a532-f5daf4d6102b",
+  "projectId": "1b84fabb-8d2f-7f75-98d3-efa0bf57177f",
+  "projectPath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞变装双人版",
+  "instanceId": "1",
+  "client": {
+    "agentId": "external",
+    "mcpSessionId": "dyeh-mcp-12b1aed0-2e4d-4e22-a532-f5daf4d6102b"
+  },
+  "sessionId": "65-caba4a00-66b2-4d5e-adbb-f7181d1a9706",
+  "startedAt": "2026-12-13T14:21:40.151Z",
+  "status": "running",
+  "fornaxTraces": [
+    {
+      "traceId": "2b567606bb57d29e6eef47e5d01f0d68",
+      "logId": "2a1a50cb5f1ab3aed06ea6be8f377f0e"
+    }
+  ]
+}

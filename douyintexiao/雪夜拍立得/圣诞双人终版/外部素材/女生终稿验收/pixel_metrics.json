@@ -1,0 +1,138 @@
+{
+  "runtime": {
+    "crown": {
+      "old": {
+        "center_alpha_peak": 234,
+        "px_alpha128": 53.543,
+        "px_alpha35": 70.761,
+        "center_integrated_alpha": 50.925,
+        "mean_493_599": 120.19
+      },
+      "now": {
+        "center_alpha_peak": 63,
+        "px_alpha128": 0,
+        "px_alpha35": 31.25,
+        "center_integrated_alpha": 8.38,
+        "mean_493_599": 19.652
+      },
+      "changed_pixel_count": 33423,
+      "changed_outside_band": 0,
+      "changed_rgb": 0,
+      "alpha_raised": 0
+    },
+    "ice": {
+      "old": {
+        "alpha_peak": 178,
+        "RGB": [
+          222.616,
+          238.15,
+          250.361
+        ],
+        "alpha_mean_20plus": 109.79,
+        "mass": 719.365,
+        "mass3": [
+          163.247,
+          324.373,
+          231.745
+        ],
+        "head_mid_tail_pct": [
+          22.693,
+          45.092,
+          32.215
+        ],
+        "longest_x_run_at_alpha51": 30,
+        "gap_columns_60_165_at_alpha51": 12
+      },
+      "now": {
+        "alpha_peak": 178,
+        "RGB": [
+          222.628,
+          238.023,
+          250.439
+        ],
+        "alpha_mean_20plus": 109.009,
+        "mass": 719.114,
+        "mass3": [
+          120.651,
+          245.651,
+          352.812
+        ],
+        "head_mid_tail_pct": [
+          16.778,
+          34.16,
+          49.062
+        ],
+        "longest_x_run_at_alpha51": 16,
+        "gap_columns_60_165_at_alpha51": 33
+      }
+    }
+  },
+  "master": {
+    "crown": {
+      "old": {
+        "center_alpha_peak": 234,
+        "px_alpha128": 53.543,
+        "px_alpha35": 70.761,
+        "center_integrated_alpha": 50.925,
+        "mean_493_599": 120.19
+      },
+      "now": {
+        "center_alpha_peak": 63,
+        "px_alpha128": 0,
+        "px_alpha35": 31.25,
+        "center_integrated_alpha": 8.38,
+        "mean_493_599": 19.652
+      },
+      "changed_pixel_count": 33423,
+      "changed_outside_band": 0,
+      "changed_rgb": 0,
+      "alpha_raised": 0
+    },
+    "ice": {
+      "old": {
+        "alpha_peak": 178,
+        "RGB": [
+          222.616,
+          238.15,
+          250.361
+        ],
+        "alpha_mean_20plus": 109.79,
+        "mass": 719.365,
+        "mass3": [
+          163.247,
+          324.373,
+          231.745
+        ],
+        "head_mid_tail_pct": [
+          22.693,
+          45.092,
+          32.215
+        ],
+        "longest_x_run_at_alpha51": 30,
+        "gap_columns_60_165_at_alpha51": 12
+      },
+      "now": {
+        "alpha_peak": 178,
+        "RGB": [
+          222.628,
+          238.023,
+          250.439
+        ],
+        "alpha_mean_20plus": 109.009,
+        "mass": 719.114,
+        "mass3": [
+          120.651,
+          245.651,
+          352.812
+        ],
+        "head_mid_tail_pct": [
+          16.778,
+          34.16,
+          49.062
+        ],
+        "longest_x_run_at_alpha51": 16,
+        "gap_columns_60_165_at_alpha51": 33
+      }
+    }
+  }
+}

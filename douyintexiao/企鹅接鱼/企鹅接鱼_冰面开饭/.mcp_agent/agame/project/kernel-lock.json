@@ -1,0 +1,12 @@
+{
+  "protocol": 1,
+  "version": "0.1.0",
+  "releaseId": "5675c3bb9d379b07e963",
+  "files": {
+    "runtime.js": "4780c8889404f1c019b0b427af8503946c96d61006142edee87b0b4e3a55e3d0",
+    "frame.html": "d91741b7f1ac1a3049505368e6ce04d82361de688b5126c9cf031abd071abda4",
+    "enums.json": "3bc81e90ade41fb3a986dd15731d29e19e1170d65331033068215ff714d91e9c"
+  },
+  "scope": "declared-runtime-v1",
+  "entry": "/internal/agame/releases/5675c3bb9d379b07e963/frame.html"
+}

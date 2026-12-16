@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "86385209-48a4-1b49-43a6-79a0348a4bb6",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "deer_dress",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人雪绒版\\外部素材\\deer_dress.png",
+    "references": []
+  }
+]

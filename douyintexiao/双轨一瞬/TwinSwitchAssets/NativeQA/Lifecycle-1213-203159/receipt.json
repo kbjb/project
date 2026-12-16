@@ -1,0 +1,199 @@
+{
+  "executed": 22,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "reset_preview",
+      "status": "success",
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 850
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "start_record_video",
+      "status": "success",
+      "result": {
+        "path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Lifecycle-1213-203159\\Lifecycle.mp4",
+        "max_duration_seconds": 120
+      }
+    },
+    {
+      "command_type": "start_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 2410
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 741
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.45,
+        "y": 0.47,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 471
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 2110
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "stop_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": false
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 260
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "start_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 410
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "stop_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": false
+      }
+    },
+    {
+      "command_type": "stop_record_video",
+      "status": "success",
+      "result": {
+        "path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Lifecycle-1213-203159\\Lifecycle.mp4",
+        "size_bytes": 9801926,
+        "duration_seconds": 6.533984,
+        "keyframes": {
+          "images": [
+            "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Lifecycle-1213-203159\\Lifecycle.keyframes-1.jpg",
+            "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Lifecycle-1213-203159\\Lifecycle.keyframes-2.jpg"
+          ],
+          "manifest_path": "C:\\Users\\dream\\Downloads\\TwinSwitchAssets\\NativeQA\\Lifecycle-1213-203159\\Lifecycle.keyframes.json"
+        }
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "evidence.ebe7f8a5-e12d-4cf8-bcf3-84146e50bbc3"
+    ]
+  }
+}

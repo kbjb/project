@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "cf8c40b1-9987-f6cb-7317-be2c85ac2718",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "像素化",
+    "version": "0.1.0",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": true
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

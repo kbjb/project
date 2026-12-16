@@ -1,0 +1,43 @@
+{
+	"name": "Set Custom Attribute",
+	"function": "SetCustomAttribute",
+	"id": "dff33bd6-1d3b-4d0c-a24e-3e47f0613016",
+	"NodeType": "VFXGRAPHBLOCK",
+	"inputs": [
+		{
+			"name": "A",
+			"shaderName": "In",
+			"description": "The custom attribute of the particles",
+			"type": "Vec4",
+			"allowedTypes": [],
+			"nameKey": "vfxgraph_set_custom_attribute_input_a",
+			"descriptionKey": "vfxgraph_set_custom_attribute_input_a_description",
+			"displayType": "Vec4",
+			"displayTypeKey": "graph_type_vec4"
+		}
+	],
+	"outputs": [],
+	"category": "Attribute Set",
+	"description": "Sets the specified custom attribute of the particles",
+	"version": "1.0.0",
+	"compatibleContexts": [
+		"Init",
+		"Update",
+		"Output",
+		"MeshOutput",
+		"AnimatedMeshOutput"
+	],
+	"attributes": [
+		"customAttribute"
+	],
+	"methodBody": "customAttribute = In;",
+	"TSPATH": "",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nameKey": "vfxgraph_set_custom_attribute_name",
+	"categoryKey": "vfxgraph_category_attributeset",
+	"descriptionKey": "vfxgraph_set_custom_attribute_description"
+}

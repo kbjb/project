@@ -1,0 +1,19 @@
+{
+  "contextId": "dyeh-mcp-e361cbe2-a087-47ae-8e07-0e0612c58293",
+  "projectId": "69f40af9-74ca-9e4a-e7b6-5678fd67967b",
+  "projectPath": "C:\\Users\\dream\\Downloads\\企鹅接鱼_冰面开饭",
+  "instanceId": "1",
+  "client": {
+    "agentId": "external",
+    "mcpSessionId": "dyeh-mcp-e361cbe2-a087-47ae-8e07-0e0612c58293"
+  },
+  "sessionId": "16-864ebcbd-8135-437a-8419-5dfde849a39f",
+  "startedAt": "2026-12-13T11:51:34.392Z",
+  "status": "running",
+  "fornaxTraces": [
+    {
+      "traceId": "306d2271592760013b16b66f67f2ce02",
+      "logId": "4f9bc0402302f2c6833fc66eb3f5ad78"
+    }
+  ]
+}

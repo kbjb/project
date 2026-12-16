@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "544a1a51-6106-0879-a99a-83e7a0153bb8",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "IMG_2872(1) 拷贝",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\Desktop\\IMG_2872(1) 拷贝.png",
+    "references": []
+  }
+]

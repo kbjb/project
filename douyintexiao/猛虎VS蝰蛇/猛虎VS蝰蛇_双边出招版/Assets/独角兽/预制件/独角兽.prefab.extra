@@ -1,0 +1,186 @@
+[
+  {
+    "guid": {
+      "a": "87b049b6-7f4a-4aa9-9abc-268780ec9852",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "独角兽",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "31323334353637383930313233343536:2fa66deed67e141abfe97ad59f522e4db643be5348e8b9c606fb1d3138461e16",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "1dee12d0-84e6-2049-d6ac-b1efa410f3f4"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\Erazer\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\EHpackage\\7516845084672032777\\预制件\\独角兽.prefab",
+    "references": [
+      {
+        "guid": "1dee12d0-84e6-2049-d6ac-b1efa410f3f4",
+        "propertyName": "0"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "23d9f3e1-796a-f6e7-8e19-ce72a5417ec6",
+          "b": ""
+        },
+        "objGuid": "Guid(4613495676813803179, 4382497435059655082)",
+        "extraType": "Entity",
+        "name": "独角兽",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_2D_foreground",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "b31657c7-4857-5630-7dfc-384222fa74bd",
+          "b": ""
+        },
+        "objGuid": "Guid(4995657775374675192, 4907431303200544143)",
+        "extraType": "ScreenTransform",
+        "name": "2D 变换",
+        "rttiType": "ScreenTransform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "linkageSize": 0,
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "inspectorUICtx": "{}"
+      },
+      {
+        "guid": {
+          "a": "c92d4715-e036-090d-a83e-43ee57bcad0e",
+          "b": ""
+        },
+        "objGuid": "Guid(4686143821692358696, 10189606157327863683)",
+        "extraType": "ScreenTransform",
+        "name": "2D 变换",
+        "rttiType": "ScreenTransform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "linkageSize": 0,
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "inspectorUICtx": "{}"
+      },
+      {
+        "guid": {
+          "a": "2661f121-74e7-a2ac-ed22-b10c2bd14d6a",
+          "b": ""
+        },
+        "objGuid": "Guid(5665336740786310406, 11267215780535926157)",
+        "extraType": "Entity",
+        "name": "独角兽",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "ffd44366-440c-e33f-24b1-b7c60ead4c7b",
+          "b": ""
+        },
+        "objGuid": "Guid(5524597505728834543, 13969589190948761006)",
+        "extraType": "Image",
+        "name": "图片",
+        "rttiType": "ImageRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "alphaNOPM": true,
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "sizeMode": 0,
+        "isScreenImage": true,
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "inspectorUICtx": "{\"expanded\":false}"
+      }
+    ],
+    "effectNodeType": 6,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "far": 1000,
+          "near": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fov": 60,
+          "alwaysClear": true,
+          "type": 1,
+          "renderOrder": 0,
+          "orthoHeight": 20,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localRotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]
