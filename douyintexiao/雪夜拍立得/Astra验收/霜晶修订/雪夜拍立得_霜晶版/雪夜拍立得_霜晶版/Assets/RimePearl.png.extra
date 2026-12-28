@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "62f8db13-c6cd-1dd1-9566-29f26396970b",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "RimePearl",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\RimePearl.png",
+    "references": []
+  }
+]

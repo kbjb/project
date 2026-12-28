@@ -1,0 +1,99 @@
+{
+  "executed": 2,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "add_builtin_object",
+      "status": "success",
+      "result": {
+        "guid": "s17",
+        "name": "雪光 · 双人自然美颜",
+        "_auto_created": [
+          {
+            "guid": "s18",
+            "name": "面部面具",
+            "role": "scene_object"
+          },
+          {
+            "guid": "s19",
+            "name": "面部面具摄像机",
+            "role": "camera"
+          }
+        ]
+      }
+    },
+    {
+      "command_type": "set_component",
+      "status": "success",
+      "result": {
+        "componentType": "SkinSmoothing",
+        "guid": "c26",
+        "changes": [
+          {
+            "property": "faceIndexes",
+            "oldValue": [
+              {
+                "type": "Number",
+                "data": 0
+              },
+              {
+                "type": "Number",
+                "data": 1
+              },
+              {
+                "type": "Number",
+                "data": 2
+              },
+              {
+                "type": "Number",
+                "data": 3
+              },
+              {
+                "type": "Number",
+                "data": 4
+              }
+            ],
+            "newValue": [
+              {
+                "type": "Number",
+                "data": 0
+              },
+              {
+                "type": "Number",
+                "data": 1
+              }
+            ]
+          },
+          {
+            "property": "eyeBrillianceIntensity",
+            "oldValue": 0.6,
+            "newValue": 0.34
+          },
+          {
+            "property": "darkCirclesIntensity",
+            "oldValue": 0.6,
+            "newValue": 0.41
+          },
+          {
+            "property": "smileLinesIntensity",
+            "oldValue": 0.6,
+            "newValue": 0.26
+          },
+          {
+            "property": "skinTextureIntensity",
+            "oldValue": 0.5,
+            "newValue": 0.47
+          }
+        ]
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "bindings.c2cf6139-d129-438b-9923-a2db89c922b8"
+    ]
+  }
+}

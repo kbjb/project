@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "fae186f7-1c07-b9a3-f7f8-17e7d7d43129",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "print_shadow",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\Assets\\print_shadow.png",
+    "references": []
+  }
+]

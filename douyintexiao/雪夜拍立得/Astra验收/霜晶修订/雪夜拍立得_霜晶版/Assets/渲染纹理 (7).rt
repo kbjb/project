@@ -1,0 +1,58 @@
+%YAML 1.1
+--- !ScreenRenderTexture &1
+name: !<str> 渲染纹理 (7)
+guid: {a: 4920432668679607415, b: 10732284917369063057}
+width: 96
+height: 48
+depth: 1
+internalFormat:
+  __class: InternalFormat
+  value: RGBA8
+dataType:
+  __class: DataType
+  value: U8norm
+builtinType:
+  __class: BuiltInTextureType
+  value: NORAML
+enableMipmap: false
+filterMin:
+  __class: FilterMode
+  value: LINEAR
+filterMag:
+  __class: FilterMode
+  value: LINEAR
+filterMipmap:
+  __class: FilterMipmapMode
+  value: NONE
+wrapModeS:
+  __class: WrapMode
+  value: CLAMP
+wrapModeT:
+  __class: WrapMode
+  value: CLAMP
+wrapModeR:
+  __class: WrapMode
+  value: CLAMP
+maxAnisotropy: 1
+inputKey: !<str> ""
+attachment:
+  __class: RenderTextureAttachment
+  value: DEPTH24
+inputTexture: {localId: 1, path: share://input.texture}
+massMode:
+  __class: MSAAMode
+  value: NONE
+shared: true
+needInitData: true
+colorFormat:
+  __class: PixelFormat
+  value: RGBA8Unorm
+clearType:
+  __class: CameraClearType
+  value: DONT
+clearColor: {r: 0, g: 0, b: 0, a: 1}
+pecentX: 1
+pecentY: 1
+sizeMode:
+  __class: ScreenTextureSizeMode
+  value: CUSTOM

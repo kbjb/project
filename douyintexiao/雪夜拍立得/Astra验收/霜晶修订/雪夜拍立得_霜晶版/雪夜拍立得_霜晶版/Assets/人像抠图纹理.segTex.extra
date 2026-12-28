@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "0abc5bd8-3f03-2dc1-24d0-dbdcfca21a7d",
+      "b": ""
+    },
+    "extraType": "ResItemSegmentationTexture",
+    "name": "人像抠图纹理",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Plugins\\SegmentationTexture@1.0.24-postmr-a936f3419dc84cb1c83335026e43cc70f706755e\\resources\\builtinAssets\\default.segTex",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000153F",
+        "propertyName": "00000000-0000-0000-0000-00000000153F"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000153E",
+        "propertyName": "00000000-0000-0000-0000-00000000153E"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "executed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "get_material_compile_status",
+      "status": "success",
+      "result": {
+        "found": true,
+        "guid": "r71",
+        "state": "succeeded",
+        "error_message": "",
+        "source_hash": "aff11ac3e331d27909fdf72dd5cb8f44",
+        "attempt_id": 2,
+        "has_working_version": true,
+        "timed_out": false
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": []
+  }
+}

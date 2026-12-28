@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Five.keyframes.json",
+  "pages": [
+    {
+      "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Five.keyframes-1.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 141876,
+      "width": 854,
+      "height": 1040,
+      "frame_count": 6,
+      "timestamps_seconds": [
+        0,
+        0.2,
+        1.93333,
+        3.8,
+        5.7,
+        7.56667
+      ]
+    }
+  ],
+  "frame_count": 6,
+  "duration_seconds": 7.6,
+  "sampling": "command_timeline",
+  "timestamp_alignment": "wall_time_scaled",
+  "alignment_warning": "Command wall-clock offsets are scaled to media duration. Paused preview, dropped frames or encoding delays can misalign command and frame; frame_timestamp_seconds is the actual decoded timestamp, not proof of an exact command frame.",
+  "omitted_marker_count": 0,
+  "schema_version": 2,
+  "video_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Five.mp4",
+  "timestamps_seconds": [
+    0,
+    0.2,
+    1.93333,
+    3.8,
+    5.7,
+    7.56667
+  ],
+  "frame_markers": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "114c10b5-fd14-4fec-8f3c-b08a9fc4c2b2",
+      "offset_ms": 2,
+      "end_offset_ms": 5,
+      "success": true,
+      "target_seconds": 0.19925821716332012,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 0.2
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "7a4561f7-143e-41b7-bee6-51c5db695710",
+      "offset_ms": 5,
+      "end_offset_ms": 7812,
+      "success": true,
+      "target_seconds": 1.9019439826064712,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 1.93333
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "7a4561f7-143e-41b7-bee6-51c5db695710",
+      "offset_ms": 5,
+      "end_offset_ms": 7812,
+      "success": true,
+      "target_seconds": 3.799028008696764,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 3.8
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "7a4561f7-143e-41b7-bee6-51c5db695710",
+      "offset_ms": 5,
+      "end_offset_ms": 7812,
+      "success": true,
+      "target_seconds": 5.696112034787057,
+      "sample_reason": "wait_progress",
+      "frame_timestamp_seconds": 5.7
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "7a4561f7-143e-41b7-bee6-51c5db695710",
+      "offset_ms": 5,
+      "end_offset_ms": 7812,
+      "success": true,
+      "target_seconds": 7.566666666666666,
+      "sample_reason": "wait_end",
+      "frame_timestamp_seconds": 7.56667
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "78b830c1-cc5f-4f3c-bb81-06446d20cd3b",
+      "offset_ms": 7813,
+      "end_offset_ms": 7819,
+      "success": true,
+      "target_seconds": 7.566666666666666,
+      "sample_reason": "response",
+      "frame_timestamp_seconds": 7.56667
+    }
+  ],
+  "command_timeline": [
+    {
+      "command": "start_preview_shot",
+      "kind": "command_start",
+      "marker_id": "114c10b5-fd14-4fec-8f3c-b08a9fc4c2b2",
+      "offset_ms": 2,
+      "end_offset_ms": 5,
+      "success": true
+    },
+    {
+      "command": "wait",
+      "kind": "command_start",
+      "marker_id": "7a4561f7-143e-41b7-bee6-51c5db695710",
+      "offset_ms": 5,
+      "end_offset_ms": 7812,
+      "success": true
+    },
+    {
+      "command": "stop_preview_shot",
+      "kind": "command_start",
+      "marker_id": "78b830c1-cc5f-4f3c-bb81-06446d20cd3b",
+      "offset_ms": 7813,
+      "end_offset_ms": 7819,
+      "success": true
+    }
+  ],
+  "sampling_rules": {
+    "response_delay_ms": 200,
+    "wait_sample_interval_ms": 2000,
+    "min_node_interval_seconds": 0.25,
+    "max_frames": 12
+  },
+  "candidate_count": 6,
+  "omitted_node_count": 0
+}

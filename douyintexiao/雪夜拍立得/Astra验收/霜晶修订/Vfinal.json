@@ -1,0 +1,76 @@
+{
+  "executed": 7,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "reset_preview",
+      "status": "success",
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 500
+      }
+    },
+    {
+      "command_type": "start_record_video",
+      "status": "success",
+      "result": {
+        "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Vfinal.mp4",
+        "max_duration_seconds": 120
+      }
+    },
+    {
+      "command_type": "start_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 7300
+      }
+    },
+    {
+      "command_type": "stop_preview_shot",
+      "status": "success",
+      "result": {
+        "success": true,
+        "simulated": false
+      }
+    },
+    {
+      "command_type": "stop_record_video",
+      "status": "success",
+      "result": {
+        "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Vfinal.mp4",
+        "size_bytes": 11589730,
+        "duration_seconds": 7.266992,
+        "keyframes": {
+          "images": [
+            "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Vfinal.keyframes-1.jpg"
+          ],
+          "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Vfinal.keyframes.json"
+        }
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "evidence.0a17d8bf-54ba-403e-b946-a19653efa1e5"
+    ]
+  }
+}

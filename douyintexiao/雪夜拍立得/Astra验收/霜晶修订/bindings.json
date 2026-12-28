@@ -1,0 +1,91 @@
+{
+  "executed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "set_component",
+      "status": "success",
+      "result": {
+        "componentType": "UserComponentEditor",
+        "guid": "c4",
+        "changes": [
+          {
+            "property": "uiTrio",
+            "oldValue": {
+              "guid": "c30"
+            },
+            "newValue": {
+              "guid": "c31"
+            }
+          },
+          {
+            "property": "shards",
+            "oldValue": {
+              "guid": "c32"
+            },
+            "newValue": {
+              "guid": "c33"
+            }
+          },
+          {
+            "property": "uiModes",
+            "oldValue": {
+              "guid": "c34"
+            },
+            "newValue": {
+              "guid": "c35"
+            }
+          },
+          {
+            "property": "deerIce",
+            "oldValue": {
+              "guid": "c36"
+            },
+            "newValue": {
+              "guid": "c37"
+            }
+          },
+          {
+            "property": "uiGuide",
+            "oldValue": {
+              "guid": "c30"
+            },
+            "newValue": {
+              "guid": "c38"
+            }
+          },
+          {
+            "property": "uiFind",
+            "oldValue": {
+              "guid": "c30"
+            },
+            "newValue": {
+              "guid": "c39"
+            }
+          },
+          {
+            "property": "blush",
+            "oldValue": 0.31,
+            "newValue": 0.31
+          },
+          {
+            "property": "crystalAmount",
+            "oldValue": 0.7,
+            "newValue": 0.7
+          },
+          {
+            "property": "mistAmount",
+            "oldValue": 0.17,
+            "newValue": 0.17
+          }
+        ]
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": []
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "executed": 19,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "reset_preview",
+      "status": "success",
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1450
+      }
+    },
+    {
+      "command_type": "start_record_video",
+      "status": "success",
+      "result": {
+        "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Two.mp4",
+        "max_duration_seconds": 120
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1200
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.732,
+        "y": 0.846,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 850
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.26,
+        "y": 0.541,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 900
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.255,
+        "y": 0.847,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 850
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "touch",
+      "status": "success",
+      "result": {
+        "x": 0.868,
+        "y": 0.845,
+        "action": "touch"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1830
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 3100
+      }
+    },
+    {
+      "command_type": "stop_record_video",
+      "status": "success",
+      "result": {
+        "path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Two.mp4",
+        "size_bytes": 13160551,
+        "duration_seconds": 8.733984,
+        "keyframes": {
+          "images": [
+            "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Two.keyframes-1.jpg",
+            "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Two.keyframes-2.jpg"
+          ],
+          "manifest_path": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\Two.keyframes.json"
+        }
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "evidence.c3e9a9a4-fbaa-48ae-9511-c872ae84c3ba"
+    ]
+  }
+}

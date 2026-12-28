@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "1d20261d-b3c7-68ae-ec1e-746d3ebcc22f",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "Snowlight",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\Assets\\Scripts\\Snowlight.ts",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

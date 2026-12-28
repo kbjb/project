@@ -1,0 +1,1589 @@
+{
+  "total": 86,
+  "tracking_types": [
+    "body",
+    "environment",
+    "face",
+    "hand",
+    "pet",
+    "two_person"
+  ],
+  "videos": {
+    "body": [
+      {
+        "video_name": "preview_single_body_normal||女",
+        "tracking_type": "body",
+        "source_type": "body",
+        "internal_type": "preview_fullbody",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\female\\female_body_normal.mp4",
+        "has_local_file": true,
+        "selection_index": 12
+      },
+      {
+        "video_name": "preview_single_body_normal||男",
+        "tracking_type": "body",
+        "source_type": "body",
+        "internal_type": "preview_fullbody",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\male\\male_body_normal.mp4",
+        "has_local_file": true,
+        "selection_index": 13
+      },
+      {
+        "video_name": "preview_single_body_wave||女",
+        "tracking_type": "body",
+        "source_type": "body",
+        "internal_type": "preview_fullbody",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\female\\female_body_wave.mp4",
+        "has_local_file": true,
+        "selection_index": 14
+      },
+      {
+        "video_name": "preview_single_body_wave||男",
+        "tracking_type": "body",
+        "source_type": "body",
+        "internal_type": "preview_fullbody",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\male\\male_body_wave.mp4",
+        "has_local_file": true,
+        "selection_index": 15
+      }
+    ],
+    "environment": [
+      {
+        "video_name": "preview_env_ceiling",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "E:\\tool\\douyin ar\\Douyin AR\\Resources\\BuiltinResource\\preview\\video\\preview_environment\\ceiling.mp4",
+        "has_local_file": true,
+        "selection_index": 82
+      },
+      {
+        "video_name": "preview_env_floor",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\floor.mp4",
+        "has_local_file": true,
+        "selection_index": 81
+      },
+      {
+        "video_name": "preview_env_ground",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\ground3.mp4",
+        "has_local_file": true,
+        "selection_index": 76
+      },
+      {
+        "video_name": "preview_env_road",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\road1.mp4",
+        "has_local_file": true,
+        "selection_index": 77
+      },
+      {
+        "video_name": "preview_env_sky",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\sky.mp4",
+        "has_local_file": true,
+        "selection_index": 80
+      },
+      {
+        "video_name": "preview_env_sofa",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\sofa1.mp4",
+        "has_local_file": true,
+        "selection_index": 78
+      },
+      {
+        "video_name": "preview_env_table",
+        "tracking_type": "environment",
+        "source_type": "environment",
+        "internal_type": "preview_environment",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\table2.mp4",
+        "has_local_file": true,
+        "selection_index": 79
+      }
+    ],
+    "face": [
+      {
+        "video_name": "preview_single_blink||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-blink.mp4",
+        "has_local_file": true,
+        "selection_index": 0
+      },
+      {
+        "video_name": "preview_single_blink||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-blink.mp4",
+        "has_local_file": true,
+        "selection_index": 1
+      },
+      {
+        "video_name": "preview_single_nod||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-nod.mp4",
+        "has_local_file": true,
+        "selection_index": 2
+      },
+      {
+        "video_name": "preview_single_nod||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-nod.mp4",
+        "has_local_file": true,
+        "selection_index": 3
+      },
+      {
+        "video_name": "preview_single_normal||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-normal.mp4",
+        "has_local_file": true,
+        "selection_index": 4
+      },
+      {
+        "video_name": "preview_single_normal||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-normal.mp4",
+        "has_local_file": true,
+        "selection_index": 5
+      },
+      {
+        "video_name": "preview_single_open_mouth||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-open-mouth.mp4",
+        "has_local_file": true,
+        "selection_index": 6
+      },
+      {
+        "video_name": "preview_single_open_mouth||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-open-mouth.mp4",
+        "has_local_file": true,
+        "selection_index": 7
+      },
+      {
+        "video_name": "preview_single_raise_eyebrows||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-raise-eyebrows.mp4",
+        "has_local_file": true,
+        "selection_index": 8
+      },
+      {
+        "video_name": "preview_single_raise_eyebrows||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-raise-eyebrows.mp4",
+        "has_local_file": true,
+        "selection_index": 9
+      },
+      {
+        "video_name": "preview_single_shake_head||女",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-shake-head.mp4",
+        "has_local_file": true,
+        "selection_index": 10
+      },
+      {
+        "video_name": "preview_single_shake_head||男",
+        "tracking_type": "face",
+        "source_type": "face",
+        "internal_type": "preview_face",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-shake-head.mp4",
+        "has_local_file": true,
+        "selection_index": 11
+      }
+    ],
+    "hand": [
+      {
+        "video_name": "preview_hand_beg||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Beg.mp4",
+        "has_local_file": true,
+        "selection_index": 16
+      },
+      {
+        "video_name": "preview_hand_beg||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Beg.mp4",
+        "has_local_file": true,
+        "selection_index": 17
+      },
+      {
+        "video_name": "preview_hand_bigv||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_bigV.mp4",
+        "has_local_file": true,
+        "selection_index": 18
+      },
+      {
+        "video_name": "preview_hand_bigv||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_bigV.mp4",
+        "has_local_file": true,
+        "selection_index": 19
+      },
+      {
+        "video_name": "preview_hand_cabbage||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Cabbage.mp4",
+        "has_local_file": true,
+        "selection_index": 20
+      },
+      {
+        "video_name": "preview_hand_cabbage||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Cabbage.mp4",
+        "has_local_file": true,
+        "selection_index": 21
+      },
+      {
+        "video_name": "preview_hand_double_finger_up||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_DoubleFingerUp.mp4",
+        "has_local_file": true,
+        "selection_index": 22
+      },
+      {
+        "video_name": "preview_hand_double_finger_up||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_DoubleFingerUp.mp4",
+        "has_local_file": true,
+        "selection_index": 23
+      },
+      {
+        "video_name": "preview_hand_double||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_DoubleHand.mp4",
+        "has_local_file": true,
+        "selection_index": 74
+      },
+      {
+        "video_name": "preview_hand_finger_up||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_FingerUp.mp4",
+        "has_local_file": true,
+        "selection_index": 24
+      },
+      {
+        "video_name": "preview_hand_finger_up||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_FingerUp.mp4",
+        "has_local_file": true,
+        "selection_index": 25
+      },
+      {
+        "video_name": "preview_hand_fingers_spread||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_FingersSpread.mp4",
+        "has_local_file": true,
+        "selection_index": 26
+      },
+      {
+        "video_name": "preview_hand_fingers_spread||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_FingersSpread.mp4",
+        "has_local_file": true,
+        "selection_index": 27
+      },
+      {
+        "video_name": "preview_hand_fist_dyeh||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Fist.mp4",
+        "has_local_file": true,
+        "selection_index": 28
+      },
+      {
+        "video_name": "preview_hand_fist_dyeh||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Fist.mp4",
+        "has_local_file": true,
+        "selection_index": 29
+      },
+      {
+        "video_name": "preview_hand_four||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Four.mp4",
+        "has_local_file": true,
+        "selection_index": 30
+      },
+      {
+        "video_name": "preview_hand_four||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Four.mp4",
+        "has_local_file": true,
+        "selection_index": 31
+      },
+      {
+        "video_name": "preview_hand_heart_a||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartA.mp4",
+        "has_local_file": true,
+        "selection_index": 32
+      },
+      {
+        "video_name": "preview_hand_heart_a||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartA.mp4",
+        "has_local_file": true,
+        "selection_index": 33
+      },
+      {
+        "video_name": "preview_hand_heart_b||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartB.mp4",
+        "has_local_file": true,
+        "selection_index": 34
+      },
+      {
+        "video_name": "preview_hand_heart_b||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartB.mp4",
+        "has_local_file": true,
+        "selection_index": 35
+      },
+      {
+        "video_name": "preview_hand_heart_c||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartC.mp4",
+        "has_local_file": true,
+        "selection_index": 36
+      },
+      {
+        "video_name": "preview_hand_heart_c||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartC.mp4",
+        "has_local_file": true,
+        "selection_index": 37
+      },
+      {
+        "video_name": "preview_hand_heart_d||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartD.mp4",
+        "has_local_file": true,
+        "selection_index": 38
+      },
+      {
+        "video_name": "preview_hand_heart_d||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartD.mp4",
+        "has_local_file": true,
+        "selection_index": 39
+      },
+      {
+        "video_name": "preview_hand_hold_face||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HoldFace.mp4",
+        "has_local_file": true,
+        "selection_index": 40
+      },
+      {
+        "video_name": "preview_hand_hold_face||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HoldFace.mp4",
+        "has_local_file": true,
+        "selection_index": 41
+      },
+      {
+        "video_name": "preview_hand_namaste||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Namaste.mp4",
+        "has_local_file": true,
+        "selection_index": 42
+      },
+      {
+        "video_name": "preview_hand_namaste||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Namaste.mp4",
+        "has_local_file": true,
+        "selection_index": 43
+      },
+      {
+        "video_name": "preview_hand_ok_dyeh||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_OK.mp4",
+        "has_local_file": true,
+        "selection_index": 44
+      },
+      {
+        "video_name": "preview_hand_ok_dyeh||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_OK.mp4",
+        "has_local_file": true,
+        "selection_index": 45
+      },
+      {
+        "video_name": "preview_hand_palm_up||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_PalmUp.mp4",
+        "has_local_file": true,
+        "selection_index": 46
+      },
+      {
+        "video_name": "preview_hand_palm_up||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_PalmUp.mp4",
+        "has_local_file": true,
+        "selection_index": 47
+      },
+      {
+        "video_name": "preview_hand_phone_call||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_PhoneCall.mp4",
+        "has_local_file": true,
+        "selection_index": 48
+      },
+      {
+        "video_name": "preview_hand_phone_call||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_PhoneCall.mp4",
+        "has_local_file": true,
+        "selection_index": 49
+      },
+      {
+        "video_name": "preview_hand_pistol||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Pistol.mp4",
+        "has_local_file": true,
+        "selection_index": 50
+      },
+      {
+        "video_name": "preview_hand_pistol||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Pistol.mp4",
+        "has_local_file": true,
+        "selection_index": 51
+      },
+      {
+        "video_name": "preview_hand_pray||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Pray.mp4",
+        "has_local_file": true,
+        "selection_index": 52
+      },
+      {
+        "video_name": "preview_hand_pray||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Pray.mp4",
+        "has_local_file": true,
+        "selection_index": 53
+      },
+      {
+        "video_name": "preview_hand_rock_a||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_RockA.mp4",
+        "has_local_file": true,
+        "selection_index": 54
+      },
+      {
+        "video_name": "preview_hand_rock_a||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_RockA.mp4",
+        "has_local_file": true,
+        "selection_index": 55
+      },
+      {
+        "video_name": "preview_hand_rock_b||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_RockB.mp4",
+        "has_local_file": true,
+        "selection_index": 56
+      },
+      {
+        "video_name": "preview_hand_rock_b||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_RockB.mp4",
+        "has_local_file": true,
+        "selection_index": 57
+      },
+      {
+        "video_name": "preview_hand_salute||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Salute.mp4",
+        "has_local_file": true,
+        "selection_index": 58
+      },
+      {
+        "video_name": "preview_hand_salute||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Salute.mp4",
+        "has_local_file": true,
+        "selection_index": 59
+      },
+      {
+        "video_name": "preview_hand_spread||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Spread.mp4",
+        "has_local_file": true,
+        "selection_index": 60
+      },
+      {
+        "video_name": "preview_hand_spread||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Spread.mp4",
+        "has_local_file": true,
+        "selection_index": 61
+      },
+      {
+        "video_name": "preview_hand_swear||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Swear.mp4",
+        "has_local_file": true,
+        "selection_index": 62
+      },
+      {
+        "video_name": "preview_hand_swear||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Swear.mp4",
+        "has_local_file": true,
+        "selection_index": 63
+      },
+      {
+        "video_name": "preview_hand_thanks||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Thanks.mp4",
+        "has_local_file": true,
+        "selection_index": 64
+      },
+      {
+        "video_name": "preview_hand_thanks||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Thanks.mp4",
+        "has_local_file": true,
+        "selection_index": 65
+      },
+      {
+        "video_name": "preview_hand_three||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Three.mp4",
+        "has_local_file": true,
+        "selection_index": 66
+      },
+      {
+        "video_name": "preview_hand_three||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Three.mp4",
+        "has_local_file": true,
+        "selection_index": 67
+      },
+      {
+        "video_name": "preview_hand_thumbs_down||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_ThumbsDown.mp4",
+        "has_local_file": true,
+        "selection_index": 68
+      },
+      {
+        "video_name": "preview_hand_thumbs_down||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_ThumbsDown.mp4",
+        "has_local_file": true,
+        "selection_index": 69
+      },
+      {
+        "video_name": "preview_hand_thumbs_up||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_ThumbsUp.mp4",
+        "has_local_file": true,
+        "selection_index": 70
+      },
+      {
+        "video_name": "preview_hand_thumbs_up||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_ThumbsUp.mp4",
+        "has_local_file": true,
+        "selection_index": 71
+      },
+      {
+        "video_name": "preview_hand_victory_dyeh||女",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Victory.mp4",
+        "has_local_file": true,
+        "selection_index": 72
+      },
+      {
+        "video_name": "preview_hand_victory_dyeh||男",
+        "tracking_type": "hand",
+        "source_type": "hand",
+        "internal_type": "preview_hand",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Victory.mp4",
+        "has_local_file": true,
+        "selection_index": 73
+      }
+    ],
+    "pet": [
+      {
+        "video_name": "preview_pet_cat",
+        "tracking_type": "pet",
+        "source_type": "pet",
+        "internal_type": "preview_pet",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\cat.mp4",
+        "has_local_file": true,
+        "selection_index": 83
+      },
+      {
+        "video_name": "preview_pet_catdogpeople",
+        "tracking_type": "pet",
+        "source_type": "pet",
+        "internal_type": "preview_pet",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\cat_dog.mp4",
+        "has_local_file": true,
+        "selection_index": 85
+      },
+      {
+        "video_name": "preview_pet_dog",
+        "tracking_type": "pet",
+        "source_type": "pet",
+        "internal_type": "preview_pet",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\dog.mp4",
+        "has_local_file": true,
+        "selection_index": 84
+      }
+    ],
+    "two_person": [
+      {
+        "video_name": "preview_two_person_normal",
+        "tracking_type": "two_person",
+        "source_type": "two_person",
+        "internal_type": "preview_twoperson",
+        "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_twoperson\\male_female_normal.mp4",
+        "has_local_file": true,
+        "selection_index": 75,
+        "is_current": true
+      }
+    ]
+  },
+  "non_tracking_sources": {},
+  "items": [
+    {
+      "video_name": "preview_single_body_normal||女",
+      "tracking_type": "body",
+      "source_type": "body",
+      "internal_type": "preview_fullbody",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\female\\female_body_normal.mp4",
+      "has_local_file": true,
+      "selection_index": 12
+    },
+    {
+      "video_name": "preview_single_body_normal||男",
+      "tracking_type": "body",
+      "source_type": "body",
+      "internal_type": "preview_fullbody",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\male\\male_body_normal.mp4",
+      "has_local_file": true,
+      "selection_index": 13
+    },
+    {
+      "video_name": "preview_single_body_wave||女",
+      "tracking_type": "body",
+      "source_type": "body",
+      "internal_type": "preview_fullbody",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\female\\female_body_wave.mp4",
+      "has_local_file": true,
+      "selection_index": 14
+    },
+    {
+      "video_name": "preview_single_body_wave||男",
+      "tracking_type": "body",
+      "source_type": "body",
+      "internal_type": "preview_fullbody",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_fullbody\\male\\male_body_wave.mp4",
+      "has_local_file": true,
+      "selection_index": 15
+    },
+    {
+      "video_name": "preview_env_ceiling",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "E:\\tool\\douyin ar\\Douyin AR\\Resources\\BuiltinResource\\preview\\video\\preview_environment\\ceiling.mp4",
+      "has_local_file": true,
+      "selection_index": 82
+    },
+    {
+      "video_name": "preview_env_floor",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\floor.mp4",
+      "has_local_file": true,
+      "selection_index": 81
+    },
+    {
+      "video_name": "preview_env_ground",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\ground3.mp4",
+      "has_local_file": true,
+      "selection_index": 76
+    },
+    {
+      "video_name": "preview_env_road",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\road1.mp4",
+      "has_local_file": true,
+      "selection_index": 77
+    },
+    {
+      "video_name": "preview_env_sky",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\sky.mp4",
+      "has_local_file": true,
+      "selection_index": 80
+    },
+    {
+      "video_name": "preview_env_sofa",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\sofa1.mp4",
+      "has_local_file": true,
+      "selection_index": 78
+    },
+    {
+      "video_name": "preview_env_table",
+      "tracking_type": "environment",
+      "source_type": "environment",
+      "internal_type": "preview_environment",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_environment\\table2.mp4",
+      "has_local_file": true,
+      "selection_index": 79
+    },
+    {
+      "video_name": "preview_single_blink||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-blink.mp4",
+      "has_local_file": true,
+      "selection_index": 0
+    },
+    {
+      "video_name": "preview_single_blink||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-blink.mp4",
+      "has_local_file": true,
+      "selection_index": 1
+    },
+    {
+      "video_name": "preview_single_nod||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-nod.mp4",
+      "has_local_file": true,
+      "selection_index": 2
+    },
+    {
+      "video_name": "preview_single_nod||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-nod.mp4",
+      "has_local_file": true,
+      "selection_index": 3
+    },
+    {
+      "video_name": "preview_single_normal||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-normal.mp4",
+      "has_local_file": true,
+      "selection_index": 4
+    },
+    {
+      "video_name": "preview_single_normal||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-normal.mp4",
+      "has_local_file": true,
+      "selection_index": 5
+    },
+    {
+      "video_name": "preview_single_open_mouth||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-open-mouth.mp4",
+      "has_local_file": true,
+      "selection_index": 6
+    },
+    {
+      "video_name": "preview_single_open_mouth||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-open-mouth.mp4",
+      "has_local_file": true,
+      "selection_index": 7
+    },
+    {
+      "video_name": "preview_single_raise_eyebrows||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-raise-eyebrows.mp4",
+      "has_local_file": true,
+      "selection_index": 8
+    },
+    {
+      "video_name": "preview_single_raise_eyebrows||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-raise-eyebrows.mp4",
+      "has_local_file": true,
+      "selection_index": 9
+    },
+    {
+      "video_name": "preview_single_shake_head||女",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-shake-head.mp4",
+      "has_local_file": true,
+      "selection_index": 10
+    },
+    {
+      "video_name": "preview_single_shake_head||男",
+      "tracking_type": "face",
+      "source_type": "face",
+      "internal_type": "preview_face",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\male\\male-shake-head.mp4",
+      "has_local_file": true,
+      "selection_index": 11
+    },
+    {
+      "video_name": "preview_hand_beg||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Beg.mp4",
+      "has_local_file": true,
+      "selection_index": 16
+    },
+    {
+      "video_name": "preview_hand_beg||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Beg.mp4",
+      "has_local_file": true,
+      "selection_index": 17
+    },
+    {
+      "video_name": "preview_hand_bigv||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_bigV.mp4",
+      "has_local_file": true,
+      "selection_index": 18
+    },
+    {
+      "video_name": "preview_hand_bigv||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_bigV.mp4",
+      "has_local_file": true,
+      "selection_index": 19
+    },
+    {
+      "video_name": "preview_hand_cabbage||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Cabbage.mp4",
+      "has_local_file": true,
+      "selection_index": 20
+    },
+    {
+      "video_name": "preview_hand_cabbage||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Cabbage.mp4",
+      "has_local_file": true,
+      "selection_index": 21
+    },
+    {
+      "video_name": "preview_hand_double_finger_up||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_DoubleFingerUp.mp4",
+      "has_local_file": true,
+      "selection_index": 22
+    },
+    {
+      "video_name": "preview_hand_double_finger_up||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_DoubleFingerUp.mp4",
+      "has_local_file": true,
+      "selection_index": 23
+    },
+    {
+      "video_name": "preview_hand_double||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_DoubleHand.mp4",
+      "has_local_file": true,
+      "selection_index": 74
+    },
+    {
+      "video_name": "preview_hand_finger_up||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_FingerUp.mp4",
+      "has_local_file": true,
+      "selection_index": 24
+    },
+    {
+      "video_name": "preview_hand_finger_up||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_FingerUp.mp4",
+      "has_local_file": true,
+      "selection_index": 25
+    },
+    {
+      "video_name": "preview_hand_fingers_spread||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_FingersSpread.mp4",
+      "has_local_file": true,
+      "selection_index": 26
+    },
+    {
+      "video_name": "preview_hand_fingers_spread||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_FingersSpread.mp4",
+      "has_local_file": true,
+      "selection_index": 27
+    },
+    {
+      "video_name": "preview_hand_fist_dyeh||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Fist.mp4",
+      "has_local_file": true,
+      "selection_index": 28
+    },
+    {
+      "video_name": "preview_hand_fist_dyeh||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Fist.mp4",
+      "has_local_file": true,
+      "selection_index": 29
+    },
+    {
+      "video_name": "preview_hand_four||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Four.mp4",
+      "has_local_file": true,
+      "selection_index": 30
+    },
+    {
+      "video_name": "preview_hand_four||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Four.mp4",
+      "has_local_file": true,
+      "selection_index": 31
+    },
+    {
+      "video_name": "preview_hand_heart_a||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartA.mp4",
+      "has_local_file": true,
+      "selection_index": 32
+    },
+    {
+      "video_name": "preview_hand_heart_a||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartA.mp4",
+      "has_local_file": true,
+      "selection_index": 33
+    },
+    {
+      "video_name": "preview_hand_heart_b||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartB.mp4",
+      "has_local_file": true,
+      "selection_index": 34
+    },
+    {
+      "video_name": "preview_hand_heart_b||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartB.mp4",
+      "has_local_file": true,
+      "selection_index": 35
+    },
+    {
+      "video_name": "preview_hand_heart_c||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartC.mp4",
+      "has_local_file": true,
+      "selection_index": 36
+    },
+    {
+      "video_name": "preview_hand_heart_c||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartC.mp4",
+      "has_local_file": true,
+      "selection_index": 37
+    },
+    {
+      "video_name": "preview_hand_heart_d||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HeartD.mp4",
+      "has_local_file": true,
+      "selection_index": 38
+    },
+    {
+      "video_name": "preview_hand_heart_d||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HeartD.mp4",
+      "has_local_file": true,
+      "selection_index": 39
+    },
+    {
+      "video_name": "preview_hand_hold_face||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_HoldFace.mp4",
+      "has_local_file": true,
+      "selection_index": 40
+    },
+    {
+      "video_name": "preview_hand_hold_face||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_HoldFace.mp4",
+      "has_local_file": true,
+      "selection_index": 41
+    },
+    {
+      "video_name": "preview_hand_namaste||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Namaste.mp4",
+      "has_local_file": true,
+      "selection_index": 42
+    },
+    {
+      "video_name": "preview_hand_namaste||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Namaste.mp4",
+      "has_local_file": true,
+      "selection_index": 43
+    },
+    {
+      "video_name": "preview_hand_ok_dyeh||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_OK.mp4",
+      "has_local_file": true,
+      "selection_index": 44
+    },
+    {
+      "video_name": "preview_hand_ok_dyeh||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_OK.mp4",
+      "has_local_file": true,
+      "selection_index": 45
+    },
+    {
+      "video_name": "preview_hand_palm_up||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_PalmUp.mp4",
+      "has_local_file": true,
+      "selection_index": 46
+    },
+    {
+      "video_name": "preview_hand_palm_up||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_PalmUp.mp4",
+      "has_local_file": true,
+      "selection_index": 47
+    },
+    {
+      "video_name": "preview_hand_phone_call||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_PhoneCall.mp4",
+      "has_local_file": true,
+      "selection_index": 48
+    },
+    {
+      "video_name": "preview_hand_phone_call||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_PhoneCall.mp4",
+      "has_local_file": true,
+      "selection_index": 49
+    },
+    {
+      "video_name": "preview_hand_pistol||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Pistol.mp4",
+      "has_local_file": true,
+      "selection_index": 50
+    },
+    {
+      "video_name": "preview_hand_pistol||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Pistol.mp4",
+      "has_local_file": true,
+      "selection_index": 51
+    },
+    {
+      "video_name": "preview_hand_pray||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Pray.mp4",
+      "has_local_file": true,
+      "selection_index": 52
+    },
+    {
+      "video_name": "preview_hand_pray||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Pray.mp4",
+      "has_local_file": true,
+      "selection_index": 53
+    },
+    {
+      "video_name": "preview_hand_rock_a||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_RockA.mp4",
+      "has_local_file": true,
+      "selection_index": 54
+    },
+    {
+      "video_name": "preview_hand_rock_a||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_RockA.mp4",
+      "has_local_file": true,
+      "selection_index": 55
+    },
+    {
+      "video_name": "preview_hand_rock_b||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_RockB.mp4",
+      "has_local_file": true,
+      "selection_index": 56
+    },
+    {
+      "video_name": "preview_hand_rock_b||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_RockB.mp4",
+      "has_local_file": true,
+      "selection_index": 57
+    },
+    {
+      "video_name": "preview_hand_salute||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Salute.mp4",
+      "has_local_file": true,
+      "selection_index": 58
+    },
+    {
+      "video_name": "preview_hand_salute||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Salute.mp4",
+      "has_local_file": true,
+      "selection_index": 59
+    },
+    {
+      "video_name": "preview_hand_spread||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Spread.mp4",
+      "has_local_file": true,
+      "selection_index": 60
+    },
+    {
+      "video_name": "preview_hand_spread||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Spread.mp4",
+      "has_local_file": true,
+      "selection_index": 61
+    },
+    {
+      "video_name": "preview_hand_swear||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Swear.mp4",
+      "has_local_file": true,
+      "selection_index": 62
+    },
+    {
+      "video_name": "preview_hand_swear||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Swear.mp4",
+      "has_local_file": true,
+      "selection_index": 63
+    },
+    {
+      "video_name": "preview_hand_thanks||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Thanks.mp4",
+      "has_local_file": true,
+      "selection_index": 64
+    },
+    {
+      "video_name": "preview_hand_thanks||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Thanks.mp4",
+      "has_local_file": true,
+      "selection_index": 65
+    },
+    {
+      "video_name": "preview_hand_three||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Three.mp4",
+      "has_local_file": true,
+      "selection_index": 66
+    },
+    {
+      "video_name": "preview_hand_three||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Three.mp4",
+      "has_local_file": true,
+      "selection_index": 67
+    },
+    {
+      "video_name": "preview_hand_thumbs_down||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_ThumbsDown.mp4",
+      "has_local_file": true,
+      "selection_index": 68
+    },
+    {
+      "video_name": "preview_hand_thumbs_down||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_ThumbsDown.mp4",
+      "has_local_file": true,
+      "selection_index": 69
+    },
+    {
+      "video_name": "preview_hand_thumbs_up||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_ThumbsUp.mp4",
+      "has_local_file": true,
+      "selection_index": 70
+    },
+    {
+      "video_name": "preview_hand_thumbs_up||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_ThumbsUp.mp4",
+      "has_local_file": true,
+      "selection_index": 71
+    },
+    {
+      "video_name": "preview_hand_victory_dyeh||女",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\female\\Female_Victory.mp4",
+      "has_local_file": true,
+      "selection_index": 72
+    },
+    {
+      "video_name": "preview_hand_victory_dyeh||男",
+      "tracking_type": "hand",
+      "source_type": "hand",
+      "internal_type": "preview_hand",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_hand\\male\\Male_Victory.mp4",
+      "has_local_file": true,
+      "selection_index": 73
+    },
+    {
+      "video_name": "preview_pet_cat",
+      "tracking_type": "pet",
+      "source_type": "pet",
+      "internal_type": "preview_pet",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\cat.mp4",
+      "has_local_file": true,
+      "selection_index": 83
+    },
+    {
+      "video_name": "preview_pet_catdogpeople",
+      "tracking_type": "pet",
+      "source_type": "pet",
+      "internal_type": "preview_pet",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\cat_dog.mp4",
+      "has_local_file": true,
+      "selection_index": 85
+    },
+    {
+      "video_name": "preview_pet_dog",
+      "tracking_type": "pet",
+      "source_type": "pet",
+      "internal_type": "preview_pet",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_pet\\dog.mp4",
+      "has_local_file": true,
+      "selection_index": 84
+    },
+    {
+      "video_name": "preview_two_person_normal",
+      "tracking_type": "two_person",
+      "source_type": "two_person",
+      "internal_type": "preview_twoperson",
+      "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_twoperson\\male_female_normal.mp4",
+      "has_local_file": true,
+      "selection_index": 75,
+      "is_current": true
+    }
+  ],
+  "current": {
+    "video_name": "preview_two_person_normal",
+    "tracking_type": "two_person",
+    "source_type": "two_person",
+    "internal_type": "preview_twoperson",
+    "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_twoperson\\male_female_normal.mp4",
+    "has_local_file": true,
+    "selection_index": 75,
+    "is_current": true,
+    "input_stream": "Video"
+  }
+}

@@ -7,7 +7,6 @@
     "extraType": "ResItemMaterialOmtl",
     "name": "NoelTailor",
     "version": "0.6.0",
-    "rttiType": "Material",
     "authorizationInfo": "",
     "extendedInfo": {
       "isVisibleInInspector": true,
@@ -16,7 +15,6 @@
     },
     "objGuid": "",
     "references": [],
-    "skinObjGuid": "Guid(5196216731388105983, 6096782737145445785)",
     "currAuslVersion": "1.0.0"
   }
 ]

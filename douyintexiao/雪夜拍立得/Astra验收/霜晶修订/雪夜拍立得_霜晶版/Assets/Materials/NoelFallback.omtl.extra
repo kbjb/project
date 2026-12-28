@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "1b5ce332-9adf-4341-1693-5577ce8e459d",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "NoelFallback",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "skinObjGuid": "Guid(5394162617290574440, 3682438092158557065)",
+    "currAuslVersion": "1.0.0"
+  }
+]

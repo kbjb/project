@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "ef367440-e8db-2475-8412-37b65d3244fe",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "santa_cap_luxe",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\圣诞双人真衣留影版_Astra\\Assets\\santa_cap_luxe.png",
+    "references": []
+  }
+]

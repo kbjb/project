@@ -1,0 +1,137 @@
+{
+  "kind": "sceneObject",
+  "name": "北极蓝 · 蜜糖高光",
+  "guid": "s15",
+  "visible": true,
+  "components": [
+    {
+      "kind": "component",
+      "type": "Transform",
+      "guid": "c23",
+      "properties": {
+        "enabled": true,
+        "localPosition": {
+          "x": 0,
+          "y": 0,
+          "z": 40
+        },
+        "localScale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "eulerAngle": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "kind": "component",
+      "type": "Camera",
+      "guid": "c24",
+      "properties": {
+        "enabled": true,
+        "renderLayer": {
+          "hexadecimal": 1
+        },
+        "renderTexture": {
+          "guid": "r1"
+        },
+        "depthRenderTexture": {
+          "guid": "null"
+        },
+        "enableMask": false,
+        "maskTexture": {
+          "guid": "r2"
+        },
+        "renderOrder": 0,
+        "viewport": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "cameraType": {
+          "type": "Enum",
+          "data": "PERSPECTIVE",
+          "options": [
+            "PERSPECTIVE",
+            "ORTHO"
+          ]
+        },
+        "orthoHeight": 1,
+        "physicalFovy": false,
+        "fov": 60,
+        "near": 0.1,
+        "far": 1000,
+        "clearType": {
+          "type": "Enum",
+          "data": "DEPTH",
+          "options": [
+            "COLOR_DEPTH",
+            "COLOR",
+            "DEPTH",
+            "DEPTH_STENCIL",
+            "COLOR_DEPTH_STENCIL",
+            "DONT",
+            "STENCIL",
+            "COLOR_STENCIL",
+            "TEXTURE",
+            "TEXTURE_DEPTH"
+          ]
+        },
+        "clearColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "inputTexture": {
+          "guid": "null"
+        }
+      }
+    },
+    {
+      "kind": "component",
+      "type": "PostProcess",
+      "guid": "c25",
+      "properties": {
+        "enabled": true,
+        "postProcessList": [
+          {
+            "type": "Enum",
+            "data": "Custom",
+            "options": [
+              "Bloom",
+              "FXAA",
+              "ChromaticAberration",
+              "Distort",
+              "Grain",
+              "Vignette",
+              "LensFlare",
+              "MotionBlur",
+              "BokehBlur",
+              "Custom"
+            ]
+          }
+        ],
+        "custom": {
+          "enabled": true,
+          "_material": {
+            "guid": "r71"
+          },
+          "_passGraphMaterial": null
+        }
+      }
+    }
+  ],
+  "componentTypes": [
+    "Transform",
+    "Camera",
+    "PostProcess"
+  ],
+  "childCount": 0,
+  "renderOrder": 14
+}

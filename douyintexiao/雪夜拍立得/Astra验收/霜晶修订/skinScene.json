@@ -1,0 +1,224 @@
+{
+  "kind": "scene",
+  "mode": "summary",
+  "staticEditorData": true,
+  "renderGroupCount": 4,
+  "topLevelSceneObjectCount": 5,
+  "totalSceneObjectCount": 15,
+  "renderGroups": [
+    {
+      "name": "面部面具",
+      "topLevelObjectCount": 2,
+      "totalSceneObjectCount": 2,
+      "sceneObjects": [
+        {
+          "guid": "s19",
+          "name": "面部面具摄像机",
+          "visible": true,
+          "componentTypes": [
+            "Transform",
+            "Camera"
+          ],
+          "childCount": 0,
+          "renderOrder": 0
+        },
+        {
+          "guid": "s17",
+          "name": "雪光 · 双人自然美颜",
+          "visible": true,
+          "componentTypes": [
+            "Transform",
+            "SkinSmoothing"
+          ],
+          "childCount": 0,
+          "renderOrder": 1
+        }
+      ],
+      "guid": "s18",
+      "type": "FaceMask",
+      "enabled": true
+    },
+    {
+      "name": "2D 前景",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 6,
+      "sceneObjects": [
+        {
+          "guid": "s1",
+          "name": "留影底片 · 取景相机",
+          "visible": true,
+          "componentTypes": [
+            "Transform",
+            "Camera"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "guid": "s2",
+              "name": "01 雪夜 · 人像实景",
+              "visible": true,
+              "componentTypes": [
+                "ScreenTransform",
+                "Snowlight"
+              ],
+              "childCount": 4,
+              "children": [
+                {
+                  "guid": "s3",
+                  "name": "掌心 · 星尘母粒",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform",
+                    "Image"
+                  ],
+                  "childCount": 0,
+                  "renderOrder": 4
+                },
+                {
+                  "guid": "s4",
+                  "name": "前景 · 柔雪母粒",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform",
+                    "Image"
+                  ],
+                  "childCount": 0,
+                  "renderOrder": 5
+                },
+                {
+                  "guid": "s5",
+                  "name": "中景 · 碎雪母粒",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform",
+                    "Image"
+                  ],
+                  "childCount": 0,
+                  "renderOrder": 6
+                },
+                {
+                  "guid": "s6",
+                  "name": "圣诞树 · 琥珀散景",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform",
+                    "Image"
+                  ],
+                  "childCount": 0,
+                  "renderOrder": 7
+                }
+              ],
+              "renderOrder": 3
+            }
+          ],
+          "renderOrder": 2
+        }
+      ],
+      "guid": "s7",
+      "type": "Foreground",
+      "enabled": true
+    },
+    {
+      "name": "2D 前景 (1)",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 6,
+      "sceneObjects": [
+        {
+          "guid": "s8",
+          "name": "纸张与曝光 · 叠印相机",
+          "visible": true,
+          "componentTypes": [
+            "Transform",
+            "Camera"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "guid": "s9",
+              "name": "02 暖闪 · 纸相",
+              "visible": true,
+              "componentTypes": [
+                "ScreenTransform"
+              ],
+              "childCount": 2,
+              "children": [
+                {
+                  "guid": "s10",
+                  "name": "快门 · 暖白高光",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform",
+                    "Image"
+                  ],
+                  "childCount": 0,
+                  "renderOrder": 10
+                },
+                {
+                  "guid": "s11",
+                  "name": "纸上时刻 · 弹性相框",
+                  "visible": true,
+                  "componentTypes": [
+                    "ScreenTransform"
+                  ],
+                  "childCount": 2,
+                  "children": [
+                    {
+                      "guid": "s12",
+                      "name": "Merry Christmas 2026 · 纸框",
+                      "visible": true,
+                      "componentTypes": [
+                        "ScreenTransform",
+                        "Image"
+                      ],
+                      "childCount": 0,
+                      "renderOrder": 12
+                    },
+                    {
+                      "guid": "s13",
+                      "name": "显影面 · 快照纹理",
+                      "visible": true,
+                      "componentTypes": [
+                        "ScreenTransform",
+                        "Image"
+                      ],
+                      "childCount": 0,
+                      "renderOrder": 13
+                    }
+                  ],
+                  "renderOrder": 11
+                }
+              ],
+              "renderOrder": 9
+            }
+          ],
+          "renderOrder": 8
+        }
+      ],
+      "guid": "s14",
+      "type": "Foreground",
+      "enabled": true
+    },
+    {
+      "name": "后处理",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 1,
+      "sceneObjects": [
+        {
+          "guid": "s15",
+          "name": "北极蓝 · 蜜糖高光",
+          "visible": true,
+          "componentTypes": [
+            "Transform",
+            "Camera",
+            "PostProcess"
+          ],
+          "childCount": 0,
+          "renderOrder": 14
+        }
+      ],
+      "guid": "s16",
+      "type": "PostEffect",
+      "enabled": true
+    }
+  ]
+}

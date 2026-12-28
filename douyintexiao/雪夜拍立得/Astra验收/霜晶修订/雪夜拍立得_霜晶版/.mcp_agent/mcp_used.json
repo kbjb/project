@@ -1,0 +1,24 @@
+{
+  "used": true,
+  "committed_import_ids": [],
+  "content_features": [
+    "MCP"
+  ],
+  "tools": {
+    "run_otsc_check": 4,
+    "validate_omtl": 14,
+    "project_status": 31,
+    "get_script_logs": 29,
+    "set_preview_video": 30,
+    "interact_by_dsl": 30,
+    "save_project": 5,
+    "list_preview_videos": 4,
+    "get_scene": 3,
+    "list_resources": 2,
+    "get_current_preview_video": 1,
+    "inspect": 11,
+    "capture_preview": 1,
+    "query_knowledge": 3,
+    "edit_by_dsl": 6
+  }
+}

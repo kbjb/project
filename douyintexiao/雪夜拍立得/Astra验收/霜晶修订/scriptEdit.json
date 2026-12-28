@@ -1,0 +1,30 @@
+{
+  "executed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "edit_script",
+      "status": "success",
+      "result": {
+        "success": true,
+        "compiled": true,
+        "class_name": "Snowlight",
+        "asset_path": "Assets/Scripts/Snowlight.ts",
+        "guid": "r3",
+        "compile_duration_ms": 921,
+        "compile_timed_out": false,
+        "compile_state": "succeeded",
+        "compile_warnings": []
+      }
+    }
+  ],
+  "_compile_check": {
+    "has_errors": false
+  },
+  "_project_facts": {
+    "fact_ids": []
+  }
+}

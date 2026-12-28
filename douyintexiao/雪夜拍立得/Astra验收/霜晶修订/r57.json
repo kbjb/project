@@ -1,0 +1,14 @@
+{
+  "kind": "resource",
+  "name": "NoelWardrobeRaw",
+  "type": "Texture2D",
+  "group": "Texture",
+  "guid": "r57",
+  "filePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\NoelWardrobeRaw.oCaptureFrameJSA",
+  "provider": "Texture2D",
+  "properties": {
+    "effectNode": {
+      "guid": "r82"
+    }
+  }
+}

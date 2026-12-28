@@ -1,0 +1,112 @@
+{
+    "Shader": "NoelDevelop",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        precision mediump float;
+        uniform sampler2D _MainTex;
+
+        // Components are in [0,1]. Hue wraps in turns; achromatic RGB maps to hue zero.
+vec3 stHueRGB(float hue) {
+    return clamp(abs(mod(6.0*hue + vec3(0.0,4.0,2.0), 6.0) - 3.0) - 1.0, 0.0, 1.0);
+}
+
+vec3 stHSVtoRGB(vec3 hsv) {
+    return hsv.z * mix(vec3(1.0), stHueRGB(hsv.x), hsv.y);
+}
+
+vec3 stHSLtoRGB(vec3 hsl) {
+    return hsl.z + hsl.y * (stHueRGB(hsl.x) - 0.5) * (1.0 - abs(2.0*hsl.z - 1.0));
+}
+
+vec3 stRGBtoHSV(vec3 rgb) {
+    vec4 k = vec4(0.0, -1.0/3.0, 2.0/3.0, -1.0);
+    vec4 p = rgb.b < rgb.g ? vec4(rgb.gb, k.xy) : vec4(rgb.bg, k.wz);
+    vec4 q = p.x < rgb.r ? vec4(rgb.r, p.yzx) : vec4(p.xyw, rgb.r);
+    float chroma = q.x - min(q.w, q.y);
+    if (chroma <= 0.0) return vec3(0.0, 0.0, q.x);
+    return vec3(abs(q.z + (q.w - q.y)/(6.0*chroma)), chroma/q.x, q.x);
+}
+
+vec3 stRGBtoHSL(vec3 rgb) {
+    vec3 hsv = stRGBtoHSV(rgb);
+    float chroma = hsv.y * hsv.z;
+    float l = hsv.z - 0.5*chroma;
+    float range = l <= 0.5 ? 2.0*l : 2.0*(1.0 - l);
+    return vec3(hsv.x, range > 0.0 ? chroma/range : 0.0, l);
+}
+
+uniform float u_Expose;
+        // Tone the already frozen frame, not the moving background.
+        vec4 ApplyPostFX(vec2 uv)
+        {
+            vec4 source = texture(_MainTex, uv);
+            float t = clamp(u_Expose, 0.0, 1.0);
+            vec3 hsv = stRGBtoHSV(clamp(source.rgb,0.0,1.0));
+            hsv.y *= 0.09 + 0.935*t;
+            vec3 color = stHSVtoRGB(hsv);
+            vec3 paper = vec3(1.0, 0.985, 0.955);
+            color = (color-0.47) * (0.78+0.235*t) + 0.47;
+            color = color * mix(vec3(1.02,1.00,.977),vec3(1.04,1.001,.965),t);
+            color = mix(color,paper,0.49*pow(1.0-t,1.35));
+            return vec4(clamp(color,0.0,1.0),1.0);
+        }
+    #pragma end
+
+    void vertex()
+    {
+        gl_Position = vec4(attPosition.xy, 0.0, 1.0);
+        v_uv = attTexcoord0;
+    }
+
+    void fragment()
+    {
+        vec4 color = ApplyPostFX(v_uv);
+        o_fragColor = color;
+    }
+
+---END a1

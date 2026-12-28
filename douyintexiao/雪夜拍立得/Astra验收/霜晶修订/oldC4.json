@@ -1,0 +1,216 @@
+{
+  "kind": "component",
+  "type": "Snowlight",
+  "guid": "c4",
+  "properties": {
+    "enabled": true,
+    "resGuid": "r3",
+    "victoryOn": true,
+    "palmOn": true,
+    "pitchOn": true,
+    "dyeStrength": 0.98,
+    "blush": 0.395,
+    "snowCount": 49,
+    "tiltDeg": 18,
+    "flashMs": 120,
+    "holdSec": 3,
+    "tiltHold": 0.2,
+    "coolSec": 1.5,
+    "printScale": 0.78,
+    "returnDeg": 8,
+    "lagSec": 0.2,
+    "developSec": 0.8,
+    "liveCam": {
+      "guid": "r4"
+    },
+    "frontCam": {
+      "guid": "r5"
+    },
+    "lights": {
+      "guid": "r6"
+    },
+    "snow": {
+      "guid": "r7"
+    },
+    "flake": {
+      "guid": "r8"
+    },
+    "star": {
+      "guid": "r9"
+    },
+    "paper": {
+      "guid": "r10"
+    },
+    "photo": {
+      "guid": "r11"
+    },
+    "frame": {
+      "guid": "r12"
+    },
+    "white": {
+      "guid": "r13"
+    },
+    "developMat": {
+      "guid": "r14"
+    },
+    "filmRT": {
+      "guid": "r15"
+    },
+    "peach": {
+      "guid": "r16"
+    },
+    "glint": {
+      "guid": "r17"
+    },
+    "crown": {
+      "guid": "r18"
+    },
+    "bell": {
+      "guid": "r19"
+    },
+    "cape": {
+      "guid": "r20"
+    },
+    "hat": {
+      "guid": "r21"
+    },
+    "pom": {
+      "guid": "r22"
+    },
+    "glasses": {
+      "guid": "r23"
+    },
+    "mistAmount": 0.215,
+    "crystalAmount": 0.7,
+    "dimAmount": 0.395,
+    "diffusion": 2.6,
+    "lightPower": 0.82,
+    "mist": {
+      "guid": "r24"
+    },
+    "shards": {
+      "guid": "r25"
+    },
+    "deerIce": {
+      "guid": "r26"
+    },
+    "dressedLive": {
+      "guid": "r27"
+    },
+    "exposureRT": {
+      "guid": "r28"
+    },
+    "shade": {
+      "guid": "r29"
+    },
+    "shadow": {
+      "guid": "r30"
+    },
+    "bokeh": {
+      "guid": "r31"
+    },
+    "personMatte": {
+      "guid": "r32"
+    },
+    "clothMatte": {
+      "guid": "r33"
+    },
+    "hairMatte": {
+      "guid": "r34"
+    },
+    "glassH": {
+      "guid": "r35"
+    },
+    "glassV": {
+      "guid": "r36"
+    },
+    "haloRT": {
+      "guid": "r37"
+    },
+    "garment0": {
+      "guid": "r38"
+    },
+    "garment1": {
+      "guid": "r39"
+    },
+    "backup0": {
+      "guid": "r40"
+    },
+    "backup1": {
+      "guid": "r41"
+    },
+    "backup2": {
+      "guid": "r42"
+    },
+    "backup3": {
+      "guid": "r43"
+    },
+    "backup4": {
+      "guid": "r44"
+    },
+    "backup5": {
+      "guid": "r45"
+    },
+    "backup6": {
+      "guid": "r46"
+    },
+    "backup7": {
+      "guid": "r47"
+    },
+    "backup10": {
+      "guid": "r48"
+    },
+    "backup11": {
+      "guid": "r49"
+    },
+    "backup12": {
+      "guid": "r50"
+    },
+    "backup13": {
+      "guid": "r51"
+    },
+    "backup14": {
+      "guid": "r52"
+    },
+    "blur": {
+      "guid": "r53"
+    },
+    "faceMask": {
+      "guid": "r54"
+    },
+    "paint": {
+      "guid": "r55"
+    },
+    "tailor": {
+      "guid": "r56"
+    },
+    "rawWardrobe": {
+      "guid": "r57"
+    },
+    "handMatte": {
+      "guid": "r58"
+    },
+    "hudGlass": {
+      "guid": "r59"
+    },
+    "hudGlassTex": {
+      "guid": "r60"
+    },
+    "uiModes": {
+      "guid": "r61"
+    },
+    "uiActive": {
+      "guid": "r62"
+    },
+    "uiCamera": {
+      "guid": "r63"
+    },
+    "uiRing": {
+      "guid": "r64"
+    }
+  },
+  "owner": {
+    "guid": "s2",
+    "name": "01 雪夜 · 人像实景"
+  }
+}

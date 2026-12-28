@@ -1,0 +1,359 @@
+{
+  "totalCount": 59,
+  "groupCount": 3,
+  "resources": {
+    "Material": [
+      {
+        "guid": "r59",
+        "name": "AstraGlass",
+        "type": "Material"
+      },
+      {
+        "guid": "r53",
+        "name": "NoelBackdrop",
+        "type": "Material"
+      },
+      {
+        "guid": "r54",
+        "name": "NoelBokehMask",
+        "type": "Material"
+      },
+      {
+        "guid": "r14",
+        "name": "NoelDevelop",
+        "type": "Material"
+      },
+      {
+        "guid": "r55",
+        "name": "NoelFallback",
+        "type": "Material"
+      },
+      {
+        "guid": "r56",
+        "name": "NoelTailor",
+        "type": "Material"
+      },
+      {
+        "guid": "r71",
+        "name": "SnowlightGrade",
+        "type": "Material"
+      }
+    ],
+    "Script": [
+      {
+        "guid": "r3",
+        "name": "Snowlight",
+        "type": "TSScript",
+        "provider": "TSScript"
+      }
+    ],
+    "Texture": [
+      {
+        "guid": "r31",
+        "name": "bokeh",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r29",
+        "name": "cap_shade",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r19",
+        "name": "deer_bell",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r16",
+        "name": "deer_blush",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r20",
+        "name": "deer_cape_luxe",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r17",
+        "name": "deer_glint",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r18",
+        "name": "deer_snow_final",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r72",
+        "name": "deer_snow_luxe",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r69",
+        "name": "flash",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r70",
+        "name": "frame",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r26",
+        "name": "frost_ice_deer",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r25",
+        "name": "frost_ice_luxe",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r24",
+        "name": "frost_mist",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r62",
+        "name": "noel_astra_active",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r63",
+        "name": "noel_astra_camera",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r61",
+        "name": "noel_astra_modes",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r64",
+        "name": "noel_astra_ring",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r57",
+        "name": "NoelWardrobeRaw",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r30",
+        "name": "print_shadow",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r21",
+        "name": "santa_cap_luxe",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r22",
+        "name": "santa_pom",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r23",
+        "name": "santa_specs_luxe",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r68",
+        "name": "snow_sharp",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r67",
+        "name": "snow_soft",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r66",
+        "name": "star",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r32",
+        "name": "人像抠图纹理",
+        "type": "SegmentationTexture",
+        "provider": "SegmentationTexture"
+      },
+      {
+        "guid": "r34",
+        "name": "头发抠图纹理",
+        "type": "SegmentationTexture",
+        "provider": "SegmentationTexture"
+      },
+      {
+        "guid": "r58",
+        "name": "手部抠图纹理",
+        "type": "SegmentationTexture",
+        "provider": "SegmentationTexture"
+      },
+      {
+        "guid": "r33",
+        "name": "服饰抠图纹理",
+        "type": "SegmentationTexture",
+        "provider": "SegmentationTexture"
+      },
+      {
+        "guid": "r15",
+        "name": "渲染纹理",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r35",
+        "name": "渲染纹理 (1)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r44",
+        "name": "渲染纹理 (10)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r45",
+        "name": "渲染纹理 (11)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r46",
+        "name": "渲染纹理 (12)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r47",
+        "name": "渲染纹理 (13)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r48",
+        "name": "渲染纹理 (16)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r49",
+        "name": "渲染纹理 (17)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r50",
+        "name": "渲染纹理 (18)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r51",
+        "name": "渲染纹理 (19)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r36",
+        "name": "渲染纹理 (2)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r52",
+        "name": "渲染纹理 (20)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r28",
+        "name": "渲染纹理 (21)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r37",
+        "name": "渲染纹理 (3)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r38",
+        "name": "渲染纹理 (4)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r39",
+        "name": "渲染纹理 (5)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r40",
+        "name": "渲染纹理 (6)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r41",
+        "name": "渲染纹理 (7)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r42",
+        "name": "渲染纹理 (8)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r43",
+        "name": "渲染纹理 (9)",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      },
+      {
+        "guid": "r27",
+        "name": "渲染组输入纹理",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      },
+      {
+        "guid": "r60",
+        "name": "胶囊磨砂",
+        "type": "ScreenTexture",
+        "provider": "ScreenTexture"
+      }
+    ]
+  }
+}

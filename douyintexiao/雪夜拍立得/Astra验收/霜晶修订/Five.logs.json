@@ -1,0 +1,462 @@
+[
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] return, cooldown 1.50",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] slide out 350ms, clockwise 6 degrees",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] freeze; developing 0.80",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] copied @0.000s from 720x1280",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] burst: palm",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] armed with tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] Astra 8 / raw=720x1280 masks/PCHA=true/true/true/true",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] source: synchronous",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "EventManager.js",
+      "line": 2
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] dual wardrobe ready; snow 49 x 2",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] dual wardrobe ready; snow 49 x 2",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] armed with tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] Astra 8 / raw=720x1280 masks/PCHA=true/true/true/true",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] source: synchronous",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] dual wardrobe ready; snow 49 x 2",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "ts project compiled success in 492 ms.",
+    "env": "COMPILE"
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "ts project compiled ",
+    "env": "COMPILE"
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "start compiling ts project...",
+    "env": "COMPILE"
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "script Scripts\\Snowlight.ts importing...",
+    "env": "COMPILE"
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] armed with tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] Astra 8 / raw=720x1280 masks/PCHA=true/true/true/true",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] source: synchronous",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "EventManager.js",
+      "line": 2
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] Astra 8 / raw=720x1280 masks/PCHA=true/true/true/true",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] source: synchronous",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] dual wardrobe ready; snow 49 x 2",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] waiting for tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] dual wardrobe ready; snow 49 x 2",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] return, cooldown 1.50",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] slide out 350ms, clockwise 6 degrees",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] freeze; developing 0.80",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] copied @0.368s from 720x1280",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] burst: palm",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] armed with tracked portrait",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] Astra 8 / raw=720x1280 masks/PCHA=true/true/true/true",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  },
+  {
+    "time": {},
+    "level": 2,
+    "level_name": "info",
+    "content": "[Noel] source: synchronous",
+    "tag": "INFO",
+    "env": "USER",
+    "location": {
+      "file": "AmazingProRuntime.js",
+      "line": 730
+    }
+  }
+]

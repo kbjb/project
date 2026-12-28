@@ -1,0 +1,26 @@
+[
+  {
+    "guid": {
+      "a": "4ce7d4ac-620c-42fa-2614-0e55d6242fdc",
+      "b": ""
+    },
+    "extraType": "JSAssetFaceOcclusion",
+    "name": "脸部遮罩纹理",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\脸部遮罩纹理.OFaceOcclusionJSA",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-000000000224",
+        "propertyName": "JSAssetBaseReference_0"
+      }
+    ]
+  }
+]

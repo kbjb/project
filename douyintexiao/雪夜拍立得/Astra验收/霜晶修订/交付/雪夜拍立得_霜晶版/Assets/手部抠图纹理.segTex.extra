@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "ab6b53ac-ac98-415f-a0e2-4fd3191f7cfb",
+      "b": ""
+    },
+    "extraType": "ResItemSegmentationTexture",
+    "name": "手部抠图纹理",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\tool\\douyin ar\\Douyin AR\\Plugins\\SegmentationTexture@1.0.24-postmr-a936f3419dc84cb1c83335026e43cc70f706755e\\resources\\builtinAssets\\default.segTex",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000153F",
+        "propertyName": "00000000-0000-0000-0000-00000000153F"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000153E",
+        "propertyName": "00000000-0000-0000-0000-00000000153E"
+      }
+    ]
+  }
+]

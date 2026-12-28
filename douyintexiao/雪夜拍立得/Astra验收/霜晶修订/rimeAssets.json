@@ -1,0 +1,836 @@
+{
+  "executed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "6d000d12-365c-0a97-0436-72eb53033526",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimeDuo"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimeDuo.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 68
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 5188
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    },
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "2ec97b3b-76be-d1a6-7bb2-e63fc69cd66b",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimeFind"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimeFind.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 102
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 9302
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    },
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "c999a8b5-c5eb-5c87-7f31-135bbd9ad47f",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimeGuide"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimeGuide.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 97
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 11594
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    },
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "62f8db13-c6cd-1dd1-9566-29f26396970b",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimePearl"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimePearl.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 144
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 5508
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    },
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "389c11a5-575d-3136-af0c-b52aaab8d944",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimeSilver"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimeSilver.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 144
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 5625
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    },
+    {
+      "command_type": "import_resource",
+      "status": "success",
+      "result": [
+        {
+          "guid": {
+            "type": "Guid",
+            "data": "44dbc993-d653-2f46-c953-2d8ef1b31efd",
+            "readonly": true
+          },
+          "name": {
+            "type": "String",
+            "data": "RimeTrio"
+          },
+          "type": {
+            "type": "String",
+            "data": "Texture2D",
+            "readonly": true
+          },
+          "filePath": {
+            "type": "String",
+            "data": "E:\\ziyanxiangmu\\douyintexiao\\雪夜拍立得\\Astra验收\\霜晶修订\\雪夜拍立得_霜晶版\\Assets\\RimeTrio.png",
+            "readonly": true
+          },
+          "version": {
+            "type": "Version",
+            "data": "0.2.0",
+            "readonly": true
+          },
+          "subAssets": [],
+          "width": {
+            "type": "Number",
+            "data": 512
+          },
+          "height": {
+            "type": "Number",
+            "data": 68
+          },
+          "artifactFileSize": {
+            "type": "Number",
+            "data": 3718
+          },
+          "assetType": {
+            "type": "String",
+            "data": "PNG"
+          },
+          "compressionType": {
+            "type": "Enum",
+            "data": "Automatic",
+            "options": [
+              "Automatic",
+              "Manual",
+              "None"
+            ]
+          },
+          "compressQuality": {
+            "type": "Enum",
+            "data": "High",
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          "compressMaxResolution": {
+            "type": "Enum",
+            "data": "Size512",
+            "options": [
+              "Size1024",
+              "Size512",
+              "Size256",
+              "Size128"
+            ]
+          },
+          "enableMipmap": {
+            "type": "Boolean",
+            "data": false
+          },
+          "filterMin": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMag": {
+            "type": "Enum",
+            "data": "Linear",
+            "options": [
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "filterMipmap": {
+            "type": "Enum",
+            "data": "None",
+            "options": [
+              "None",
+              "Nearest",
+              "Linear"
+            ]
+          },
+          "wrapModeS": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeT": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "wrapModeR": {
+            "type": "Enum",
+            "data": "Repeat",
+            "options": [
+              "Repeat",
+              "Clamp",
+              "Mirror"
+            ]
+          },
+          "premultiplyAlpha": {
+            "type": "Boolean",
+            "data": false
+          }
+        }
+      ]
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "bindings.e2da90de-5301-4679-b07c-1f593fa82e62"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "video_name": "preview_two_person_normal",
+  "tracking_type": "two_person",
+  "source_type": "two_person",
+  "internal_type": "preview_twoperson",
+  "resource_url": "C:\\Users\\dream\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_twoperson\\male_female_normal.mp4",
+  "has_local_file": true,
+  "selection_index": 75,
+  "is_current": true,
+  "input_stream": "Video"
+}

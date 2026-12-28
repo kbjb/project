@@ -1,0 +1,1462 @@
+{
+  "kind": "sceneObject",
+  "name": "01 雪夜 · 人像实景",
+  "guid": "s2",
+  "visible": true,
+  "components": [
+    {
+      "kind": "component",
+      "type": "ScreenTransform",
+      "guid": "c3",
+      "properties": {
+        "enabled": true,
+        "horizontalConstraint": {
+          "type": "Enum",
+          "data": "FIXED",
+          "options": [
+            "STRETCH",
+            "FIXED",
+            "LEFT",
+            "RIGHT",
+            "LEFT_AND_FIXED",
+            "RIGHT_AND_FIXED",
+            "LEFT_AND_RIGHT",
+            "INVALID"
+          ]
+        },
+        "verticalConstraint": {
+          "type": "Enum",
+          "data": "FIXED",
+          "options": [
+            "STRETCH",
+            "FIXED",
+            "BOTTOM",
+            "TOP",
+            "BOTTOM_AND_FIXED",
+            "TOP_AND_FIXED",
+            "BOTTOM_AND_TOP",
+            "INVALID"
+          ]
+        },
+        "offsets": {
+          "x": -360,
+          "y": 360,
+          "z": -640,
+          "w": 640
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 720,
+          "y": 1280
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "rotation": 0,
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "pixelsPerUnit": 32,
+        "anchors": {
+          "x": 0.5,
+          "y": 0.5,
+          "z": 0.5,
+          "w": 0.5
+        }
+      }
+    },
+    {
+      "kind": "component",
+      "type": "Snowlight",
+      "guid": "c4",
+      "properties": {
+        "enabled": true,
+        "resGuid": "r3",
+        "victoryOn": true,
+        "palmOn": true,
+        "pitchOn": true,
+        "dyeStrength": 0.98,
+        "blush": 0.395,
+        "snowCount": 49,
+        "tiltDeg": 18,
+        "flashMs": 120,
+        "holdSec": 3,
+        "tiltHold": 0.2,
+        "coolSec": 1.5,
+        "printScale": 0.78,
+        "returnDeg": 8,
+        "lagSec": 0.2,
+        "developSec": 0.8,
+        "liveCam": {
+          "guid": "r4"
+        },
+        "frontCam": {
+          "guid": "r5"
+        },
+        "lights": {
+          "guid": "r6"
+        },
+        "snow": {
+          "guid": "r7"
+        },
+        "flake": {
+          "guid": "r8"
+        },
+        "star": {
+          "guid": "r9"
+        },
+        "paper": {
+          "guid": "r10"
+        },
+        "photo": {
+          "guid": "r11"
+        },
+        "frame": {
+          "guid": "r12"
+        },
+        "white": {
+          "guid": "r13"
+        },
+        "developMat": {
+          "guid": "r14"
+        },
+        "filmRT": {
+          "guid": "r15"
+        },
+        "peach": {
+          "guid": "r16"
+        },
+        "glint": {
+          "guid": "r17"
+        },
+        "crown": {
+          "guid": "r18"
+        },
+        "bell": {
+          "guid": "r19"
+        },
+        "cape": {
+          "guid": "r20"
+        },
+        "hat": {
+          "guid": "r21"
+        },
+        "pom": {
+          "guid": "r22"
+        },
+        "glasses": {
+          "guid": "r23"
+        },
+        "mistAmount": 0.215,
+        "crystalAmount": 0.7,
+        "dimAmount": 0.395,
+        "diffusion": 2.6,
+        "lightPower": 0.82,
+        "mist": {
+          "guid": "r24"
+        },
+        "shards": {
+          "guid": "r25"
+        },
+        "deerIce": {
+          "guid": "r26"
+        },
+        "dressedLive": {
+          "guid": "r27"
+        },
+        "exposureRT": {
+          "guid": "r28"
+        },
+        "shade": {
+          "guid": "r29"
+        },
+        "shadow": {
+          "guid": "r30"
+        },
+        "bokeh": {
+          "guid": "r31"
+        },
+        "personMatte": {
+          "guid": "r32"
+        },
+        "clothMatte": {
+          "guid": "r33"
+        },
+        "hairMatte": {
+          "guid": "r34"
+        },
+        "glassH": {
+          "guid": "r35"
+        },
+        "glassV": {
+          "guid": "r36"
+        },
+        "haloRT": {
+          "guid": "r37"
+        },
+        "garment0": {
+          "guid": "r38"
+        },
+        "garment1": {
+          "guid": "r39"
+        },
+        "backup0": {
+          "guid": "r40"
+        },
+        "backup1": {
+          "guid": "r41"
+        },
+        "backup2": {
+          "guid": "r42"
+        },
+        "backup3": {
+          "guid": "r43"
+        },
+        "backup4": {
+          "guid": "r44"
+        },
+        "backup5": {
+          "guid": "r45"
+        },
+        "backup6": {
+          "guid": "r46"
+        },
+        "backup7": {
+          "guid": "r47"
+        },
+        "backup10": {
+          "guid": "r48"
+        },
+        "backup11": {
+          "guid": "r49"
+        },
+        "backup12": {
+          "guid": "r50"
+        },
+        "backup13": {
+          "guid": "r51"
+        },
+        "backup14": {
+          "guid": "r52"
+        },
+        "blur": {
+          "guid": "r53"
+        },
+        "faceMask": {
+          "guid": "r54"
+        },
+        "paint": {
+          "guid": "r55"
+        },
+        "tailor": {
+          "guid": "r56"
+        },
+        "rawWardrobe": {
+          "guid": "r57"
+        },
+        "handMatte": {
+          "guid": "r58"
+        },
+        "hudGlass": {
+          "guid": "r59"
+        },
+        "hudGlassTex": {
+          "guid": "r60"
+        },
+        "uiModes": {
+          "guid": "r61"
+        },
+        "uiActive": {
+          "guid": "r62"
+        },
+        "uiCamera": {
+          "guid": "r63"
+        },
+        "uiRing": {
+          "guid": "r64"
+        }
+      }
+    }
+  ],
+  "componentTypes": [
+    "ScreenTransform",
+    "Snowlight"
+  ],
+  "childCount": 4,
+  "children": [
+    {
+      "kind": "sceneObject",
+      "name": "掌心 · 星尘母粒",
+      "guid": "s3",
+      "visible": true,
+      "components": [
+        {
+          "kind": "component",
+          "type": "ScreenTransform",
+          "guid": "c5",
+          "properties": {
+            "enabled": true,
+            "horizontalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "LEFT",
+                "RIGHT",
+                "LEFT_AND_FIXED",
+                "RIGHT_AND_FIXED",
+                "LEFT_AND_RIGHT",
+                "INVALID"
+              ]
+            },
+            "verticalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "BOTTOM",
+                "TOP",
+                "BOTTOM_AND_FIXED",
+                "TOP_AND_FIXED",
+                "BOTTOM_AND_TOP",
+                "INVALID"
+              ]
+            },
+            "offsets": {
+              "x": -18,
+              "y": 18,
+              "z": -18,
+              "w": 18
+            },
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "sizeDelta": {
+              "x": 36,
+              "y": 36
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0,
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "pixelsPerUnit": 32,
+            "anchors": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5,
+              "w": 0.5
+            }
+          }
+        },
+        {
+          "kind": "component",
+          "type": "Image",
+          "guid": "c6",
+          "properties": {
+            "enabled": true,
+            "sharedMaterial": {
+              "guid": "r65"
+            },
+            "texture": {
+              "guid": "r66"
+            },
+            "segTex": {
+              "guid": "undefined"
+            },
+            "segBlendMode": {
+              "type": "Enum",
+              "data": "NORMAL",
+              "options": [
+                "DISABLED",
+                "NORMAL",
+                "MULTIPLY",
+                "SCREEN",
+                "AVERAGE",
+                "LINEAR_DODGE_HARD",
+                "ALPHA_PREMULTIPLY",
+                "GLASS",
+                "TRANSMISSION",
+                "COLOR_BURN",
+                "LINEAR_BURN",
+                "COLOR_DODGE",
+                "OVERLAY",
+                "SOFT_LIGHT",
+                "HARD_LIGHT",
+                "VIVID_LIGHT",
+                "LINEAR_LIGHT",
+                "PIN_LIGHT",
+                "HARD_MIX",
+                "DIFFERENCE",
+                "EXCLUSION",
+                "DISSOLVE",
+                "DARKER_COLOR",
+                "LIGHTER_COLOR",
+                "SUBTRACT",
+                "DIVIDE",
+                "HUE",
+                "SATURATION",
+                "COLOR",
+                "LUMINOSITY",
+                "COLORED_GLASS",
+                "ALPHA_TEST",
+                "LINEAR_DODGE",
+                "DARKEN",
+                "LIGHTEN",
+                "MULTIPLY_SOFT",
+                "SCREEN_SOFT",
+                "AVERAGE_SOFT",
+                "FROM_SHADER",
+                "NORMAL_LEGACY",
+                "TRANSPARENT_LEGACY",
+                "COLORED_GLASS_LEGACY",
+                "GLASS_LEGACY",
+                "DARKEN_LEGACY",
+                "MULTIPLY_LEGACY",
+                "COLOR_BURN_LEGACY",
+                "LIGHTEN_LEGACY",
+                "SCREEN_LEGACY",
+                "COLOR_DODGE_LEGACY",
+                "LINEAR_DODGE_LEGACY",
+                "OVERLAY_LEGACY",
+                "SOFT_LIGHT_LEGACY",
+                "DIFFERENCE_LEGACY",
+                "EXCLUSION_LEGACY",
+                "PARTICLE_ADD_LEGACY",
+                "PARTICLE_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                "GAN_TRANSPARENT_LEGACY",
+                "PREMULTIPLY_ALPHA_LEGACY",
+                "FACEMASK_ADD"
+              ]
+            },
+            "segRadius": 0.5,
+            "segSoftness": 0.5,
+            "blendMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Darken",
+                "Multiply",
+                "ColorBurn",
+                "LinearBurn",
+                "Lighten",
+                "Screen",
+                "ColorDodge",
+                "LinearDodge",
+                "Overlay",
+                "SoftLight",
+                "HardLight",
+                "VividLight",
+                "LinearLight",
+                "PinLight",
+                "HardMix",
+                "Difference",
+                "Exclusion"
+              ]
+            },
+            "opacity": 0,
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "size": {
+              "x": 10,
+              "y": 10
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "flipX": false,
+            "flipY": false,
+            "drawMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Tiled",
+                "Filled",
+                "Ellipse"
+              ]
+            },
+            "stretchMode": {
+              "type": "Enum",
+              "data": "Fit",
+              "options": [
+                "Fit",
+                "FitWidth",
+                "FitHeight",
+                "Stretch",
+                "Fill",
+                "FillAndCut"
+              ]
+            },
+            "filledType": {
+              "type": "Enum",
+              "data": "Horizontal",
+              "options": [
+                "Horizontal",
+                "Vertical",
+                "Radial"
+              ]
+            },
+            "startPoint": 0,
+            "filledRange": 1,
+            "ellipseX": 1,
+            "ellipseY": 1,
+            "greenScreen": false,
+            "arVideoChromaKey": false,
+            "greenKeyManualEnabled": true,
+            "greenKeyKeepShadow": true,
+            "greenKeyScreenColor": {
+              "r": 0,
+              "g": 1,
+              "b": 0,
+              "a": 1
+            },
+            "greenKeyScreenMode": 0,
+            "greenKeyStrength": 1,
+            "greenKeyCoreStrength": 1,
+            "greenKeyCoreRadius": 1,
+            "greenKeyResidualThreshold": 0,
+            "greenKeyResidualSoftness": 1,
+            "greenKeyChromaThreshold": 0,
+            "greenKeyChromaSoftness": 1,
+            "greenKeyOpaqueCore": 0,
+            "greenKeyCoreColor": 0,
+            "greenKeyBlack": 0,
+            "greenKeyWhite": 1,
+            "greenKeyGamma": 1,
+            "greenKeyOpacity": 1,
+            "greenKeyShrink": 0,
+            "greenKeyFeather": 0,
+            "greenKeyRepair": 0,
+            "greenKeyNonScreen": 0,
+            "greenKeyOpaqueEdge": 0,
+            "greenKeyShoeNonScreen": 0,
+            "greenKeyShoeColor": 0,
+            "greenKeyDespill": 0,
+            "greenKeyFragmentCleanup": 0,
+            "greenKeyDespillStrength": 1,
+            "greenKeyFragmentAlpha": 1,
+            "greenKeyFragmentDark": 1,
+            "greenKeyTolerance": 1,
+            "greenKeyShadowStrength": 1,
+            "greenKeyShadowCap": 1,
+            "greenKeyShadowRadius": 1,
+            "greenKeyShadowThreshold": 0,
+            "greenKeyShadowSoftness": 1,
+            "greenKeyGroundOffset": 0,
+            "greenKeyGroundWidth": 1,
+            "greenKeyShadowExtend": 0,
+            "greenKeyShadowContinuous": 0,
+            "greenKeyExtendDistance": 1,
+            "greenKeyBoundaryWidth": 1,
+            "greenKeyScreenEstimate": 0,
+            "greenKeyView": 0
+          }
+        }
+      ],
+      "componentTypes": [
+        "ScreenTransform",
+        "Image"
+      ],
+      "childCount": 0,
+      "renderOrder": 2
+    },
+    {
+      "kind": "sceneObject",
+      "name": "前景 · 柔雪母粒",
+      "guid": "s4",
+      "visible": true,
+      "components": [
+        {
+          "kind": "component",
+          "type": "ScreenTransform",
+          "guid": "c7",
+          "properties": {
+            "enabled": true,
+            "horizontalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "LEFT",
+                "RIGHT",
+                "LEFT_AND_FIXED",
+                "RIGHT_AND_FIXED",
+                "LEFT_AND_RIGHT",
+                "INVALID"
+              ]
+            },
+            "verticalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "BOTTOM",
+                "TOP",
+                "BOTTOM_AND_FIXED",
+                "TOP_AND_FIXED",
+                "BOTTOM_AND_TOP",
+                "INVALID"
+              ]
+            },
+            "offsets": {
+              "x": -22,
+              "y": 22,
+              "z": -22,
+              "w": 22
+            },
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "sizeDelta": {
+              "x": 44,
+              "y": 44
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0,
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "pixelsPerUnit": 32,
+            "anchors": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5,
+              "w": 0.5
+            }
+          }
+        },
+        {
+          "kind": "component",
+          "type": "Image",
+          "guid": "c8",
+          "properties": {
+            "enabled": true,
+            "sharedMaterial": {
+              "guid": "r65"
+            },
+            "texture": {
+              "guid": "r67"
+            },
+            "segTex": {
+              "guid": "undefined"
+            },
+            "segBlendMode": {
+              "type": "Enum",
+              "data": "NORMAL",
+              "options": [
+                "DISABLED",
+                "NORMAL",
+                "MULTIPLY",
+                "SCREEN",
+                "AVERAGE",
+                "LINEAR_DODGE_HARD",
+                "ALPHA_PREMULTIPLY",
+                "GLASS",
+                "TRANSMISSION",
+                "COLOR_BURN",
+                "LINEAR_BURN",
+                "COLOR_DODGE",
+                "OVERLAY",
+                "SOFT_LIGHT",
+                "HARD_LIGHT",
+                "VIVID_LIGHT",
+                "LINEAR_LIGHT",
+                "PIN_LIGHT",
+                "HARD_MIX",
+                "DIFFERENCE",
+                "EXCLUSION",
+                "DISSOLVE",
+                "DARKER_COLOR",
+                "LIGHTER_COLOR",
+                "SUBTRACT",
+                "DIVIDE",
+                "HUE",
+                "SATURATION",
+                "COLOR",
+                "LUMINOSITY",
+                "COLORED_GLASS",
+                "ALPHA_TEST",
+                "LINEAR_DODGE",
+                "DARKEN",
+                "LIGHTEN",
+                "MULTIPLY_SOFT",
+                "SCREEN_SOFT",
+                "AVERAGE_SOFT",
+                "FROM_SHADER",
+                "NORMAL_LEGACY",
+                "TRANSPARENT_LEGACY",
+                "COLORED_GLASS_LEGACY",
+                "GLASS_LEGACY",
+                "DARKEN_LEGACY",
+                "MULTIPLY_LEGACY",
+                "COLOR_BURN_LEGACY",
+                "LIGHTEN_LEGACY",
+                "SCREEN_LEGACY",
+                "COLOR_DODGE_LEGACY",
+                "LINEAR_DODGE_LEGACY",
+                "OVERLAY_LEGACY",
+                "SOFT_LIGHT_LEGACY",
+                "DIFFERENCE_LEGACY",
+                "EXCLUSION_LEGACY",
+                "PARTICLE_ADD_LEGACY",
+                "PARTICLE_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                "GAN_TRANSPARENT_LEGACY",
+                "PREMULTIPLY_ALPHA_LEGACY",
+                "FACEMASK_ADD"
+              ]
+            },
+            "segRadius": 0.5,
+            "segSoftness": 0.5,
+            "blendMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Darken",
+                "Multiply",
+                "ColorBurn",
+                "LinearBurn",
+                "Lighten",
+                "Screen",
+                "ColorDodge",
+                "LinearDodge",
+                "Overlay",
+                "SoftLight",
+                "HardLight",
+                "VividLight",
+                "LinearLight",
+                "PinLight",
+                "HardMix",
+                "Difference",
+                "Exclusion"
+              ]
+            },
+            "opacity": 0,
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "size": {
+              "x": 10,
+              "y": 10
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "flipX": false,
+            "flipY": false,
+            "drawMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Tiled",
+                "Filled",
+                "Ellipse"
+              ]
+            },
+            "stretchMode": {
+              "type": "Enum",
+              "data": "Fit",
+              "options": [
+                "Fit",
+                "FitWidth",
+                "FitHeight",
+                "Stretch",
+                "Fill",
+                "FillAndCut"
+              ]
+            },
+            "filledType": {
+              "type": "Enum",
+              "data": "Horizontal",
+              "options": [
+                "Horizontal",
+                "Vertical",
+                "Radial"
+              ]
+            },
+            "startPoint": 0,
+            "filledRange": 1,
+            "ellipseX": 1,
+            "ellipseY": 1,
+            "greenScreen": false,
+            "arVideoChromaKey": false,
+            "greenKeyManualEnabled": true,
+            "greenKeyKeepShadow": true,
+            "greenKeyScreenColor": {
+              "r": 0,
+              "g": 1,
+              "b": 0,
+              "a": 1
+            },
+            "greenKeyScreenMode": 0,
+            "greenKeyStrength": 1,
+            "greenKeyCoreStrength": 1,
+            "greenKeyCoreRadius": 1,
+            "greenKeyResidualThreshold": 0,
+            "greenKeyResidualSoftness": 1,
+            "greenKeyChromaThreshold": 0,
+            "greenKeyChromaSoftness": 1,
+            "greenKeyOpaqueCore": 0,
+            "greenKeyCoreColor": 0,
+            "greenKeyBlack": 0,
+            "greenKeyWhite": 1,
+            "greenKeyGamma": 1,
+            "greenKeyOpacity": 1,
+            "greenKeyShrink": 0,
+            "greenKeyFeather": 0,
+            "greenKeyRepair": 0,
+            "greenKeyNonScreen": 0,
+            "greenKeyOpaqueEdge": 0,
+            "greenKeyShoeNonScreen": 0,
+            "greenKeyShoeColor": 0,
+            "greenKeyDespill": 0,
+            "greenKeyFragmentCleanup": 0,
+            "greenKeyDespillStrength": 1,
+            "greenKeyFragmentAlpha": 1,
+            "greenKeyFragmentDark": 1,
+            "greenKeyTolerance": 1,
+            "greenKeyShadowStrength": 1,
+            "greenKeyShadowCap": 1,
+            "greenKeyShadowRadius": 1,
+            "greenKeyShadowThreshold": 0,
+            "greenKeyShadowSoftness": 1,
+            "greenKeyGroundOffset": 0,
+            "greenKeyGroundWidth": 1,
+            "greenKeyShadowExtend": 0,
+            "greenKeyShadowContinuous": 0,
+            "greenKeyExtendDistance": 1,
+            "greenKeyBoundaryWidth": 1,
+            "greenKeyScreenEstimate": 0,
+            "greenKeyView": 0
+          }
+        }
+      ],
+      "componentTypes": [
+        "ScreenTransform",
+        "Image"
+      ],
+      "childCount": 0,
+      "renderOrder": 3
+    },
+    {
+      "kind": "sceneObject",
+      "name": "中景 · 碎雪母粒",
+      "guid": "s5",
+      "visible": true,
+      "components": [
+        {
+          "kind": "component",
+          "type": "ScreenTransform",
+          "guid": "c9",
+          "properties": {
+            "enabled": true,
+            "horizontalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "LEFT",
+                "RIGHT",
+                "LEFT_AND_FIXED",
+                "RIGHT_AND_FIXED",
+                "LEFT_AND_RIGHT",
+                "INVALID"
+              ]
+            },
+            "verticalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "BOTTOM",
+                "TOP",
+                "BOTTOM_AND_FIXED",
+                "TOP_AND_FIXED",
+                "BOTTOM_AND_TOP",
+                "INVALID"
+              ]
+            },
+            "offsets": {
+              "x": -4,
+              "y": 4,
+              "z": -4,
+              "w": 4
+            },
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "sizeDelta": {
+              "x": 8,
+              "y": 8
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0,
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "pixelsPerUnit": 32,
+            "anchors": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5,
+              "w": 0.5
+            }
+          }
+        },
+        {
+          "kind": "component",
+          "type": "Image",
+          "guid": "c10",
+          "properties": {
+            "enabled": true,
+            "sharedMaterial": {
+              "guid": "r65"
+            },
+            "texture": {
+              "guid": "r68"
+            },
+            "segTex": {
+              "guid": "undefined"
+            },
+            "segBlendMode": {
+              "type": "Enum",
+              "data": "NORMAL",
+              "options": [
+                "DISABLED",
+                "NORMAL",
+                "MULTIPLY",
+                "SCREEN",
+                "AVERAGE",
+                "LINEAR_DODGE_HARD",
+                "ALPHA_PREMULTIPLY",
+                "GLASS",
+                "TRANSMISSION",
+                "COLOR_BURN",
+                "LINEAR_BURN",
+                "COLOR_DODGE",
+                "OVERLAY",
+                "SOFT_LIGHT",
+                "HARD_LIGHT",
+                "VIVID_LIGHT",
+                "LINEAR_LIGHT",
+                "PIN_LIGHT",
+                "HARD_MIX",
+                "DIFFERENCE",
+                "EXCLUSION",
+                "DISSOLVE",
+                "DARKER_COLOR",
+                "LIGHTER_COLOR",
+                "SUBTRACT",
+                "DIVIDE",
+                "HUE",
+                "SATURATION",
+                "COLOR",
+                "LUMINOSITY",
+                "COLORED_GLASS",
+                "ALPHA_TEST",
+                "LINEAR_DODGE",
+                "DARKEN",
+                "LIGHTEN",
+                "MULTIPLY_SOFT",
+                "SCREEN_SOFT",
+                "AVERAGE_SOFT",
+                "FROM_SHADER",
+                "NORMAL_LEGACY",
+                "TRANSPARENT_LEGACY",
+                "COLORED_GLASS_LEGACY",
+                "GLASS_LEGACY",
+                "DARKEN_LEGACY",
+                "MULTIPLY_LEGACY",
+                "COLOR_BURN_LEGACY",
+                "LIGHTEN_LEGACY",
+                "SCREEN_LEGACY",
+                "COLOR_DODGE_LEGACY",
+                "LINEAR_DODGE_LEGACY",
+                "OVERLAY_LEGACY",
+                "SOFT_LIGHT_LEGACY",
+                "DIFFERENCE_LEGACY",
+                "EXCLUSION_LEGACY",
+                "PARTICLE_ADD_LEGACY",
+                "PARTICLE_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                "GAN_TRANSPARENT_LEGACY",
+                "PREMULTIPLY_ALPHA_LEGACY",
+                "FACEMASK_ADD"
+              ]
+            },
+            "segRadius": 0.5,
+            "segSoftness": 0.5,
+            "blendMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Darken",
+                "Multiply",
+                "ColorBurn",
+                "LinearBurn",
+                "Lighten",
+                "Screen",
+                "ColorDodge",
+                "LinearDodge",
+                "Overlay",
+                "SoftLight",
+                "HardLight",
+                "VividLight",
+                "LinearLight",
+                "PinLight",
+                "HardMix",
+                "Difference",
+                "Exclusion"
+              ]
+            },
+            "opacity": 0,
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "size": {
+              "x": 10,
+              "y": 10
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "flipX": false,
+            "flipY": false,
+            "drawMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Tiled",
+                "Filled",
+                "Ellipse"
+              ]
+            },
+            "stretchMode": {
+              "type": "Enum",
+              "data": "Fit",
+              "options": [
+                "Fit",
+                "FitWidth",
+                "FitHeight",
+                "Stretch",
+                "Fill",
+                "FillAndCut"
+              ]
+            },
+            "filledType": {
+              "type": "Enum",
+              "data": "Horizontal",
+              "options": [
+                "Horizontal",
+                "Vertical",
+                "Radial"
+              ]
+            },
+            "startPoint": 0,
+            "filledRange": 1,
+            "ellipseX": 1,
+            "ellipseY": 1,
+            "greenScreen": false,
+            "arVideoChromaKey": false,
+            "greenKeyManualEnabled": true,
+            "greenKeyKeepShadow": true,
+            "greenKeyScreenColor": {
+              "r": 0,
+              "g": 1,
+              "b": 0,
+              "a": 1
+            },
+            "greenKeyScreenMode": 0,
+            "greenKeyStrength": 1,
+            "greenKeyCoreStrength": 1,
+            "greenKeyCoreRadius": 1,
+            "greenKeyResidualThreshold": 0,
+            "greenKeyResidualSoftness": 1,
+            "greenKeyChromaThreshold": 0,
+            "greenKeyChromaSoftness": 1,
+            "greenKeyOpaqueCore": 0,
+            "greenKeyCoreColor": 0,
+            "greenKeyBlack": 0,
+            "greenKeyWhite": 1,
+            "greenKeyGamma": 1,
+            "greenKeyOpacity": 1,
+            "greenKeyShrink": 0,
+            "greenKeyFeather": 0,
+            "greenKeyRepair": 0,
+            "greenKeyNonScreen": 0,
+            "greenKeyOpaqueEdge": 0,
+            "greenKeyShoeNonScreen": 0,
+            "greenKeyShoeColor": 0,
+            "greenKeyDespill": 0,
+            "greenKeyFragmentCleanup": 0,
+            "greenKeyDespillStrength": 1,
+            "greenKeyFragmentAlpha": 1,
+            "greenKeyFragmentDark": 1,
+            "greenKeyTolerance": 1,
+            "greenKeyShadowStrength": 1,
+            "greenKeyShadowCap": 1,
+            "greenKeyShadowRadius": 1,
+            "greenKeyShadowThreshold": 0,
+            "greenKeyShadowSoftness": 1,
+            "greenKeyGroundOffset": 0,
+            "greenKeyGroundWidth": 1,
+            "greenKeyShadowExtend": 0,
+            "greenKeyShadowContinuous": 0,
+            "greenKeyExtendDistance": 1,
+            "greenKeyBoundaryWidth": 1,
+            "greenKeyScreenEstimate": 0,
+            "greenKeyView": 0
+          }
+        }
+      ],
+      "componentTypes": [
+        "ScreenTransform",
+        "Image"
+      ],
+      "childCount": 0,
+      "renderOrder": 4
+    },
+    {
+      "kind": "sceneObject",
+      "name": "圣诞树 · 琥珀散景",
+      "guid": "s6",
+      "visible": true,
+      "components": [
+        {
+          "kind": "component",
+          "type": "ScreenTransform",
+          "guid": "c11",
+          "properties": {
+            "enabled": true,
+            "horizontalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "LEFT",
+                "RIGHT",
+                "LEFT_AND_FIXED",
+                "RIGHT_AND_FIXED",
+                "LEFT_AND_RIGHT",
+                "INVALID"
+              ]
+            },
+            "verticalConstraint": {
+              "type": "Enum",
+              "data": "FIXED",
+              "options": [
+                "STRETCH",
+                "FIXED",
+                "BOTTOM",
+                "TOP",
+                "BOTTOM_AND_FIXED",
+                "TOP_AND_FIXED",
+                "BOTTOM_AND_TOP",
+                "INVALID"
+              ]
+            },
+            "offsets": {
+              "x": -360,
+              "y": 360,
+              "z": -640,
+              "w": 640
+            },
+            "anchoredPosition": {
+              "x": 0,
+              "y": 0
+            },
+            "sizeDelta": {
+              "x": 720,
+              "y": 1280
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0,
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "pixelsPerUnit": 32,
+            "anchors": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5,
+              "w": 0.5
+            }
+          }
+        },
+        {
+          "kind": "component",
+          "type": "Image",
+          "guid": "c12",
+          "properties": {
+            "enabled": true,
+            "sharedMaterial": {
+              "guid": "r65"
+            },
+            "texture": {
+              "guid": "r31"
+            },
+            "segTex": {
+              "guid": "undefined"
+            },
+            "segBlendMode": {
+              "type": "Enum",
+              "data": "NORMAL",
+              "options": [
+                "DISABLED",
+                "NORMAL",
+                "MULTIPLY",
+                "SCREEN",
+                "AVERAGE",
+                "LINEAR_DODGE_HARD",
+                "ALPHA_PREMULTIPLY",
+                "GLASS",
+                "TRANSMISSION",
+                "COLOR_BURN",
+                "LINEAR_BURN",
+                "COLOR_DODGE",
+                "OVERLAY",
+                "SOFT_LIGHT",
+                "HARD_LIGHT",
+                "VIVID_LIGHT",
+                "LINEAR_LIGHT",
+                "PIN_LIGHT",
+                "HARD_MIX",
+                "DIFFERENCE",
+                "EXCLUSION",
+                "DISSOLVE",
+                "DARKER_COLOR",
+                "LIGHTER_COLOR",
+                "SUBTRACT",
+                "DIVIDE",
+                "HUE",
+                "SATURATION",
+                "COLOR",
+                "LUMINOSITY",
+                "COLORED_GLASS",
+                "ALPHA_TEST",
+                "LINEAR_DODGE",
+                "DARKEN",
+                "LIGHTEN",
+                "MULTIPLY_SOFT",
+                "SCREEN_SOFT",
+                "AVERAGE_SOFT",
+                "FROM_SHADER",
+                "NORMAL_LEGACY",
+                "TRANSPARENT_LEGACY",
+                "COLORED_GLASS_LEGACY",
+                "GLASS_LEGACY",
+                "DARKEN_LEGACY",
+                "MULTIPLY_LEGACY",
+                "COLOR_BURN_LEGACY",
+                "LIGHTEN_LEGACY",
+                "SCREEN_LEGACY",
+                "COLOR_DODGE_LEGACY",
+                "LINEAR_DODGE_LEGACY",
+                "OVERLAY_LEGACY",
+                "SOFT_LIGHT_LEGACY",
+                "DIFFERENCE_LEGACY",
+                "EXCLUSION_LEGACY",
+                "PARTICLE_ADD_LEGACY",
+                "PARTICLE_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                "GAN_TRANSPARENT_LEGACY",
+                "PREMULTIPLY_ALPHA_LEGACY",
+                "FACEMASK_ADD"
+              ]
+            },
+            "segRadius": 0.5,
+            "segSoftness": 0.5,
+            "blendMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Darken",
+                "Multiply",
+                "ColorBurn",
+                "LinearBurn",
+                "Lighten",
+                "Screen",
+                "ColorDodge",
+                "LinearDodge",
+                "Overlay",
+                "SoftLight",
+                "HardLight",
+                "VividLight",
+                "LinearLight",
+                "PinLight",
+                "HardMix",
+                "Difference",
+                "Exclusion"
+              ]
+            },
+            "opacity": 0.83,
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "size": {
+              "x": 10,
+              "y": 10
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "flipX": false,
+            "flipY": false,
+            "drawMode": {
+              "type": "Enum",
+              "data": "Normal",
+              "options": [
+                "Normal",
+                "Tiled",
+                "Filled",
+                "Ellipse"
+              ]
+            },
+            "stretchMode": {
+              "type": "Enum",
+              "data": "Fit",
+              "options": [
+                "Fit",
+                "FitWidth",
+                "FitHeight",
+                "Stretch",
+                "Fill",
+                "FillAndCut"
+              ]
+            },
+            "filledType": {
+              "type": "Enum",
+              "data": "Horizontal",
+              "options": [
+                "Horizontal",
+                "Vertical",
+                "Radial"
+              ]
+            },
+            "startPoint": 0,
+            "filledRange": 1,
+            "ellipseX": 1,
+            "ellipseY": 1,
+            "greenScreen": false,
+            "arVideoChromaKey": false,
+            "greenKeyManualEnabled": true,
+            "greenKeyKeepShadow": true,
+            "greenKeyScreenColor": {
+              "r": 0,
+              "g": 1,
+              "b": 0,
+              "a": 1
+            },
+            "greenKeyScreenMode": 0,
+            "greenKeyStrength": 1,
+            "greenKeyCoreStrength": 1,
+            "greenKeyCoreRadius": 1,
+            "greenKeyResidualThreshold": 0,
+            "greenKeyResidualSoftness": 1,
+            "greenKeyChromaThreshold": 0,
+            "greenKeyChromaSoftness": 1,
+            "greenKeyOpaqueCore": 0,
+            "greenKeyCoreColor": 0,
+            "greenKeyBlack": 0,
+            "greenKeyWhite": 1,
+            "greenKeyGamma": 1,
+            "greenKeyOpacity": 1,
+            "greenKeyShrink": 0,
+            "greenKeyFeather": 0,
+            "greenKeyRepair": 0,
+            "greenKeyNonScreen": 0,
+            "greenKeyOpaqueEdge": 0,
+            "greenKeyShoeNonScreen": 0,
+            "greenKeyShoeColor": 0,
+            "greenKeyDespill": 0,
+            "greenKeyFragmentCleanup": 0,
+            "greenKeyDespillStrength": 1,
+            "greenKeyFragmentAlpha": 1,
+            "greenKeyFragmentDark": 1,
+            "greenKeyTolerance": 1,
+            "greenKeyShadowStrength": 1,
+            "greenKeyShadowCap": 1,
+            "greenKeyShadowRadius": 1,
+            "greenKeyShadowThreshold": 0,
+            "greenKeyShadowSoftness": 1,
+            "greenKeyGroundOffset": 0,
+            "greenKeyGroundWidth": 1,
+            "greenKeyShadowExtend": 0,
+            "greenKeyShadowContinuous": 0,
+            "greenKeyExtendDistance": 1,
+            "greenKeyBoundaryWidth": 1,
+            "greenKeyScreenEstimate": 0,
+            "greenKeyView": 0
+          }
+        }
+      ],
+      "componentTypes": [
+        "ScreenTransform",
+        "Image"
+      ],
+      "childCount": 0,
+      "renderOrder": 5
+    }
+  ],
+  "renderOrder": 1
+}

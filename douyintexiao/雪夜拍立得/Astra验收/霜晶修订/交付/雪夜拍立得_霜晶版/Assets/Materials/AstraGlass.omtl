@@ -1,0 +1,61 @@
+{
+    "Shader": "AstraGlass",
+    "RenderQueue": 2000,
+    "Pass": [
+        {
+            "Ausl": "a1",
+            "Cull": "Back",
+            "DepthTestEnable": "Off",
+            "DepthWriteEnable": "Off",
+            "ZTest": "Always",
+            "BlendMode": "Disabled_v2",
+            "BlendModeOptions": [
+                "Disabled_v2"
+            ]
+        }
+    ],
+    "API": ""
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+
+---END UIPROPERTY
+
+---BEGIN a1
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        uniform sampler2D _MainTex;
+        uniform vec4 u_Box;
+        vec4 applyLight(vec2 uv){
+            vec2 d=vec2(1.0/720.0,1.0/1280.0);
+            vec2 px=(uv-.5)*u_Box.zw;
+            vec2 at=.5+(u_Box.xy+px)*d;
+            vec3 c=texture(_MainTex,at).rgb*.20;
+            vec2 u=d*4.1;vec2 a=vec2(u.x,0.);vec2 b=vec2(0.,u.y);
+            c+=.12*(texture(_MainTex,at-a).rgb+texture(_MainTex,at+a).rgb+texture(_MainTex,at-b).rgb+texture(_MainTex,at+b).rgb);
+            c+=.08*(texture(_MainTex,at+u).rgb+texture(_MainTex,at-u).rgb+texture(_MainTex,at+vec2(u.x,-u.y)).rgb+texture(_MainTex,at+vec2(-u.x,u.y)).rgb);
+            float r=.402*u_Box.w;
+            float dist=length(vec2(max(0.,abs(px.x)-.5*u_Box.z+r+4.),px.y))-r;
+            return vec4(c+.024,1.-smoothstep(0.,1.25,dist));
+        }
+    #pragma end
+    void vertex() { gl_Position = vec4(attPosition.xy, 0.0, 1.0); v_uv = attTexcoord0; }
+    void fragment(){o_fragColor=applyLight(v_uv);}
+---END a1

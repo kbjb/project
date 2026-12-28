@@ -1,0 +1,53 @@
+{
+  "executed": 5,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "status": "success",
+  "results": [
+    {
+      "command_type": "reset_preview",
+      "status": "success",
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1050
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    },
+    {
+      "command_type": "wait",
+      "status": "success",
+      "result": {
+        "success": true,
+        "waited_ms": 1100
+      }
+    },
+    {
+      "command_type": "screenshot",
+      "status": "success",
+      "result": {
+        "base64": "<image attached>",
+        "mime_type": "image/jpeg"
+      }
+    }
+  ],
+  "_project_facts": {
+    "fact_ids": [
+      "evidence.a4d6e163-d85a-47cc-8968-6ea56187e343"
+    ]
+  }
+}

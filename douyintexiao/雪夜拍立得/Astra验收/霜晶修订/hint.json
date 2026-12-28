@@ -1,0 +1,7 @@
+# Components matching "effect hint"
+
+- **AIFilter**: Applies AI-powered visual filters and effects to the scene, using intelligent image processing for stylization beyond traditional LUT-based color grading.
+- **AudioComponent**: AudioComponent allows you to import and play audio files to an effect. This guide covers core concepts, detailed property specifications with constraints, and best practices for AudioComponent usage.
+- **BlingV2**: The Bling component applies stylized sparkling effects to an entity based on edge detection. This guide covers core concepts, detailed property specifications with constraints, and best practices for component usage.
+- **EyeColor**: The EyeColorV2 component supports real-time pupil color adjustment, with support for left/right eye selection, custom textures, multiple blend modes, opacity control, and highlight effects. This guide covers core concepts, detailed property specifications with constraints, and best practices for component usage.
+- **FaceInsetRenderer**: The FaceInsetV2 component provides advanced facial region rendering capabilities for applying textures, colors, and effects to specific areas of detected faces. This guide covers core concepts, detailed property specifications with constraints, and best practices for component usage.
